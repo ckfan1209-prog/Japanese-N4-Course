@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#6366f1">
+<title>Day 62 ｜ 日語 N4</title>
+<style>
+:root {
+  --bg:#f4f5fb; --card:#ffffff; --text:#1e2235; --muted:#8b90a7;
+  --primary:#6366f1; --primary-soft:#eef0ff; --radius:16px;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:-apple-system,"PingFang TC","Noto Sans TC","Hiragino Sans",sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
+nav { position:sticky; top:0; z-index:20; background:rgba(99,102,241,.92); backdrop-filter:blur(12px); color:#fff; padding:.85rem 1rem; display:flex; justify-content:space-between; align-items:center; }
+nav .title { font-weight:800; font-size:.98rem; }
+nav a { color:#fff; text-decoration:none; font-size:.82rem; background:rgba(255,255,255,.18); padding:.4rem .85rem; border-radius:99px; }
+.hero { background:linear-gradient(140deg,#6366f1,#8b5cf6); color:#fff; padding:1.6rem 1.2rem 1.4rem; border-radius:0 0 26px 26px; }
+.hero .day-label { font-size:.8rem; opacity:.85; letter-spacing:1px; }
+.hero h1 { font-size:1.5rem; font-weight:800; margin:.2rem 0; }
+.hero .theme { font-size:.8rem; opacity:.9; margin-top:.3rem; }
+main { max-width:600px; margin:0 auto; padding:1.1rem 1rem 4rem; }
+h2 { font-size:1.02rem; margin:1.6rem 0 .7rem; color:var(--primary); font-weight:800; display:flex; align-items:center; gap:.45rem; }
+h2::before { content:""; width:4px; height:1.05em; background:linear-gradient(180deg,#6366f1,#a855f7); border-radius:4px; }
+h3 { font-size:.95rem; margin:1.1rem 0 .45rem; color:#3f4664; }
+p { margin:.5rem 0; font-size:.92rem; }
+ul { margin:.4rem 0 .4rem 1.25rem; }
+li { margin:.3rem 0; font-size:.9rem; }
+hr { border:none; border-top:1.5px dashed #e3e6f2; margin:1.3rem 0; }
+.table-wrap { overflow-x:auto; margin:.8rem 0; border-radius:12px; box-shadow:0 0 0 1px #e8eaf5; }
+table { border-collapse:collapse; width:100%; font-size:.83rem; background:#fff; border-radius:12px; overflow:hidden; }
+th, td { padding:.5rem .7rem; text-align:left; border-bottom:1px solid #eef0f7; }
+th { background:var(--primary-soft); color:#4338ca; font-size:.8rem; }
+tr:last-child td { border-bottom:none; }
+code { background:var(--primary-soft); color:#4338ca; padding:.12rem .4rem; border-radius:6px; font-size:.88em; }
+strong { color:#2f3560; }
+.num-item { display:flex; gap:.65rem; padding:.55rem .7rem; border-radius:12px; margin:.3rem 0; background:#fafbfe; }
+.num { flex-shrink:0; width:26px; height:26px; border-radius:50%; background:var(--primary-soft); color:var(--primary); font-weight:800; font-size:.78rem; display:flex; align-items:center; justify-content:center; margin-top:.15rem; }
+.num-body { font-size:.9rem; }
+.jp { cursor:pointer; border-bottom:1.5px dotted #a5b4fc; transition:background .15s; }
+.jp:active, .jp.speaking { background:var(--primary-soft); border-bottom-color:var(--primary); }
+.tts-hint { font-size:.72rem; color:#5b6072; background:var(--primary-soft); border-radius:10px; padding:.45rem .8rem; margin:0 0 1rem; }
+.back { display:block; text-align:center; background:var(--primary); color:#fff; text-decoration:none; padding:.85rem; border-radius:14px; font-weight:700; font-size:.9rem; margin-top:1.4rem; }
+</style>
+</head>
+<body>
+<nav><span class="title">🇯🇵 N4 ｜ Day 62</span><a href="index.html">目錄</a></nav>
+<div class="hero">
+  <div class="day-label">DAY 62 / 182 ｜ 2026-12-01</div>
+  <h1>今日研讀內容</h1>
+  <div class="theme">第 10 週：被動形②</div>
+</div>
+<main>
+<div class="tts-hint">🔊 撳任何日文（虛線底線）都會即時讀出，再撳一下停止</div>
+<p>📅 <strong>今日進度：第 62 日 / 182</strong>｜Phase 2：N4 文法核心前半｜第 10 週：被動形②</p>
+<p>尋晚學咗被動形點造，今晚學日本人最常用、但教科書最遲教嘅一招：<strong>自動詞嘅被動 —— 「迷惑の受身」（被害被動）</strong>。</p>
+<p>一句話講清楚分別：</p>
+<ul>
+<li>尋晚嗰種（他動詞被動）＝「<strong>我嘅東西被人郁</strong>」→ 有「を」</li>
+<li>今晚呢種（自動詞被動）＝「<strong>有件事發生咗，我受牽連</strong>」→ 冇「を」</li>
+</ul>
+<hr>
+<h3>📖 單字 12 個（全部係「迷惑の受身」嘅常用動詞）</h3>
+<div class="num-item"><span class="num">1</span><div class="num-body"><strong>降る（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">ふる</span>）</strong> — 下（雨、雪）→ <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/000_6f10e3040d5a.mp3">出かけようとしたら、雨に</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/001_431f1d6950e4.mp3">降られました</span></strong>。</div></div>
+<div class="num-item"><span class="num">2</span><div class="num-body"><strong>泣く（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/017_05ce67c4bdc8.mp3">なく</span>）</strong> — 哭 → <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/002_d7a7eb10b50b.mp3">夜中に隣の赤ちゃんに</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/003_c0c2b1270247.mp3">泣かれました</span></strong>。</div></div>
+<div class="num-item"><span class="num">3</span><div class="num-body"><strong>騒ぐ（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">さわぐ</span>）</strong> — 吵鬧 → <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/004_5aa7d9b18345.mp3">上の部屋の人に夜遅くまで</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/005_a58bdd6c264a.mp3">騒がれました</span></strong>。</div></div>
+<div class="num-item"><span class="num">4</span><div class="num-body"><strong>座る（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">すわる</span>）</strong> — 坐 → <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/006_587425ef1dd6.mp3">席を取っておいたのに、知らない人に</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/007_8ad8339b96ff.mp3">座られました</span></strong>。</div></div>
+<div class="num-item"><span class="num">5</span><div class="num-body"><strong>触る（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">さわる</span>）</strong> — 觸碰 → <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/008_c230bcc23f4e.mp3">電車で知らない人に肩を</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/009_c5df1fb0916f.mp3">触られました</span></strong>。</div></div>
+<div class="num-item"><span class="num">6</span><div class="num-body"><strong>汚す（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">よごす</span>）</strong> — 弄髒 → <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/010_c0c47328f4b0.mp3">弟に大切な本を</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/011_2126698339da.mp3">汚されました</span></strong>。</div></div>
+<div class="num-item"><span class="num">7</span><div class="num-body"><strong>吸う（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">すう</span>）</strong> — 吸（煙、氣）→ <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/012_19e2f958ce8f.mp3">隣の席の人にタバコを</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/013_b1b6929c5c4d.mp3">吸われました</span></strong>。</div></div>
+<div class="num-item"><span class="num">8</span><div class="num-body"><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/014_89aa88ff4200.mp3">遅れる</span>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">おくれる</span>）</strong> — 遲到 → <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/015_39070d4a9e5b.mp3">待ち合わせで友達に</span> 1 時間も<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/016_435ae30fc1cf.mp3">遅れられました</span></strong>。</div></div>
+<div class="num-item"><span class="num">9</span><div class="num-body"><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/017_05ce67c4bdc8.mp3">なくす</span>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/018_569a6451e852.mp3">無くす</span>）</strong> — 弄丟 → <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/019_037e3e4de8f2.mp3">母に大事な手紙を</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/020_8a377f251885.mp3">なくされました</span></strong>。</div></div>
+<div class="num-item"><span class="num">10</span><div class="num-body"><strong>死ぬ（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">しぬ</span>）</strong> — 死 → <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/021_23d74acb6457.mp3">飼っていた金魚に</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/022_03c6cea26f42.mp3">死なれて</span></strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/023_59d9e4c5e61b.mp3">、とても悲しかったです。</span></div></div>
+<div class="num-item"><span class="num">11</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="隣" data-audio="audio/day62/024_ad27e79c5677.mp3">隣<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">となり</span>）</small></span><strong> — 隔壁、旁邊 → </strong>隣**<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/025_b195c56d16b8.mp3">の部屋の音がうるさいです。</span></div></div>
+<div class="num-item"><span class="num">12</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="席" data-audio="audio/day62/026_e5951b7c0f06.mp3">席<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">せき</span>）</small></span><strong> — 座位 → <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/027_9f78d7e1aa6c.mp3">空いている</span></strong>席**<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/028_a25fbd95efef.mp3">に座ってもいいですか。</span></div></div>
+<p>💡 頭 10 個動詞，<strong>9 個都係自動詞</strong>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">除咗「汚す」、「吸う」</span>係他動詞）。自動詞先係「迷惑の受身」嘅主角 —— 因為佢本身冇賓語，一變被動，全句就只剩「我受影響」呢個意思。</p>
+<hr>
+<h3>✍️ 文法① 自動詞の受身（迷惑の受身）</h3>
+<p><strong>結構：［被害者］は／が ＋［加害者］に ＋ 自動詞被動形</strong></p>
+<p>被動形嘅造法同尋晚一模一樣（五段＝あ段＋<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/014_89aa88ff4200.mp3">れる、</span>一段＝<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/030_6ad5f702376e.mp3">られる</span>），分別只在於：<strong>呢種句子冇「を」賓語</strong>。</p>
+<p><strong>高頻六句（背咗佢）</strong></p>
+<ul>
+<li>雨に<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/031_e10a6011e673.mp3">降られた</span></strong>。（被雨淋——最經典）</li>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/032_f126a87a809c.mp3">子どもに</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/033_5edcfe92e2e7.mp3">泣かれた</span></strong>。（被小孩哭到心煩）</li>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/034_bb14c86db174.mp3">隣の人にタバコを</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/035_ac711a6e2121.mp3">吸われた</span></strong>。（被隔壁的人抽菸燻到）</li>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/036_283885c41319.mp3">電車で足を</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/037_dea7692fe348.mp3">踏まれた</span></strong>。（在電車上被踩腳）</li>
+<li>友達に<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/038_dea74f757cfb.mp3">来られた</span></strong>。（朋友突然上門，打亂我計劃）</li>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/039_391dee36062a.mp3">飼っていた犬に</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/040_f8893bf74c5f.mp3">死なれた</span></strong>。（養的狗死了——日語用被動講，帶「我失去」嘅痛）</li>
+</ul>
+<p><strong>點解日語要用被動？</strong></p>
+<p><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/041_974dbecda498.mp3">因為主動講「雨が降った」</span>只係天氣報告，同我無關；<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/031_e10a6011e673.mp3">講「雨に降られた」</span>先表達<strong>「我因為呢場雨而慘」</strong>。所以日本人講自己被害嘅時候，<strong>幾乎一定用被動</strong>，<span class="jp" onclick="speak(this)" title="🔊 撳我讀">唔會講「雨が降って、私は困った」</span>咁累贅。</p>
+<p>⚠️ <strong>唔可以講</strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/031_e10a6011e673.mp3">「私は雨が降られた」。正確係「私は</span>雨<strong>に</strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/031_e10a6011e673.mp3">降られた」</span>—— 加害者一定要用「に」。</p>
+<hr>
+<h3>✍️ 文法② 「を」嘅兩個位置 + 加強遺憾</h3>
+<p>自動詞被動冇「を」，但<strong>身體部位</strong>同<strong>所有物</strong>仍然要用「を」帶出嚟：</p>
+<div class="table-wrap"><table>
+<tr><th>類型</th><th>例句</th></tr>
+<tr><td>身體部位</td><td>私は犬<strong>に</strong>手<strong>を</strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/044_dcd4a330aebd.mp3">かまれた。</span></td></tr>
+<tr><td>所有物</td><td>私は弟<strong>に</strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/045_0182b4d3f6ba.mp3">ケーキ</span><strong>を</strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/046_ccc09fec55c1.mp3">食べられた。</span></td></tr>
+<tr><td>純自動詞（無を）</td><td>私は雨<strong>に</strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/047_d68fb21ed3c4.mp3">降られた。</span></td></tr>
+<tr><td>純自動詞（無を）</td><td><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/024_ad27e79c5677.mp3">私は隣の</span>人<strong>に</strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/049_e1dc6d85f7f6.mp3">座られた。</span></td></tr>
+</table></div>
+<p><strong>加強版：＋<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/050_3ccdb443b45e.mp3">「〜てしまった」</span></strong></p>
+<ul>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/051_3f0f4a763177.mp3">傘をなくされ</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/052_c6bc97cf4871.mp3">てしまいました</span></strong>。（被人弄丟咗，無得救）</li>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/053_030d1b09d1e5.mp3">大事な書類を捨てられ</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/054_1adfa828f9f3.mp3">てしまった</span></strong>。（被扔咗）</li>
+</ul>
+<p><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/050_3ccdb443b45e.mp3">「〜てしまった」</span>加喺被動後面，係<strong>雙重打擊</strong>：既被害，又已成事實、無法挽回。呢個組合係 N4 聽解同讀解嘅高頻考點。</p>
+<p><strong>🖊️ 造句練習（答案文末）</strong></p>
+<div class="num-item"><span class="num">1</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/055_243d0f51274a.mp3">雨が降りました。</span>→ 私は＿＿＿＿＿。</div></div>
+<div class="num-item"><span class="num">2</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/056_71242b1a4b96.mp3">隣の人がタバコを吸いました。</span>→ 私は＿＿＿＿＿。</div></div>
+<div class="num-item"><span class="num">3</span><div class="num-body">友達が 1 <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/057_2fc84f39c758.mp3">時間遅れました。</span>→ 私は＿＿＿＿＿。</div></div>
+<hr>
+<h3>🈴 漢字 7 個</h3>
+<div class="num-item"><span class="num">1</span><div class="num-body"><strong>泣</strong>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/060_062ac2884d07.mp3">キュウ</span>／<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/061_5798e9000fa2.mp3">な・く</span>）— 泣く、<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="泣き声" data-audio="audio/day62/058_52fe83e6df45.mp3">泣き声<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">なきごえ</span>）</small></span>、<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="号泣" data-audio="audio/day62/059_837b99278425.mp3">号泣<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">ごうきゅう</span>）</small></span></div></div>
+<div class="num-item"><span class="num">2</span><div class="num-body"><strong>騒</strong>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/065_2c84652cb861.mp3">ソウ</span>／<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/066_eff3fb9978e2.mp3">さわ・ぐ</span>）— 騒ぐ、<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="騒音" data-audio="audio/day62/063_4df17f80b530.mp3">騒音<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">そうおん</span>）</small></span>、<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="騒動" data-audio="audio/day62/064_c90dc5fe5b68.mp3">騒動<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">そうどう</span>）</small></span></div></div>
+<div class="num-item"><span class="num">3</span><div class="num-body"><strong>触</strong>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/068_e3501b311597.mp3">ショク</span>／<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/069_6e0fc96c8cca.mp3">さわ・る、ふ・れる</span>）— <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/070_c013b4521f86.mp3">触る、触れる、</span><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="接触" data-audio="audio/day62/067_d6a96959a931.mp3">接触<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">せっしょく</span>）</small></span></div></div>
+<div class="num-item"><span class="num">4</span><div class="num-body"><strong>汚</strong>（オ／<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/071_bbf96470c362.mp3">よご・す、よご・れる、きたな・い</span>）— <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/072_7b8e2ce67646.mp3">汚す、汚れる、汚い</span></div></div>
+<div class="num-item"><span class="num">5</span><div class="num-body"><strong>吸</strong>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/060_062ac2884d07.mp3">キュウ</span>／<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/075_78002085a2e9.mp3">す・う</span>）— 吸う、<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="呼吸" data-audio="audio/day62/073_e5c5066834a2.mp3">呼吸<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">こきゅう</span>）</small></span>、<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="吸収" data-audio="audio/day62/074_3b44536b7bb1.mp3">吸収<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">きゅうしゅう</span>）</small></span></div></div>
+<div class="num-item"><span class="num">6</span><div class="num-body"><strong>遅</strong>（チ／<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/077_c5559b170268.mp3">おそ・い、おく・れる、おく・らす</span>）— <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/014_89aa88ff4200.mp3">遅い、遅れる、</span><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="遅刻" data-audio="audio/day62/076_280d35169dc8.mp3">遅刻<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">ちこく</span>）</small></span></div></div>
+<div class="num-item"><span class="num">7</span><div class="num-body"><strong>隣</strong>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/081_3680a55351b6.mp3">リン</span>／<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/082_52455cfdab62.mp3">となり</span>）— 隣、<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="隣人" data-audio="audio/day62/079_d35041ba7006.mp3">隣人<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">りんじん</span>）</small></span>、<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="隣室" data-audio="audio/day62/080_8a0b3f0fde30.mp3">隣室<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">りんしつ</span>）</small></span></div></div>
+<p>⚠️ 「汚」有 3 個讀法：<strong>汚す（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">よごす</span>）</strong>＝弄髒（他動詞）、<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/083_f85b3782fb33.mp3">汚れる</span>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">よごれる</span>）</strong>＝變髒（自動詞）、<strong>汚い（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">きたない</span>）</strong>＝髒（形容詞）。N4 好鍾意考「汚す vs <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/084_a1d857720185.mp3">汚れる」。</span></p>
+<hr>
+<h3>👂 聽讀任務：短文〈<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/085_9ceca36b9999.mp3">さんざんな</span>一日〉</h3>
+<p>先睇一次漢字，然後<strong>出聲讀兩次</strong>，第二次試下唔望中譯。</p>
+<p>&gt; <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/086_32bdc586e8fd.mp3">昨日はさんざんな一日でした。</span></p>
+<p>&gt; <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/087_8821be5de6d7.mp3">朝、駅へ向かって歩いていたら、雨に降られて、ずぶぬれになってしまいました。傘は家に忘れてきたからです。</span></p>
+<p>&gt; <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/088_c6fd824b75c4.mp3">電車の中では、隣に座った男の人に大きな声で電話をかけられて、とてもうるさかったです。しかも、私が取っていた席に、知らない人に座られてしまいました。</span></p>
+<p>&gt; <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/089_b28850430b0b.mp3">会社に着くと、となりの席の同僚に、私のペンを勝手に使われました。返してほしいと言ったのに、「あとで」と言われて、そのままです。</span></p>
+<p>&gt; <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/090_21c8c84746c5.mp3">夜、家に帰ると、上の部屋の人に夜遅くまで騒がれました。それから、隣の赤ちゃんに泣かれて、ほとんど眠れませんでした。</span></p>
+<p>&gt; <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/091_005438a5974a.mp3">こんな一日でしたが、最後に友達から「お疲れさま」とメールが来て、少し笑えました。</span></p>
+<p><strong>三個必捉位</strong></p>
+<ul>
+<li>「雨に<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/092_8e0f44fe7672.mp3">降られて</span></strong>」「<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/005_a58bdd6c264a.mp3">騒がれました</span></strong>」「<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/093_b43622a12876.mp3">泣かれて</span></strong>」— 三個都係<strong>自動詞被動</strong>，冇「を」，主角全部係「私」，重點唔係動作，而係「我受影響」。</li>
+<li>「電話を<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/094_d4f4c4c0307d.mp3">かけられて</span></strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/095_49f24dcc38ba.mp3">」「ペンを</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/096_7bf3b766b5ae.mp3">使われました</span></strong>」— 他動詞被動，有「を」＝直接對象被郁。</li>
+<li>「少し<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/097_4cdcc7b2093e.mp3">笑えました</span></strong>」— 可能形（笑う→<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/098_dd2f2c03b963.mp3">笑える</span>），唔係被動，意思係「（最後）都笑得返出嚟」。</li>
+</ul>
+<p><strong>📝 3 題實戰</strong></p>
+<p><strong>① <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/099_684346fc6974.mp3">女の人は、なぜずぶぬれになりましたか。</span></strong></p>
+<div class="num-item"><span class="num">1</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/100_cabe872a2a6d.mp3">傘をなくしたから</span></div></div>
+<div class="num-item"><span class="num">2</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/101_151a42ab442c.mp3">雨に降られたから</span></div></div>
+<div class="num-item"><span class="num">3</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/102_83bd2a0dfca4.mp3">電車が遅れたから</span></div></div>
+<div class="num-item"><span class="num">4</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/103_e9823466ab2f.mp3">走って転んだから</span></div></div>
+<p><strong>② <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/104_28417fc20992.mp3">電車の中で、女の人は何がうるさかったですか。</span></strong></p>
+<div class="num-item"><span class="num">1</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/105_aed45fa8526a.mp3">男の人の電話の</span>声</div></div>
+<div class="num-item"><span class="num">2</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/106_58cfef15c478.mp3">赤ちゃんの泣き</span>声</div></div>
+<div class="num-item"><span class="num">3</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/004_5aa7d9b18345.mp3">上の部屋の</span>音</div></div>
+<div class="num-item"><span class="num">4</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/108_bc0c108a9bf7.mp3">同僚の話し</span>声</div></div>
+<p><strong>③ <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/109_44244caab6bb.mp3">夜、女の人はなぜほとんど眠れませんでしたか。</span></strong></p>
+<div class="num-item"><span class="num">1</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/110_868470a05638.mp3">雨の音がうるさかったから</span></div></div>
+<div class="num-item"><span class="num">2</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/111_27ac1a958ace.mp3">同僚にペンを使われたから</span></div></div>
+<div class="num-item"><span class="num">3</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/112_393401ce72a4.mp3">上の部屋に騒がれ、赤ちゃんに泣かれたから</span></div></div>
+<div class="num-item"><span class="num">4</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/113_833be4622589.mp3">友達に夜遅く電話をかけられたから</span></div></div>
+<hr>
+<h3>📥 答案與解析</h3>
+<p><strong>造句</strong></p>
+<div class="num-item"><span class="num">1</span><div class="num-body">私は<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/114_25908c0b59f4.mp3">雨に降られました</span></strong>。（自動詞被動，冇「を」）</div></div>
+<div class="num-item"><span class="num">2</span><div class="num-body">私は<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/115_b21c35e598da.mp3">隣の人にタバコを吸われました</span></strong>。（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/012_19e2f958ce8f.mp3">「タバコを」</span>係動作對象，<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/024_ad27e79c5677.mp3">「隣の人に」</span>係加害者）</div></div>
+<div class="num-item"><span class="num">3</span><div class="num-body">私は<strong>友達に 1 <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/118_45c3dfd920a2.mp3">時間遅れられました</span></strong>。（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/014_89aa88ff4200.mp3">「遅れる」</span>係自動詞，但唔係「我遲到」—— 係「朋友遲到，我等到慘」）</div></div>
+<p><strong>① → 2</strong> — <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/120_28ad4a03d383.mp3">原文「雨に降られて、ずぶぬれになってしまいました」。</span>✗ 1 <span class="jp" onclick="speak(this)" title="🔊 撳我讀">傘係「忘れてきた」</span>唔係唔見；✗ 3、4 冇提。</p>
+<p><strong>② → 1</strong> — <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/121_29ab719371b1.mp3">「隣に座った男の人に大きな声で電話をかけられて」。</span>✗ 2 <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/002_d7a7eb10b50b.mp3">赤ちゃん</span>係夜晚；✗ 3 都係夜晚；✗ 4 同僚係公司。</p>
+<p><strong>③ → 3</strong> — <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/123_a85a6ab94a7e.mp3">「上の部屋の人に</span>…<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/124_56b28d4ead54.mp3">騒がれました。それから、隣の赤ちゃんに泣かれて」。</span>✗ 1 冇提雨聲；✗ 2 係日間嘅事；✗ 4 朋友係傳短訊，唔係打電話。</p>
+<p><strong>分數參考</strong>：3 題全對＝「迷惑の受身」已入腦；中 2 題＝明日再讀一次短文；1 題或以下＝返去抄文法①嗰六句，每句自己講一次廣東話解釋。</p>
+<hr>
+<h3>📋 今日小結</h3>
+<div class="num-item"><span class="num">1</span><div class="num-body"><strong>自動詞被動＝冇「を」</strong>，全句重點係「我受牽連」，唔係「東西被郁」。</div></div>
+<div class="num-item"><span class="num">2</span><div class="num-body"><strong>公式</strong>：被害者は ＋ 加害者に ＋ 自動詞被動形（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/125_a44a6c67e939.mp3">雨に降られた</span>）。</div></div>
+<div class="num-item"><span class="num">3</span><div class="num-body"><strong>有「を」只有兩種情況</strong>：身體部位（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/126_1f8a893c6b1d.mp3">足を踏まれた</span>）、所有物（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/127_bc0cf2b82241.mp3">ケーキを食べられた</span>）。</div></div>
+<div class="num-item"><span class="num">4</span><div class="num-body"><strong>＋<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/054_1adfa828f9f3.mp3">てしまった</span></strong>＝被害 + 無法挽回，N4 讀解愛考。</div></div>
+<div class="num-item"><span class="num">5</span><div class="num-body"><strong>唔可以講</strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/128_ee882cecb799.mp3">「私は雨が降られた」</span>，一定要「雨<strong>に</strong>」。</div></div>
+<p><strong>明日（Day 63，星期三）</strong>：<strong>使役形入門</strong>——<code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/129_a9f29094916e.mp3">食べさせる</span></code>、<code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/130_54f813f045ca.mp3">行かせる</span></code>，<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/131_024c80a9c1d6.mp3">同「〜させてください」「〜させてもらう」。</span>呢個同被動形一樣，係 N4 第一大關，但你已經過咗最難嗰半步。</p>
+<p>一句收工：<strong>「日語嘅被動，好多時唔係講『被做』，係講『我唔好意思講出口嘅抱怨』。」</strong> <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day62/132_96d018df4cc7.mp3">お疲れ様でした！</span>💪</p>
+<a class="back" href="index.html">← 返回目錄</a>
+</main>
+<script>
+var _audio=null, _last=null;
+function speak(el){
+  try{
+    var mp3=el.dataset.audio;
+    if(mp3){
+      if(_audio && _last===el && !_audio.paused){_audio.pause();_audio.currentTime=0;el.classList.remove('speaking');return;}
+      if(_audio){_audio.pause();}
+      _audio=new Audio(mp3);_last=el;
+      el.classList.add('speaking');
+      _audio.onended=function(){el.classList.remove('speaking');};
+      _audio.play();
+      return;
+    }
+    var t=(el.dataset.speak||el.textContent||'').replace(/\s+/g,' ').trim();
+    if(!('speechSynthesis' in window))return;
+    var u=new SpeechSynthesisUtterance(t);u.lang='ja-JP';u.rate=0.85;
+    speechSynthesis.cancel();speechSynthesis.speak(u);
+    el.classList.add('speaking');
+    u.onend=function(){el.classList.remove('speaking');};
+  }catch(e){}
+}
+</script>
+</body>
+</html>
