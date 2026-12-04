@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#6366f1">
+<title>Day 65 ｜ 日語 N4</title>
+<style>
+:root {
+  --bg:#f4f5fb; --card:#ffffff; --text:#1e2235; --muted:#8b90a7;
+  --primary:#6366f1; --primary-soft:#eef0ff; --radius:16px;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:-apple-system,"PingFang TC","Noto Sans TC","Hiragino Sans",sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
+nav { position:sticky; top:0; z-index:20; background:rgba(99,102,241,.92); backdrop-filter:blur(12px); color:#fff; padding:.85rem 1rem; display:flex; justify-content:space-between; align-items:center; }
+nav .title { font-weight:800; font-size:.98rem; }
+nav a { color:#fff; text-decoration:none; font-size:.82rem; background:rgba(255,255,255,.18); padding:.4rem .85rem; border-radius:99px; }
+.hero { background:linear-gradient(140deg,#6366f1,#8b5cf6); color:#fff; padding:1.6rem 1.2rem 1.4rem; border-radius:0 0 26px 26px; }
+.hero .day-label { font-size:.8rem; opacity:.85; letter-spacing:1px; }
+.hero h1 { font-size:1.5rem; font-weight:800; margin:.2rem 0; }
+.hero .theme { font-size:.8rem; opacity:.9; margin-top:.3rem; }
+main { max-width:600px; margin:0 auto; padding:1.1rem 1rem 4rem; }
+h2 { font-size:1.02rem; margin:1.6rem 0 .7rem; color:var(--primary); font-weight:800; display:flex; align-items:center; gap:.45rem; }
+h2::before { content:""; width:4px; height:1.05em; background:linear-gradient(180deg,#6366f1,#a855f7); border-radius:4px; }
+h3 { font-size:.95rem; margin:1.1rem 0 .45rem; color:#3f4664; }
+p { margin:.5rem 0; font-size:.92rem; }
+ul { margin:.4rem 0 .4rem 1.25rem; }
+li { margin:.3rem 0; font-size:.9rem; }
+hr { border:none; border-top:1.5px dashed #e3e6f2; margin:1.3rem 0; }
+.table-wrap { overflow-x:auto; margin:.8rem 0; border-radius:12px; box-shadow:0 0 0 1px #e8eaf5; }
+table { border-collapse:collapse; width:100%; font-size:.83rem; background:#fff; border-radius:12px; overflow:hidden; }
+th, td { padding:.5rem .7rem; text-align:left; border-bottom:1px solid #eef0f7; }
+th { background:var(--primary-soft); color:#4338ca; font-size:.8rem; }
+tr:last-child td { border-bottom:none; }
+code { background:var(--primary-soft); color:#4338ca; padding:.12rem .4rem; border-radius:6px; font-size:.88em; }
+strong { color:#2f3560; }
+.num-item { display:flex; gap:.65rem; padding:.55rem .7rem; border-radius:12px; margin:.3rem 0; background:#fafbfe; }
+.num { flex-shrink:0; width:26px; height:26px; border-radius:50%; background:var(--primary-soft); color:var(--primary); font-weight:800; font-size:.78rem; display:flex; align-items:center; justify-content:center; margin-top:.15rem; }
+.num-body { font-size:.9rem; }
+.jp { cursor:pointer; border-bottom:1.5px dotted #a5b4fc; transition:background .15s; }
+.jp:active, .jp.speaking { background:var(--primary-soft); border-bottom-color:var(--primary); }
+.tts-hint { font-size:.72rem; color:#5b6072; background:var(--primary-soft); border-radius:10px; padding:.45rem .8rem; margin:0 0 1rem; }
+.back { display:block; text-align:center; background:var(--primary); color:#fff; text-decoration:none; padding:.85rem; border-radius:14px; font-weight:700; font-size:.9rem; margin-top:1.4rem; }
+</style>
+</head>
+<body>
+<nav><span class="title">🇯🇵 N4 ｜ Day 65</span><a href="index.html">目錄</a></nav>
+<div class="hero">
+  <div class="day-label">DAY 65 / 182 ｜ 2026-12-04</div>
+  <h1>📝 週末總複習 + 測驗</h1>
+  <div class="theme">**第 11 週：三形實戰**</div>
+</div>
+<main>
+<div class="tts-hint">🔊 撳任何日文（虛線底線）都會即時讀出，再撳一下停止</div>
+<p>📅 <strong>今日進度：第 65 日 / 182</strong>｜Phase 2：N4 文法核心前半｜<strong>第 11 週：三形實戰</strong></p>
+<p>呢一個星期你學齊三個形：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="受身" data-audio="audio/day65/001_b85bcae99839.mp3">受身<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">られる</span>）</small></span><strong>、<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="使役" data-audio="audio/day65/002_060fb5afffb0.mp3">使役<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">させる</span>）</small></span></strong>、<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="使役被動" data-audio="audio/day65/003_c605d737cb0a.mp3">使役被動<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">させられる</span>）</small></span><strong>。今晚唔再教新形，而係做最難嗰步：</strong>同一個場面，揀邊個形？**</p>
+<p>一句記住：<strong>形狀係背返嚟嘅，選擇係判斷出嚟嘅。</strong> N4 閱讀同聽解最愛考嘅就係「呢句係邊個做？」</p>
+<hr>
+<p><strong>📖 單字 12 個</strong>（每個都係「三形都會用到」嘅動詞，例句後面標明用咗邊個形）</p>
+<div class="num-item"><span class="num">1</span><div class="num-body"><strong>叱る（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">しかる</span>）</strong> — 責罵 → <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/004_b380f838eea1.mp3">部長に、みんなの前で</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/005_0d6acb5556a1.mp3">叱られました</span></strong>。（受身）</div></div>
+<div class="num-item"><span class="num">2</span><div class="num-body"><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/006_c8a0eb5b37ed.mp3">褒める</span>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">ほめる</span>）</strong> — 讚賞 → <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/007_22b1a4751e85.mp3">私は課長に</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/008_b78b17f466ae.mp3">褒められて</span></strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/009_d0c4bb03b7d2.mp3">、嬉しかったです。</span>（受身）</div></div>
+<div class="num-item"><span class="num">3</span><div class="num-body"><strong>頼む（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">たのむ</span>）</strong> — 拜託 → <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/010_91a0683bdf54.mp3">先輩に引っ越しの手伝いを</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/011_2f5746d49abf.mp3">頼まれました</span></strong>。（受身）</div></div>
+<div class="num-item"><span class="num">4</span><div class="num-body"><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/012_c4818ff4faec.mp3">任せる</span>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">まかせる</span>）</strong> — 交託、交畀人做 → <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/013_1c04aa51ebf6.mp3">店長に閉店の仕事を</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/014_1f4d6ea1e014.mp3">任されました</span></strong>。（受身）</div></div>
+<div class="num-item"><span class="num">5</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="手伝う">手伝う<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">てつだう</span>）</small></span><strong> — 幫手 → <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/015_20f078b2e604.mp3">母に、店の手伝いを</span></strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/016_8af5c68934e2.mp3">させられました</span>**。（使役被動）</div></div>
+<div class="num-item"><span class="num">6</span><div class="num-body"><strong>運ぶ（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">はこぶ</span>）</strong> — 搬運 → <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/017_81bcb8f7c939.mp3">重い荷物を、一人で</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/018_7d24e1cecbe5.mp3">運ばされました</span></strong>。（使役被動・縮約）</div></div>
+<div class="num-item"><span class="num">7</span><div class="num-body"><strong>壊す（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">こわす</span>）</strong> — 弄壞 → <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/019_3f611da9b253.mp3">弟に、私の時計を</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/020_9e3d021ecff8.mp3">壊されました</span></strong>。（受身・被害）</div></div>
+<div class="num-item"><span class="num">8</span><div class="num-body"><strong>直す（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">なおす</span>）</strong> — 修理、改正 → <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/021_73ea972933d3.mp3">先生に、作文を</span>３回<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/022_f68bc2c32f31.mp3">直させられました</span></strong>。（使役被動）</div></div>
+<div class="num-item"><span class="num">9</span><div class="num-body"><strong>盗む（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">ぬすむ</span>）</strong> — 偷 → <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/023_086f7472fedd.mp3">電車の中で、財布を</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/024_0e9d5b53636f.mp3">盗まれました</span></strong>。（受身・被害）</div></div>
+<div class="num-item"><span class="num">10</span><div class="num-body"><strong>驚く（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">おどろく</span>）</strong> — 驚訝 → <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/025_b85f9b6db0d4.mp3">彼の日本語の上手さに</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/026_a59720651ca2.mp3">驚かされました</span></strong>。（使役被動・不由自主）</div></div>
+<div class="num-item"><span class="num">11</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="感動する" data-audio="audio/day65/027_cb8e9e1ee575.mp3"><span class="jp" onclick="speak(this)" title="🔊 撳我讀">感動する</span><small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">かんどうする</span>）</small></span><strong> — 感動 → <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/028_6e9b27eb41e1.mp3">その映画を見て、</span></strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/029_3e35f01e2fe5.mp3">感動させられました</span>**。（不由自主）</div></div>
+<div class="num-item"><span class="num">12</span><div class="num-body"><strong>笑う（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">わらう</span>）</strong> — 笑 → <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/030_cc0e49c1e067.mp3">みんなに、私の失敗を</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/031_b7b48795e438.mp3">笑われました</span></strong>。（受身・被害）</div></div>
+<p>💡 留意第 6、10 題：<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/018_7d24e1cecbe5.mp3">運ばされました</span></strong>（被迫搬）、<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/026_a59720651ca2.mp3">驚かされました</span></strong>（不由得驚訝）—— 同一個形，一個係「被迫做」，一個係「自然反應」。呢個就係 <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/032_97973ffa77f8.mp3">させられる</span> 嘅兩種用法。</p>
+<hr>
+<p><strong>✍️ 文法① 三問判斷法（今晚最重要嘅一段）</strong></p>
+<p>見到一句，唔好即刻諗形，先問自己三條問題：</p>
+<p><strong>第一問：句子主語係「做」定「被做」？</strong></p>
+<ul>
+<li>主語<strong>做</strong>動作 → 去第二問</li>
+<li>主語<strong>收</strong>動作（即係動作落喺主語身上）→ <strong>受身 <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/033_6ad5f702376e.mp3">られる</span></strong></li>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/034_e5dae7b8615c.mp3">私は先生に</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/035_133c9b9a99e5.mp3">ほめられた</span></strong>。（我被讚）</li>
+<li>財布を<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/036_7e45f045a12a.mp3">盗まれた</span></strong>。（我被偷）</li>
+</ul>
+<p><strong>第二問：動作係主語自己想，定人叫？</strong></p>
+<ul>
+<li>主語自己決定 → <strong>普通形／<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="使役" data-audio="audio/day65/002_060fb5afffb0.mp3">使役<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">させる</span>）</small></span></strong></li>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/037_572e6b226b18.mp3">部長は私に</span>残業<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/038_779b40b9196e.mp3">させた</span></strong>。（部長叫我做，主語＝部長）</li>
+<li>主語唔情願，係被人叫 → <strong>使役被動 <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/032_97973ffa77f8.mp3">させられる</span></strong></li>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/039_3b1520f43fba.mp3">私は部長に</span>残業<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/040_93bbd4141b3c.mp3">させられた</span></strong>。（我被迫做）</li>
+</ul>
+<p><strong>第三問（補充）：係「被迫」定「不由自主」？</strong></p>
+<ul>
+<li>被迫 → <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/032_97973ffa77f8.mp3">させられる</span>（人に～<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/032_97973ffa77f8.mp3">させられる</span>）</li>
+<li>不由自主（心理反應）→ <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/032_97973ffa77f8.mp3">させられる</span>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/042_c0941af015f0.mp3">考えさせられる、感動させられる、驚かされる</span>）</li>
+</ul>
+<p><strong>一個場面，三個鏡頭（背熟呢組）</strong></p>
+<ul>
+<li><strong>使役</strong>：課長は私<strong>に</strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/043_2cb49d8253b1.mp3">コピーを</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/044_b4d00c3a82f4.mp3">取らせた</span></strong>。（課長叫我影印 —— 主角課長）</li>
+<li><strong>受身</strong>：私は課長<strong>に</strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/043_2cb49d8253b1.mp3">コピーを</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/045_38166d2d070a.mp3">取られた</span></strong>。（我嘅影印紙被人攞走 —— 我受害）</li>
+<li><strong>使役被動</strong>：私は課長<strong>に</strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/043_2cb49d8253b1.mp3">コピーを</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/046_7c6809808d12.mp3">取らされた</span></strong>。（我被逼去影印 —— 主角我，做嘅係我）</li>
+</ul>
+<p>⚠️ 第 2、3 句只差一個音：<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/045_38166d2d070a.mp3">取られた</span> vs <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/046_7c6809808d12.mp3">取らされた</span></strong>。聽解最愛用呢個位。</p>
+<hr>
+<p><strong>✍️ 文法② 助詞 に／を 精確規則 + 四個常見錯</strong></p>
+<p><strong>規則一：使役嘅對象，自動詞用「を」，他動詞用「に」</strong></p>
+<ul>
+<li>自動詞（移動）：母は子供<strong>を</strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/047_1b81d158e0fc.mp3">買い物に</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/048_f701ee55d33a.mp3">行かせた</span></strong>。</li>
+<li>他動詞：母は子供<strong>に</strong>野菜<strong>を</strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/049_58723ee97012.mp3">食べさせた。</span></li>
+<li>（注意：他動詞都可以用「を」，但意思會變「逼」嘅語感，N4 先記「自動詞を／他動詞に」最穩。）</li>
+</ul>
+<p><strong>規則二：受身嘅動作主用「に」</strong></p>
+<ul>
+<li>私は先生<strong>に</strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/050_202afbbbc063.mp3">作文を直された。</span></li>
+</ul>
+<p><strong>規則三：使役被動嘅「搞事者」用「に」，原本賓語「を」照留</strong></p>
+<ul>
+<li>私は店長<strong>に</strong>荷物<strong>を</strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/051_e759c78ae486.mp3">運ばされた。</span></li>
+</ul>
+<p><strong>四個常見錯（全部要認得）</strong></p>
+<div class="num-item"><span class="num">1</span><div class="num-body">✗ 食べ<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/052_404cb6778755.mp3">らされた</span></strong> → ✓ 食べ<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/040_93bbd4141b3c.mp3">させられた</span></strong>（一段動詞冇縮約）</div></div>
+<div class="num-item"><span class="num">2</span><div class="num-body">✗ <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/053_9de7cb2aa708.mp3">私は友達に</span>１時間<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/054_12c043d35c74.mp3">待たせました</span></strong> → ✓ <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/055_cfd384058795.mp3">待たされました</span></strong>（主語係「我」就要用被動）</div></div>
+<div class="num-item"><span class="num">3</span><div class="num-body">✗ <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/037_572e6b226b18.mp3">部長は私に</span>残業<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/040_93bbd4141b3c.mp3">させられた</span></strong> → ✓ <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/037_572e6b226b18.mp3">部長は私に</span>残業<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/038_779b40b9196e.mp3">させた</span></strong>（主語係部長，唔可以用被動）</div></div>
+<div class="num-item"><span class="num">4</span><div class="num-body">一段動詞嘅 <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/033_6ad5f702376e.mp3">られる</span></strong> 一身兼兩職：可能同受身同形。<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/056_d60079cba636.mp3">食べられる</span></strong>＝「食得」或「被食」，要靠前文判斷；想講「被迫食」一定要 <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/057_0d4c586d0051.mp3">食べさせられる</span></strong>。</div></div>
+<p><strong>🖊️ 造句練習（答案文末，用指定嘅形）</strong></p>
+<div class="num-item"><span class="num">1</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/058_1fcfb531c588.mp3">店長は私に重い荷物を運ばせます。</span>→ <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/059_1182eca80270.mp3">私は店長に重い荷物を</span>＿＿＿＿。（使役被動）</div></div>
+<div class="num-item"><span class="num">2</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/060_77d630d54f9d.mp3">田中さんは私の時計を壊しました。</span>→ <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/061_182c34ebb87f.mp3">私は田中さんに時計を</span>＿＿＿＿。（受身）</div></div>
+<div class="num-item"><span class="num">3</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/062_5f55812d33f4.mp3">先生は学生に作文を</span>３<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/063_641c91941b04.mp3">回直させます。</span>→ <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/064_1fcb6d856ecd.mp3">学生は先生に作文を</span>３回＿＿＿＿。（使役被動）</div></div>
+<hr>
+<p><strong>🈴 漢字 7 個</strong></p>
+<div class="num-item"><span class="num">1</span><div class="num-body"><strong>叱</strong>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/066_919b7f53fe35.mp3">シツ</span>／<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/067_1ab201aa5848.mp3">しか・る</span>）— 叱る、<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="叱責" data-audio="audio/day65/065_713ea60fd9f1.mp3">叱責<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">しっせき</span>）</small></span></div></div>
+<div class="num-item"><span class="num">2</span><div class="num-body"><strong>褒</strong>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/070_6711a8d668b6.mp3">ホウ</span>／<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/071_f84541624890.mp3">ほ・める</span>）— <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/006_c8a0eb5b37ed.mp3">褒める、</span><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="褒美" data-audio="audio/day65/068_364d36205df0.mp3">褒美<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">ほうび</span>）</small></span>、<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="褒賞" data-audio="audio/day65/069_a72566acb3ad.mp3">褒賞<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">ほうしょう</span>）</small></span></div></div>
+<div class="num-item"><span class="num">3</span><div class="num-body"><strong>頼</strong>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/074_2de8b3ce3ef7.mp3">ライ</span>／<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/075_74e7655e79a7.mp3">たの・む、たよ・る</span>）— 頼む、<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="信頼" data-audio="audio/day65/073_6375e3c6b8dd.mp3">信頼<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">しんらい</span>）</small></span>、頼る</div></div>
+<div class="num-item"><span class="num">4</span><div class="num-body"><strong>任</strong>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/078_2b87a4e66cc7.mp3">ニン</span>／<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/079_a03fd45264fc.mp3">まか・せる、まか・す</span>）— <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/012_c4818ff4faec.mp3">任せる、</span><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="責任" data-audio="audio/day65/076_fb6f73ee9405.mp3">責任<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">せきにん</span>）</small></span>、<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="任命" data-audio="audio/day65/077_9d83f8b03c89.mp3">任命<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">にんめい</span>）</small></span></div></div>
+<div class="num-item"><span class="num">5</span><div class="num-body"><strong>壊</strong>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/082_23cb6b6e3d40.mp3">カイ</span>／<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/083_7cac19e71a8d.mp3">こわ・す、こわ・れる</span>）— <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/084_933f6fe9176d.mp3">壊す、壊れる、</span><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="破壊" data-audio="audio/day65/081_b7c5c095784d.mp3">破壊<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">はかい</span>）</small></span></div></div>
+<div class="num-item"><span class="num">6</span><div class="num-body"><strong>盗</strong>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/087_0acf13e2171a.mp3">トウ</span>／<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/088_79d77fda3679.mp3">ぬす・む</span>）— 盗む、<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="盗難" data-audio="audio/day65/085_f19862ef0d2d.mp3">盗難<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">とうなん</span>）</small></span>、<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="強盗" data-audio="audio/day65/086_b3ee8123a1c8.mp3">強盗<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">ごうとう</span>）</small></span></div></div>
+<div class="num-item"><span class="num">7</span><div class="num-body"><strong>驚</strong>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/090_ad66583ad13f.mp3">キョウ</span>／<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/091_d5acc8cdd4c0.mp3">おどろ・く、おどろ・かす</span>）— <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/092_2f0727c6b611.mp3">驚く、驚かす、</span><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="驚異" data-audio="audio/day65/089_209777486d8b.mp3">驚異<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">きょうい</span>）</small></span></div></div>
+<p>⚠️ 三個易錯位：</p>
+<ul>
+<li><strong>壊</strong> 音讀只有 <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/082_23cb6b6e3d40.mp3">カイ</span></strong>（破壊、崩壊 <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/093_57b375de806e.mp3">ほうかい</span>）；訓讀自動詞 <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/094_96bcf1066345.mp3">こわ・れる</span></strong>、他動詞 <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/095_6b3b5b7a7f75.mp3">こわ・す</span></strong> —— <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/096_c34da08306da.mp3">「壊れる</span>／壊す」係自他配對，同「直る／直す」一樣。</li>
+<li><strong>任</strong> 訓讀有兩個：<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/097_714880a4e276.mp3">まか・せる</span></strong>（交畀人做，一段）同 <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/098_f171b784441a.mp3">まか・す</span></strong>（五段，書面語）。N4 用 <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/012_c4818ff4faec.mp3">任せる</span></strong> 就夠。</li>
+<li><strong>盗</strong> 音讀 <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/087_0acf13e2171a.mp3">トウ</span></strong>，「<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="盗難" data-audio="audio/day65/085_f19862ef0d2d.mp3">盗難<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">とうなん</span>）</small></span>」係報紙常見字；「<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="強盗" data-audio="audio/day65/086_b3ee8123a1c8.mp3">強盗<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">ごうとう</span>）</small></span>」係人，唔係事件。</li>
+</ul>
+<hr>
+<p><strong>👂 聽讀任務：短文〈<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/099_8c9db873e914.mp3">厳しい</span>先輩〉</strong></p>
+<p>先睇一次漢字，然後<strong>出聲讀兩次</strong>，<span class="jp" onclick="speak(this)" title="🔊 撳我讀">第二次試下唔望中譯。讀嘅時候用手指數下有幾多個「される</span>／<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/100_0d05318f947e.mp3">させられる」。</span></p>
+<p>&gt; <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/101_d7e8cd96631e.mp3">私のチームには、田中さんという厳しい先輩がいます。</span></p>
+<p>&gt; <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/102_d3a486e77f69.mp3">田中さんはいつも、後輩に難しい仕事を任せます。</span></p>
+<p>&gt; <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/103_5a4b631fedac.mp3">それで、後輩たちは田中さんに、毎日たくさんの仕事をさせられています。</span></p>
+<p>&gt; <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/104_d7ddc142e27a.mp3">昨日も、新人の王さんが、田中さんに「この資料を今日中に直せ」と言われました。</span></p>
+<p>&gt; <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/105_060d533f3c80.mp3">王さんは仕方なく、残業して資料を直させられました。</span></p>
+<p>&gt; <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/106_7e0ebe425489.mp3">でも、王さんが直した資料は、とてもきれいでした。</span></p>
+<p>&gt; <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/107_14179769541e.mp3">次の日、部長は王さんに、みんなの前でスピーチをさせました。</span></p>
+<p>&gt; <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/108_8057edc30b42.mp3">王さんは緊張しましたが、上手に話しました。</span></p>
+<p>&gt; <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/109_b9e371a37a84.mp3">田中さんは、少し悔しそうでした。</span></p>
+<p>&gt; <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/110_1211f991d7e5.mp3">でも、王さんは「田中さんに厳しく教えてもらったから、今の自分があります」と言いました。</span></p>
+<p>&gt; <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/111_61ffb3b378bb.mp3">それを聞いて、私は感動させられました。</span></p>
+<p><strong>四個必捉位</strong></p>
+<ul>
+<li>「仕事を<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/112_57a762a71bf8.mp3">させられています</span></strong>」—— 被迫（持續）。</li>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/113_fbc90d53f7fc.mp3">「直せ」と</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/114_a2e6775c2659.mp3">言われました</span></strong> —— 受身：被人講（命令）。</li>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/115_fdf3d5cbc3a2.mp3">「スピーチを</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/116_7316ff6dd000.mp3">させました</span></strong>」—— 使役：部長安排，主語係部長。</li>
+<li>「<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/029_3e35f01e2fe5.mp3">感動させられました</span></strong>」—— 不由自主，唔係被迫。</li>
+</ul>
+<p><strong>📝 3 題實戰</strong></p>
+<p><strong>① <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/117_a229dfe77d68.mp3">田中さんは後輩にどうしますか。</span></strong></p>
+<div class="num-item"><span class="num">1</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/118_b3abf3006307.mp3">難しい仕事を任せる</span>　2. <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/119_d60430d56375.mp3">仕事を全部自分でする</span>　3. <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/120_7cf23ad3b977.mp3">後輩を褒める</span>　4. <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/121_ebccb1d52366.mp3">後輩に謝る</span></div></div>
+<p><strong>② <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/122_74d68a3f31c8.mp3">王さんはなぜ残業しましたか。</span></strong></p>
+<div class="num-item"><span class="num">1</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/123_7189007ced2d.mp3">自分のミスを謝りたかったから</span>　2. <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/124_61aac73da5a1.mp3">田中さんに資料を直させられたから</span>　3. <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/125_82234876fc14.mp3">部長に頼まれたから</span>　4. <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/126_abc281875907.mp3">給料が欲しかったから</span></div></div>
+<p><strong>③ <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/127_19c32d234c9b.mp3">「感動させられました」とありますが、どんな意味ですか。</span></strong></p>
+<div class="num-item"><span class="num">1</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/128_ebebd7a7f8a5.mp3">無理に感動させられた</span>　2. <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/129_cab438ef3a6a.mp3">自然に感動してしまった</span>　3. <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/130_4dccdedebc41.mp3">感動してはいけないと言われた</span>　4. <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/131_d4fca816a808.mp3">感動を我慢した</span></div></div>
+<hr>
+<p><strong>📥 答案與解析</strong></p>
+<p><strong>造句</strong></p>
+<div class="num-item"><span class="num">1</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/059_1182eca80270.mp3">私は店長に重い荷物を</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/132_3177484ca725.mp3">運ばされます</span></strong>。（運ぶ → <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/133_ae792cfb1fd6.mp3">運ばせられる</span> → 縮約 <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/134_e3fb44e9ab77.mp3">運ばされる</span>；搞事者用「に」）</div></div>
+<div class="num-item"><span class="num">2</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/061_182c34ebb87f.mp3">私は田中さんに時計を</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/020_9e3d021ecff8.mp3">壊されました</span></strong>。（受身・被害：我嘅嘢被人弄壞）</div></div>
+<div class="num-item"><span class="num">3</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/064_1fcb6d856ecd.mp3">学生は先生に作文を</span>３回<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/135_1aa62b5d6ee2.mp3">直させられます</span></strong>。（直す → <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/136_859036ce35a7.mp3">直させられる</span>；過去就寫 <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/022_f68bc2c32f31.mp3">直させられました</span>）</div></div>
+<p><strong>① → 1</strong> — <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/137_e959113e10ce.mp3">原文「後輩に難しい仕事を任せます」。</span>✗ 2 相反；✗ 3 文中冇讚後輩；✗ 4 冇道歉。</p>
+<p><strong>② → 2</strong> — <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/138_31444ae41643.mp3">原文「王さんは仕方なく、残業して資料を直させられました」。</span>✗ 1、3、4 全部冇提。</p>
+<p><strong>③ → 2</strong> — <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/032_97973ffa77f8.mp3">させられる</span> 嘅第二用法「不由自主」：<span class="jp" onclick="speak(this)" title="🔊 撳我讀">聽到王さん</span>嘅話，自然受感動。✗ 1 係「被迫」，同文中語感相反。</p>
+<p><strong>🔁 昨日三個造句重溫</strong>：残業<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/139_b28c857539dc.mp3">させられます</span></strong>／漢字を１０回<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/140_76d8ca3f8811.mp3">書かされます</span></strong>／１時間<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/055_cfd384058795.mp3">待たされました</span></strong>。全部係「我被迫」，主語係我、搞事者用「に」。</p>
+<p><strong>分數參考</strong>：3 題全對＝三形已分得清，明日測驗可以放心；中 2 題＝今晚再讀短文一次，<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/114_a2e6775c2659.mp3">特別留意「言われました」同「させました」</span>嘅主語；1 題或以下＝返去文法①「三問判斷法」，用手指指住每句問「邊個做」。</p>
+<hr>
+<p><strong>📋 今日小結</strong></p>
+<div class="num-item"><span class="num">1</span><div class="num-body"><strong>三問判斷法</strong>：主語做定被做 → 自己想定人叫 → 被迫定不由自主。</div></div>
+<div class="num-item"><span class="num">2</span><div class="num-body"><strong>一組三鏡頭</strong>：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/141_abb393a71f6f.mp3">課長は私にコピーを</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/044_b4d00c3a82f4.mp3">取らせた</span></strong>（使役）／<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/142_093b6a5a9d5a.mp3">私は課長にコピーを</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/045_38166d2d070a.mp3">取られた</span></strong>（受身）／<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/142_093b6a5a9d5a.mp3">私は課長にコピーを</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/046_7c6809808d12.mp3">取らされた</span></strong>（使役被動）。</div></div>
+<div class="num-item"><span class="num">3</span><div class="num-body"><strong>助詞</strong>：使役 <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/143_d16232698b01.mp3">自動詞用「を」、他動詞用「に」</span>；受身動作主用「に」；<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/002_060fb5afffb0.mp3">使役被動搞事者用「に」、賓語「を」</span>照留。</div></div>
+<div class="num-item"><span class="num">4</span><div class="num-body"><strong>最易錯</strong>：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/145_5c8d876a6976.mp3">食べらされる</span> ✗<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/146_f22e86d4df91.mp3">、待たせました</span>（主語係我時）✗、部長は…<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/040_93bbd4141b3c.mp3">させられた</span> ✗。</div></div>
+<div class="num-item"><span class="num">5</span><div class="num-body"><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/032_97973ffa77f8.mp3">させられる</span> 兩義</strong>：被迫（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/147_4c4234c18922.mp3">残業させられた</span>）＋ 不由自主（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/148_5367dcd3eaef.mp3">感動させられた、驚かされた</span>）。</div></div>
+<p><strong>明日（Day 66，星期六）</strong>：<strong>本週總複習 + 5 題小測驗</strong>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/000_749f5b789f9c.mp3">受身・使役・</span>使役被動 全覆蓋，包括助詞同縮約）。今晚臨睡前，<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/040_93bbd4141b3c.mp3">試下用「させられた」</span>講一件今日發生嘅事，一句就夠。</p>
+<p>一句收工：<strong>「三個形唔係三條路，係同一件事嘅三個鏡頭 —— 揀錯鏡頭，句子就講錯人。」</strong> <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day65/149_96d018df4cc7.mp3">お疲れ様でした！</span>💪</p>
+<a class="back" href="index.html">← 返回目錄</a>
+</main>
+<script>
+var _audio=null, _last=null;
+function speak(el){
+  try{
+    var mp3=el.dataset.audio;
+    if(mp3){
+      if(_audio && _last===el && !_audio.paused){_audio.pause();_audio.currentTime=0;el.classList.remove('speaking');return;}
+      if(_audio){_audio.pause();}
+      _audio=new Audio(mp3);_last=el;
+      el.classList.add('speaking');
+      _audio.onended=function(){el.classList.remove('speaking');};
+      _audio.play();
+      return;
+    }
+    var t=(el.dataset.speak||el.textContent||'').replace(/\s+/g,' ').trim();
+    if(!('speechSynthesis' in window))return;
+    var u=new SpeechSynthesisUtterance(t);u.lang='ja-JP';u.rate=0.85;
+    speechSynthesis.cancel();speechSynthesis.speak(u);
+    el.classList.add('speaking');
+    u.onend=function(){el.classList.remove('speaking');};
+  }catch(e){}
+}
+</script>
+</body>
+</html>
