@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#6366f1">
+<title>Day 68 ｜ 日語 N4</title>
+<style>
+:root {
+  --bg:#f4f5fb; --card:#ffffff; --text:#1e2235; --muted:#8b90a7;
+  --primary:#6366f1; --primary-soft:#eef0ff; --radius:16px;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:-apple-system,"PingFang TC","Noto Sans TC","Hiragino Sans",sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
+nav { position:sticky; top:0; z-index:20; background:rgba(99,102,241,.92); backdrop-filter:blur(12px); color:#fff; padding:.85rem 1rem; display:flex; justify-content:space-between; align-items:center; }
+nav .title { font-weight:800; font-size:.98rem; }
+nav a { color:#fff; text-decoration:none; font-size:.82rem; background:rgba(255,255,255,.18); padding:.4rem .85rem; border-radius:99px; }
+.hero { background:linear-gradient(140deg,#6366f1,#8b5cf6); color:#fff; padding:1.6rem 1.2rem 1.4rem; border-radius:0 0 26px 26px; }
+.hero .day-label { font-size:.8rem; opacity:.85; letter-spacing:1px; }
+.hero h1 { font-size:1.5rem; font-weight:800; margin:.2rem 0; }
+.hero .theme { font-size:.8rem; opacity:.9; margin-top:.3rem; }
+main { max-width:600px; margin:0 auto; padding:1.1rem 1rem 4rem; }
+h2 { font-size:1.02rem; margin:1.6rem 0 .7rem; color:var(--primary); font-weight:800; display:flex; align-items:center; gap:.45rem; }
+h2::before { content:""; width:4px; height:1.05em; background:linear-gradient(180deg,#6366f1,#a855f7); border-radius:4px; }
+h3 { font-size:.95rem; margin:1.1rem 0 .45rem; color:#3f4664; }
+p { margin:.5rem 0; font-size:.92rem; }
+ul { margin:.4rem 0 .4rem 1.25rem; }
+li { margin:.3rem 0; font-size:.9rem; }
+hr { border:none; border-top:1.5px dashed #e3e6f2; margin:1.3rem 0; }
+.table-wrap { overflow-x:auto; margin:.8rem 0; border-radius:12px; box-shadow:0 0 0 1px #e8eaf5; }
+table { border-collapse:collapse; width:100%; font-size:.83rem; background:#fff; border-radius:12px; overflow:hidden; }
+th, td { padding:.5rem .7rem; text-align:left; border-bottom:1px solid #eef0f7; }
+th { background:var(--primary-soft); color:#4338ca; font-size:.8rem; }
+tr:last-child td { border-bottom:none; }
+code { background:var(--primary-soft); color:#4338ca; padding:.12rem .4rem; border-radius:6px; font-size:.88em; }
+strong { color:#2f3560; }
+.num-item { display:flex; gap:.65rem; padding:.55rem .7rem; border-radius:12px; margin:.3rem 0; background:#fafbfe; }
+.num { flex-shrink:0; width:26px; height:26px; border-radius:50%; background:var(--primary-soft); color:var(--primary); font-weight:800; font-size:.78rem; display:flex; align-items:center; justify-content:center; margin-top:.15rem; }
+.num-body { font-size:.9rem; }
+.jp { cursor:pointer; border-bottom:1.5px dotted #a5b4fc; transition:background .15s; }
+.jp:active, .jp.speaking { background:var(--primary-soft); border-bottom-color:var(--primary); }
+.tts-hint { font-size:.72rem; color:#5b6072; background:var(--primary-soft); border-radius:10px; padding:.45rem .8rem; margin:0 0 1rem; }
+.back { display:block; text-align:center; background:var(--primary); color:#fff; text-decoration:none; padding:.85rem; border-radius:14px; font-weight:700; font-size:.9rem; margin-top:1.4rem; }
+</style>
+</head>
+<body>
+<nav><span class="title">🇯🇵 N4 ｜ Day 68</span><a href="index.html">目錄</a></nav>
+<div class="hero">
+  <div class="day-label">DAY 68 / 182 ｜ 2026-12-07</div>
+  <h1>今日研讀內容</h1>
+  <div class="theme">第 12 週開始：新聞體受身 ＋ 請求解句型（させてください／させていただきます）</div>
+</div>
+<main>
+<div class="tts-hint">🔊 撳任何日文（虛線底線）都會即時讀出，再撳一下停止</div>
+<p>📅 <strong>今日進度：第 68 日 / 182</strong>｜Phase 2：N4 文法核心前半｜<strong>第 12 週開始：新聞體受身 ＋ 請求解句型（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/000_23f2bacb217b.mp3">させてください</span>／<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/001_53c9c6d9b3d2.mp3">させていただきます</span>）</strong></p>
+<p>今日係 <strong>第 68 日（星期一）</strong>，第 12 週第一日。尋晚耳朵熱身完，今日要將被動形「由個人情緒升級到書面語」——你之後做閱讀、睇 NHK News Web Easy，第一句通常就係 <code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/002_542fb83b5119.mp3">〜が開かれました</span></code>、<code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/003_64e93749cdbd.mp3">〜と発表されました</span></code>。呢種被動冇「受害」味，純粹係<strong>新聞腔</strong>，唔識就成篇睇唔明。</p>
+<p>同時今日補一個香港人好少練、但 N4 聽解同商務場合一定出嘅句型：<strong><code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/004_79645cd3f08e.mp3">〜させてください</span></code> / <code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/005_8d62eec0ef79.mp3">〜させていただきます</span></code></strong>（請俾我做／我嚟做）。呢兩個同一句 <code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/006_4e2ac4ae1d92.mp3">〜てください</span></code>（請你做）只差一個 <code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/007_ee22872b583b.mp3">させ</span></code>，方向完全相反。</p>
+<p><strong>⏱ 今日安排（約 70 分鐘）</strong></p>
+<ul>
+<li>📖 單字 12 個 — 15 分鐘（全部係新聞高頻名詞）</li>
+<li>✍️ 文法 2 點 — 30 分鐘</li>
+<li>🈴 漢字 7 個 — 15 分鐘</li>
+<li>👂 新聞短文聽讀 — 10 分鐘</li>
+</ul>
+<hr>
+<p><strong>📖 單字 12 個（新聞・報告類）</strong></p>
+<div class="num-item"><span class="num">1</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="発表" data-audio="audio/day68/008_c42664d5a986.mp3">発表<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">はっぴょう</span>）</small></span>** — 發表、公布（名詞／<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/046_fdb567ffcf4f.mp3">する</span>動詞）<br>例：<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/010_6fb9111776b5.mp3">新しい計画が発表されました。</span></strong>（新計劃已經公布咗。）</div></div>
+<p><em>💡 今日重點：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/011_e5bbdc40ac98.mp3">主動講「会社が発表しました」</span>，<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/012_3b5749034e78.mp3">新聞就寫「〜が発表されました」。</span></em></p>
+<div class="num-item"><span class="num">2</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="会議" data-audio="audio/day68/013_af28aaa0dc0b.mp3">会議<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">かいぎ</span>）</small></span>** — 會議<br>例：<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/014_5a3bafad2b4e.mp3">会議は明日の十時に開かれます。</span></strong>（會議聽日十點開始。）</div></div>
+<div class="num-item"><span class="num">3</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="開催" data-audio="audio/day68/015_7c97de261bf0.mp3">開催<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">かいさい</span>）</small></span>** — 舉辦（活動、比賽、展覽用；唔用於「開會」）<br>例：<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/016_9f34b7b43a2e.mp3">夏祭りは駅前の公園で開催されます。</span></strong>（夏日祭喺站前公園舉辦。）</div></div>
+<p><em>💡 會議用「開く／行う」，<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/017_83c73f2af93b.mp3">活動用「開催する」</span>——分清楚就唔會寫出怪句。</em></p>
+<div class="num-item"><span class="num">4</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="建設" data-audio="audio/day68/018_9aea786f76a3.mp3">建設<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">けんせつ</span>）</small></span>** — 建設（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/046_fdb567ffcf4f.mp3">する</span>動詞）<br>例：<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/019_26a0e808422b.mp3">今、駅の前に新しいビルが建設されています。</span></strong>（而家站前面起緊新大樓。）</div></div>
+<div class="num-item"><span class="num">5</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="輸出" data-audio="audio/day68/020_6380912cb8ff.mp3">輸出<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">ゆしゅつ</span>）</small></span>** — 出口（貨物）<br>例：<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/021_27381510d15a.mp3">この車は日本から輸出されています。</span></strong>（呢款車由日本出口。）</div></div>
+<p><em>💡 讀音 <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/023_449d55e9c42b.mp3">ゆしゅつ</span>——「輸出」同「<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="輸入" data-audio="audio/day68/022_cef9266f59f6.mp3">輸入<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">ゆにゅう</span>）</small></span>」係一對，都讀 ゆ 開頭。</em></p>
+<div class="num-item"><span class="num">6</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="輸入" data-audio="audio/day68/022_cef9266f59f6.mp3">輸入<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">ゆにゅう</span>）</small></span>** — 進口<br>例：<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/024_a7643cb94abf.mp3">果物の多くは外国から輸入されています。</span></strong>（大部分水果由外國進口。）</div></div>
+<p><em>💡 出口＝<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="輸出" data-audio="audio/day68/020_6380912cb8ff.mp3">輸出<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">ゆしゅつ</span>）</small></span>，入口＝<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="輸入" data-audio="audio/day68/022_cef9266f59f6.mp3">輸入<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">ゆにゅう</span>）</small></span>，一對記。</em></p>
+<div class="num-item"><span class="num">7</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="増加" data-audio="audio/day68/025_7ea1068effa0.mp3">増加<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">ぞうか</span>）</small></span>** — 增加（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/046_fdb567ffcf4f.mp3">する</span>動詞）<br>例：<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/026_e16a6d3c939d.mp3">外国人旅行者が増加しています。</span></strong>（外國旅客持續增加。）</div></div>
+<div class="num-item"><span class="num">8</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="減少" data-audio="audio/day68/027_272a0dbcc6f7.mp3">減少<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">げんしょう</span>）</small></span>** — 減少（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/046_fdb567ffcf4f.mp3">する</span>動詞）<br>例：<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/028_d69572079541.mp3">子どもの数が減少していると言われています。</span></strong>（據講小朋友人數喺減少。）</div></div>
+<p><em>💡 <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/029_85e7924ee6ff.mp3">「〜と言われています」</span>＝據講，係被動式轉述，新聞極常用。</em></p>
+<div class="num-item"><span class="num">9</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="事故" data-audio="audio/day68/030_13104533ded3.mp3">事故<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">じこ</span>）</small></span>** — 事故<br>例：<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/031_85f18ea8d852.mp3">昨日、この交差点で事故が起きました。</span></strong>（尋日呢個十字路口發生咗事故。）</div></div>
+<p><em>💡 事故係自動發生，<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/032_1c15ff3c0919.mp3">用「起きる」</span>；<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/030_13104533ded3.mp3">唔好寫「事故が起こされました」。</span></em></p>
+<div class="num-item"><span class="num">10</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="確認" data-audio="audio/day68/033_30749e25d5bb.mp3">確認<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">かくにん</span>）</small></span>** — 確認（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/046_fdb567ffcf4f.mp3">する</span>動詞）<br>例：<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/034_074ee8ac3c8d.mp3">事実かどうか、もう一度確認させてください。</span></strong>（係唔係事實，請俾我再確認一次。）</div></div>
+<p><em>💡 呢句已經用咗今日第二個文法：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/035_cc275d20580f.mp3">させてください。</span></em></p>
+<div class="num-item"><span class="num">11</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="説明" data-audio="audio/day68/036_d59c7687b28f.mp3">説明<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">せつめい</span>）</small></span>** — 說明（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/046_fdb567ffcf4f.mp3">する</span>動詞）<br>例：<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/037_02501c353191.mp3">この図を見ながら説明します。</span></strong>（我一邊睇呢張圖一邊說明。）</div></div>
+<div class="num-item"><span class="num">12</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="予定" data-audio="audio/day68/038_4a28951738a9.mp3">予定<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">よてい</span>）</small></span>** — 預定、計劃（名詞）<br>例：<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/039_613bf17c43b9.mp3">工事は来月完成する予定です。</span></strong>（工程預定下個月完成。）</div></div>
+<p><em>💡 <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/040_00daada3d77f.mp3">「〜する予定です」</span>＝打算／預定；<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/041_22cd3012a59d.mp3">新聞寫「〜される予定です」</span>（預定會被…）。</em></p>
+<hr>
+<p><strong>✍️ 文法①　新聞體受身（中立受身）</strong></p>
+<p><strong>接續：</strong>〈事物〉<strong>が</strong> ＋ 他動詞受身形（＋ 時／地點）</p>
+<p><strong>受身形點造：</strong></p>
+<ul>
+<li>五段：書く→書か<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/042_96a6b7d187ab.mp3">れる</span></strong>、開く→開か<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/042_96a6b7d187ab.mp3">れる</span></strong>、作る→作ら<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/042_96a6b7d187ab.mp3">れる</span></strong>、言う→言わ<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/042_96a6b7d187ab.mp3">れる</span></strong></li>
+<li>一段：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/043_c0200f2d0d83.mp3">建てる</span>→建て<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/044_6ad5f702376e.mp3">られる</span></strong>、見る→見<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/044_6ad5f702376e.mp3">られる</span></strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/045_275be4fa043f.mp3">、食べる</span>→食べ<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/044_6ad5f702376e.mp3">られる</span></strong></li>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/046_fdb567ffcf4f.mp3">する</span>→<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/047_dc023e34af1c.mp3">される</span></strong>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/048_b6b483593b58.mp3">発表する</span>→発表<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/047_dc023e34af1c.mp3">される</span></strong>、行う→行わ<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/042_96a6b7d187ab.mp3">れる</span></strong>）</li>
+<li>来る→来<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/044_6ad5f702376e.mp3">られる</span></strong></li>
+</ul>
+<p><strong>三個要點：</strong></p>
+<div class="num-item"><span class="num">1</span><div class="num-body">主語係<strong>事物</strong>，唔係人；做嘢嘅人通常唔提，要提就用 <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/049_f356c5b6c2a8.mp3">によって</span></strong>。</div></div>
+<div class="num-item"><span class="num">2</span><div class="num-body">中文多數譯成<strong>主動</strong>：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/050_3d1113b3730c.mp3">「会議が開かれました」</span>＝「開咗會」，唔係「會議被開」。唔好硬譯「被」字。</div></div>
+<div class="num-item"><span class="num">3</span><div class="num-body">新聞最常出嗰批：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/051_aabb72024b1a.mp3">開かれる、行われる、発表される、作られる、建てられる、売られる、使われる、言われる、考えられている。</span></div></div>
+<p><strong>例句：</strong></p>
+<div class="num-item"><span class="num">1</span><div class="num-body"><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/052_2fcfd2c6dbe2.mp3">会議は毎週金曜日に行われます。</span></strong>（會議每個禮拜五舉行。）</div></div>
+<div class="num-item"><span class="num">2</span><div class="num-body"><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/053_af8c35d84ac8.mp3">来年、大阪で万博が開かれます。</span></strong>（明年大阪舉辦萬博。）</div></div>
+<div class="num-item"><span class="num">3</span><div class="num-body"><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/054_9f8d68f2d5b6.mp3">新しい橋が完成したと発表されました。</span></strong>（當局公布新橋已經完工。）</div></div>
+<div class="num-item"><span class="num">4</span><div class="num-body"><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/055_b32c03e516b1.mp3">この寺は三百年前に建てられました。</span></strong>（呢間寺三百年前建成。）</div></div>
+<div class="num-item"><span class="num">5</span><div class="num-body"><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/056_5d3f5c409b11.mp3">この絵はピカソによって描かれました。</span></strong>（呢幅畫由畢加索所畫。）</div></div>
+<div class="num-item"><span class="num">6</span><div class="num-body"><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/057_b4deacf9b5b3.mp3">日本の車は世界中で売られています。</span></strong>（日本車喺全世界賣緊。）</div></div>
+<p><strong>📝 造句練習①</strong></p>
+<p>把下面主動句改成新聞體受身：</p>
+<p><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/058_73bbac18c8ec.mp3">「来年、大阪で万博を開きます。」</span></p>
+<p>（答案喺文末）</p>
+<hr>
+<p><strong>✍️ 文法②　<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/004_79645cd3f08e.mp3">〜させてください</span>／<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/005_8d62eec0ef79.mp3">〜させていただきます</span>（請俾我做／我嚟做）</strong></p>
+<p><strong>接續：</strong>動詞<strong>使役形</strong> ＋ <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/059_4dcb262cc905.mp3">てください</span>／<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/060_793a88f658b9.mp3">ていただきます</span></p>
+<p><strong>使役形點造：</strong></p>
+<ul>
+<li>五段：-a 段 ＋ <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/061_38accf7c71d7.mp3">せる</span>（書く→<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/062_7abe0529a84f.mp3">書かせる、待つ</span>→<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/063_78c2b47af440.mp3">待たせる、休む</span>→<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/064_5fd87dff611f.mp3">休ませる</span>）</li>
+<li>一段：＋ <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/065_904b6b1eb550.mp3">させる</span>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/066_0e3e309b0bfd.mp3">食べる</span>→<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/067_07c4fe078fab.mp3">食べさせる、見る</span>→<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/068_6bbe9598dd2d.mp3">見させる</span>）</li>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/046_fdb567ffcf4f.mp3">する</span>→<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/065_904b6b1eb550.mp3">させる</span></strong>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/069_2fd3f93ae92c.mp3">説明する</span>→<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/070_a50f910774f2.mp3">説明させる</span>）</li>
+<li>来る→<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/071_fd73b2a31ebe.mp3">来させる</span></strong>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/007_ee22872b583b.mp3">こさせる</span>）</li>
+</ul>
+<p><strong>兩個句型嘅分別：</strong></p>
+<div class="table-wrap"><table>
+<tr><th>句型</th><th>意思</th><th>場面</th></tr>
+<tr><td><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/004_79645cd3f08e.mp3">〜させてください</span></td><td>請<strong>准我</strong>做（請求許可）</td><td>日常・公司都用，語氣直接</td></tr>
+<tr><td><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/072_a2e4723b8726.mp3">〜させていただけませんか</span></td><td>可唔可以俾我做（更禮貌）</td><td>對上級、客戶</td></tr>
+<tr><td><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/005_8d62eec0ef79.mp3">〜させていただきます</span></td><td>我（得到允許後）<strong>會做</strong>（報告自己行動）</td><td>商務書信、會議、正式場合</td></tr>
+</table></div>
+<p><strong>最易錯位：</strong></p>
+<ul>
+<li><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/006_4e2ac4ae1d92.mp3">〜てください</span></strong> ＝ 請<strong>你</strong>做（我要求對方）</li>
+<li><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/004_79645cd3f08e.mp3">〜させてください</span></strong> ＝ 請<strong>俾我</strong>做（我請求許可）</li>
+<li>兩者主語方向完全相反，聽解最愛考。</li>
+</ul>
+<p><strong>例句：</strong></p>
+<div class="num-item"><span class="num">1</span><div class="num-body"><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/073_6834dc48598e.mp3">体の具合が悪いので、今日は早く帰らせてください。</span></strong>（我身體唔舒服，今日請俾我早啲走。）</div></div>
+<div class="num-item"><span class="num">2</span><div class="num-body"><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/074_e2403ae3081d.mp3">すみません、この件について少し説明させてください。</span></strong>（唔好意思，呢件事請俾我解釋一下。）</div></div>
+<div class="num-item"><span class="num">3</span><div class="num-body"><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/075_7bfd50cfd32b.mp3">では、私からご説明させていただきます。</span></strong>（咁就由我嚟說明。）</div></div>
+<div class="num-item"><span class="num">4</span><div class="num-body"><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/076_15b6c3c203e1.mp3">この件は私が担当させていただきます。</span></strong>（呢件事由我負責。）</div></div>
+<div class="num-item"><span class="num">5</span><div class="num-body"><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/077_1367bb3f3758.mp3">明日は休ませていただきます。</span></strong>（我聽日會休息 —— 商務請假講法。）</div></div>
+<div class="num-item"><span class="num">6</span><div class="num-body"><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/078_eb9e1acf452d.mp3">会議室を使わせていただけませんか。</span></strong>（可唔可以俾我用會議室？）</div></div>
+<p><strong>⚠️ 三個陷阱：</strong></p>
+<ul>
+<li>✗ <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/079_67981adde1e4.mp3">先生に説明させてください</span></strong> → 變成「請俾<strong>老師</strong>說明」。要講「可唔可以請老師說明」→ ✓ <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/080_e894932a70d5.mp3">先生に説明していただけませんか。</span></strong></li>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/001_53c9c6d9b3d2.mp3">「させていただきます」</span>唔好句句用（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/081_b13b9ad33ed6.mp3">日本叫「させていただきます</span> 過剩」）。簡單嘅嘢講 ✓ <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/082_41b3cb87d8a6.mp3">私が説明いたします</span></strong> 就夠。</li>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="使役被動" data-audio="audio/day68/083_c605d737cb0a.mp3">使役被動<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">させられる</span>）</small></span>係「被迫」，同今日嘅「請俾我做」只差一個字，語氣天差地別：<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/084_832e7f66e869.mp3">残業させられました</span></strong>（被迫加班）× <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/085_2ab94e13d0cf.mp3">残業させてください</span></strong>（請俾我加班）。</li>
+</ul>
+<p><strong>📝 造句練習②</strong></p>
+<p>中譯日：「我身體唔舒服，聽日請俾我休息。」</p>
+<p>（答案喺文末）</p>
+<hr>
+<p><strong>🈴 漢字 7 個（新聞高頻）</strong></p>
+<div class="num-item"><span class="num">1</span><div class="num-body"><strong>発</strong>　音：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/086_eb12e0d87dbb.mp3">ハツ・ホツ</span>　訓：た.つ<br>例詞：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="発表" data-audio="audio/day68/008_c42664d5a986.mp3">発表<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">はっぴょう</span>）</small></span>**、<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="出発" data-audio="audio/day68/087_387b76daf589.mp3">出発<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">しゅっぱつ</span>）</small></span>、<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="発車" data-audio="audio/day68/088_26fe0d0c92ba.mp3">発車<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">はっしゃ</span>）</small></span></div></div>
+<div class="num-item"><span class="num">2</span><div class="num-body"><strong>表</strong>　音：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/089_a7717023309a.mp3">ヒョウ</span>　訓：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/090_d52fe30a93d8.mp3">おもて・あらわ</span>.す<br>例詞：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="発表" data-audio="audio/day68/008_c42664d5a986.mp3">発表<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">はっぴょう</span>）</small></span>**、表（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/091_b3c4ff205ce2.mp3">おもて</span>／表面）、表す（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/092_4781a4bcb868.mp3">あらわす</span>／表達）</div></div>
+<div class="num-item"><span class="num">3</span><div class="num-body"><strong>開</strong>　音：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/093_23cb6b6e3d40.mp3">カイ</span>　訓：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/094_5ec346133368.mp3">ひら</span>.<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/095_0d3d178da2b7.mp3">く・あ</span>.<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/096_a976dae4263a.mp3">ける</span><br>例詞：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="開会" data-audio="audio/day68/097_943cc89672a0.mp3">開会<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">かいかい</span>）</small></span>**、<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="開店" data-audio="audio/day68/098_72588b928397.mp3">開店<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">かいてん</span>）</small></span>、開く（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/099_6470ac3391a0.mp3">ひらく</span>／打開、舉辦）</div></div>
+<div class="num-item"><span class="num">4</span><div class="num-body"><strong>建</strong>　音：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/100_cbf54de43833.mp3">ケン</span>　訓：た.<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/101_cb488a7b4c04.mp3">てる・た</span>.つ<br>例詞：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="建設" data-audio="audio/day68/018_9aea786f76a3.mp3">建設<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">けんせつ</span>）</small></span>**、<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="建物" data-audio="audio/day68/102_cf1fa0e7e5b5.mp3">建物<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">たてもの</span>）</small></span><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/103_eabf714c9742.mp3">、建てる</span>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/104_21b53cac0aa3.mp3">たてる</span>／興建）</div></div>
+<div class="num-item"><span class="num">5</span><div class="num-body"><strong>増</strong>　音：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/105_0748e1324001.mp3">ゾウ</span>　訓：ふ.<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/106_52218c9e93c8.mp3">える・ふ</span>.<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/107_050f430ba30c.mp3">やす</span><br>例詞：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="増加" data-audio="audio/day68/025_7ea1068effa0.mp3">増加<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">ぞうか</span>）</small></span>**<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/108_f52a341c52d0.mp3">、増える</span>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/109_81cf59c25b1e.mp3">ふえる</span>／自動）<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/110_155f311d65bc.mp3">、増やす</span>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/111_a8bc1a858528.mp3">ふやす</span>／他動）</div></div>
+<div class="num-item"><span class="num">6</span><div class="num-body"><strong>減</strong>　音：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/112_efd82c5d465a.mp3">ゲン</span>　訓：へ.<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/113_b4d98db5eafe.mp3">る・へ</span>.<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/114_ba6866f99c48.mp3">らす</span><br>例詞：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="減少" data-audio="audio/day68/027_272a0dbcc6f7.mp3">減少<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">げんしょう</span>）</small></span>**、減る（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/115_cb25f2b90cfb.mp3">へる</span>／自動）<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/116_34d52871c4d9.mp3">、減らす</span>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/117_1908b04e8f06.mp3">へらす</span>／他動）</div></div>
+<div class="num-item"><span class="num">7</span><div class="num-body"><strong>確</strong>　音：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/118_5f5aee1f675f.mp3">カク</span>　訓：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/119_5afb4174ed51.mp3">たし</span>.<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/120_ce55e8af8902.mp3">か・たし</span>.<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/121_420216c99901.mp3">かめる</span><br>例詞：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="確認" data-audio="audio/day68/033_30749e25d5bb.mp3">確認<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">かくにん</span>）</small></span>**、確か（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/122_f04540023a29.mp3">たしか</span>／確實、好似係）<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/123_a740f7a61f2c.mp3">、確かめる</span>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/124_90e2916a7522.mp3">たしかめる</span>／查證）</div></div>
+<p>📌 <strong>讀音提示</strong>：発表＝<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/125_4ce5e08c9f98.mp3">はっぴょう</span>（唔係 <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/126_d53b2995bc37.mp3">はつぴょう</span>）｜出発＝<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/127_296e26cf8d90.mp3">しゅっぱつ</span>｜建設＝<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/128_3b17124ac667.mp3">けんせつ</span>｜増加＝<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/129_071fd35723dc.mp3">ぞうか</span>｜減少＝<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/130_7fae988f7066.mp3">げんしょう。</span></p>
+<hr>
+<p><strong>👂 新聞短文聽讀（10 分鐘）</strong></p>
+<p><strong>做法：</strong>① 唔睇字聽一次（用網站音檔）② 睇字讀一次，圈出所有受身形 ③ 再聽一次，聽到受身形就輕輕點頭。</p>
+<p>&gt; <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/008_c42664d5a986.mp3">大阪市は五日、来年四月に市内の公園で新しい花火大会を開くと発表しました。この大会は十年前に一度だけ開かれ、多くの人に親しまれました。会場の準備は来月から行われ、当日は三千発の花火が打ち上げられる予定です。市の担当者は「家族で楽しめる大会にしたい」と話しています。入場は無料ですが、駐車場は用意されないということです。</span></p>
+<p><strong>問題</strong></p>
+<div class="num-item"><span class="num">1</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/132_536a38d21f87.mp3">花火大会はいつ、どこで開かれますか。</span></div></div>
+<div class="num-item"><span class="num">2</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/133_41393b7a019b.mp3">花火は何発打ち上げられる予定ですか。</span></div></div>
+<div class="num-item"><span class="num">3</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/134_9fbbbacc53d5.mp3">駐車場について、正しいものはどれですか。</span></div></div>
+<div class="num-item"><span class="num">1</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/135_e4af95c586d3.mp3">無料で使える</span>　2. <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/136_8aefdbbcf75f.mp3">予約すれば使える</span>　3. <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/137_06706ff4c364.mp3">用意されない</span>　4. <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/138_7d9fee1f0ef6.mp3">会場の近くに三百台ある</span></div></div>
+<p><strong>圈字任務</strong>：上文一共有 <strong>5 個</strong> 受身形，搵齊佢哋（答案喺文末）。</p>
+<hr>
+<p><strong>📥 答案與解析</strong></p>
+<p><strong>造句練習①</strong></p>
+<p>→ <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/053_af8c35d84ac8.mp3">来年、大阪で万博が開かれます。</span></strong></p>
+<p>文法點：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/139_176ae7e0177a.mp3">「万博を開きます」</span>（主動）→ <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/140_d9b632f728ed.mp3">賓語「を」變主語「が」</span>，<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/141_78835699abb7.mp3">動詞變受身「開かれます」。</span>新聞標題最常用呢個形。</p>
+<p><strong>造句練習②</strong></p>
+<p>→ <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/142_4e16ede2b371.mp3">体の具合が悪いので、明日は休ませてください。</span></strong></p>
+<p><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/143_4cf3d19f66fb.mp3">亦可以講「明日は休ませていただきます」</span>（更正式，適合公司請假）。留意：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/144_b6958e43bc9b.mp3">一定係「休ませて」</span>，<span class="jp" onclick="speak(this)" title="🔊 撳我讀">唔係「休んで」</span>——後者係叫對方休息。</p>
+<p><strong>新聞短文三題</strong></p>
+<div class="num-item"><span class="num">1</span><div class="num-body">→ <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/145_ddd4738975db.mp3">来年四月、市内の公園で。</span></strong>（原文第一句直接講。）</div></div>
+<div class="num-item"><span class="num">2</span><div class="num-body">→ <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="三千発" data-audio="audio/day68/146_fdad5180bce3.mp3">三千発<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">さんぜんぱつ</span>）</small></span>。**留意「三千」讀 <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/147_14ffbce52ddf.mp3">さんぜん</span>，加「発」變 <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/148_249966098b16.mp3">さんぜんぱつ</span>（半濁音）。</div></div>
+<div class="num-item"><span class="num">3</span><div class="num-body">→ <strong>3（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/137_06706ff4c364.mp3">用意されない</span>）</strong>。原文最後：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/149_19f702c20f12.mp3">「駐車場は用意されないということです」</span>——<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/150_7e35670f9973.mp3">「〜ということです」</span>＝據講／據說。</div></div>
+<p><strong>圈字任務：5 個受身形</strong></p>
+<div class="num-item"><span class="num">1</span><div class="num-body"><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/151_5255fbe56d71.mp3">開かれ</span></strong>（る）— 開く 嘅受身（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/152_a77b194f7167.mp3">十年前に一度だけ開かれ</span>）</div></div>
+<div class="num-item"><span class="num">2</span><div class="num-body"><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/153_b5e18af76bd3.mp3">親しまれ</span></strong>（る）— <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/154_737c7f9c1e63.mp3">親しむ</span> 嘅受身（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/155_3df57ee40a8e.mp3">多くの人に親しまれました</span>）</div></div>
+<div class="num-item"><span class="num">3</span><div class="num-body"><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/156_5914cf7f28c6.mp3">行われ</span></strong>（る）— 行う 嘅受身（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/157_6d51e7a6abaa.mp3">準備は来月から行われ</span>）</div></div>
+<div class="num-item"><span class="num">4</span><div class="num-body"><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/158_eb60ddbe3373.mp3">打ち上げられる</span></strong> — <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/159_bceb3fbf24c8.mp3">打ち上げる</span> 嘅受身（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/042_96a6b7d187ab.mp3">花火が打ち上げられる</span>予定）</div></div>
+<div class="num-item"><span class="num">5</span><div class="num-body"><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/137_06706ff4c364.mp3">用意されない</span></strong> — <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/161_ec0aa58b0bde.mp3">用意する</span> 嘅受身（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/162_1880ef7d56ec.mp3">駐車場は用意されない</span>）</div></div>
+<p><strong>分數參考</strong>：5 個全中＝新聞腔已經入門，可以開始睇 NHK News Web Easy；3–4 個＝<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/042_96a6b7d187ab.mp3">漏咗「親しまれる」</span>呢類情感動詞，明日再讀一次；2 個以下＝返去文法①重新過一次受身形點造。</p>
+<hr>
+<p><strong>📋 今日小結</strong></p>
+<div class="num-item"><span class="num">1</span><div class="num-body"><strong>新聞受身冇「被」味</strong>：<code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/050_3d1113b3730c.mp3">会議が開かれました</span></code> ＝「開咗會」。中文譯主動，日文寫被動，係文体問題，唔係意思問題。</div></div>
+<div class="num-item"><span class="num">2</span><div class="num-body"><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/163_6fd2c8152fe0.mp3">執行者用「によって」</span></strong>：<code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/164_792f466350a7.mp3">ピカソによって描かれました</span></code>——人物後面用 <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/049_f356c5b6c2a8.mp3">によって</span>，唔用 に（用 に 會似「受害」）。</div></div>
+<div class="num-item"><span class="num">3</span><div class="num-body"><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/007_ee22872b583b.mp3">させ</span> 兩個音＝方向掉轉</strong>：<code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/006_4e2ac4ae1d92.mp3">〜てください</span></code> 請你做；<code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/004_79645cd3f08e.mp3">〜させてください</span></code> 請俾我做。</div></div>
+<div class="num-item"><span class="num">4</span><div class="num-body"><strong>商務請假神句</strong>：<code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/165_ec608146de24.mp3">明日は休ませていただきます</span></code>——記住呢句，實用度極高。</div></div>
+<div class="num-item"><span class="num">5</span><div class="num-body"><strong>三千発＝<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/148_249966098b16.mp3">さんぜんぱつ</span></strong>：數字＋量詞會變音，聽解最愛喺呢度設陷阱。</div></div>
+<p><strong>明日（Day 69，星期二）</strong>：使役形全面掌握 —— <code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/166_81c084841361.mp3">〜させる</span></code> 嘅四大用法（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/167_5a05df344193.mp3">強制・許可・責任・</span>誘發），配 <code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/168_f064c15afdb1.mp3">〜させられる</span></code> 對比，同場加映「父母叫仔女做嘢」高頻場景句。</p>
+<p>一句收工：<strong>「新聞被動係文体，<code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/007_ee22872b583b.mp3">させ</span></code> 係方向——一個關乎寫，一個關乎邊個做。」</strong> <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day68/169_96d018df4cc7.mp3">お疲れ様でした！</span>🙇</p>
+<hr>
+<p>🌐 網站已更新（真人發音）：https://ckfan1209-prog.github.io/Japanese-N4-Course/</p>
+<a class="back" href="index.html">← 返回目錄</a>
+</main>
+<script>
+var _audio=null, _last=null;
+function speak(el){
+  try{
+    var mp3=el.dataset.audio;
+    if(mp3){
+      if(_audio && _last===el && !_audio.paused){_audio.pause();_audio.currentTime=0;el.classList.remove('speaking');return;}
+      if(_audio){_audio.pause();}
+      _audio=new Audio(mp3);_last=el;
+      el.classList.add('speaking');
+      _audio.onended=function(){el.classList.remove('speaking');};
+      _audio.play();
+      return;
+    }
+    var t=(el.dataset.speak||el.textContent||'').replace(/\s+/g,' ').trim();
+    if(!('speechSynthesis' in window))return;
+    var u=new SpeechSynthesisUtterance(t);u.lang='ja-JP';u.rate=0.85;
+    speechSynthesis.cancel();speechSynthesis.speak(u);
+    el.classList.add('speaking');
+    u.onend=function(){el.classList.remove('speaking');};
+  }catch(e){}
+}
+</script>
+</body>
+</html>
