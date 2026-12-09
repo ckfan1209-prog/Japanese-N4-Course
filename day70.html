@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#6366f1">
+<title>Day 70 ｜ 日語 N4</title>
+<style>
+:root {
+  --bg:#f4f5fb; --card:#ffffff; --text:#1e2235; --muted:#8b90a7;
+  --primary:#6366f1; --primary-soft:#eef0ff; --radius:16px;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:-apple-system,"PingFang TC","Noto Sans TC","Hiragino Sans",sans-serif; background:var(--bg); color:var(--text); line-height:1.8; }
+nav { position:sticky; top:0; z-index:20; background:rgba(99,102,241,.92); backdrop-filter:blur(12px); color:#fff; padding:.85rem 1rem; display:flex; justify-content:space-between; align-items:center; }
+nav .title { font-weight:800; font-size:.98rem; }
+nav a { color:#fff; text-decoration:none; font-size:.82rem; background:rgba(255,255,255,.18); padding:.4rem .85rem; border-radius:99px; }
+.hero { background:linear-gradient(140deg,#6366f1,#8b5cf6); color:#fff; padding:1.6rem 1.2rem 1.4rem; border-radius:0 0 26px 26px; }
+.hero .day-label { font-size:.8rem; opacity:.85; letter-spacing:1px; }
+.hero h1 { font-size:1.5rem; font-weight:800; margin:.2rem 0; }
+.hero .theme { font-size:.8rem; opacity:.9; margin-top:.3rem; }
+main { max-width:600px; margin:0 auto; padding:1.1rem 1rem 4rem; }
+h2 { font-size:1.02rem; margin:1.6rem 0 .7rem; color:var(--primary); font-weight:800; display:flex; align-items:center; gap:.45rem; }
+h2::before { content:""; width:4px; height:1.05em; background:linear-gradient(180deg,#6366f1,#a855f7); border-radius:4px; }
+h3 { font-size:.95rem; margin:1.1rem 0 .45rem; color:#3f4664; }
+p { margin:.5rem 0; font-size:.92rem; }
+ul { margin:.4rem 0 .4rem 1.25rem; }
+li { margin:.3rem 0; font-size:.9rem; }
+hr { border:none; border-top:1.5px dashed #e3e6f2; margin:1.3rem 0; }
+.table-wrap { overflow-x:auto; margin:.8rem 0; border-radius:12px; box-shadow:0 0 0 1px #e8eaf5; }
+table { border-collapse:collapse; width:100%; font-size:.83rem; background:#fff; border-radius:12px; overflow:hidden; }
+th, td { padding:.5rem .7rem; text-align:left; border-bottom:1px solid #eef0f7; }
+th { background:var(--primary-soft); color:#4338ca; font-size:.8rem; }
+tr:last-child td { border-bottom:none; }
+code { background:var(--primary-soft); color:#4338ca; padding:.12rem .4rem; border-radius:6px; font-size:.88em; }
+strong { color:#2f3560; }
+.num-item { display:flex; gap:.65rem; padding:.55rem .7rem; border-radius:12px; margin:.3rem 0; background:#fafbfe; }
+.num { flex-shrink:0; width:26px; height:26px; border-radius:50%; background:var(--primary-soft); color:var(--primary); font-weight:800; font-size:.78rem; display:flex; align-items:center; justify-content:center; margin-top:.15rem; }
+.num-body { font-size:.9rem; }
+.jp { cursor:pointer; border-bottom:1.5px dotted #a5b4fc; transition:background .15s; }
+.jp:active, .jp.speaking { background:var(--primary-soft); border-bottom-color:var(--primary); }
+.tts-hint { font-size:.72rem; color:#5b6072; background:var(--primary-soft); border-radius:10px; padding:.45rem .8rem; margin:0 0 1rem; }
+.back { display:block; text-align:center; background:var(--primary); color:#fff; text-decoration:none; padding:.85rem; border-radius:14px; font-weight:700; font-size:.9rem; margin-top:1.4rem; }
+</style>
+</head>
+<body>
+<nav><span class="title">🇯🇵 N4 ｜ Day 70</span><a href="index.html">目錄</a></nav>
+<div class="hero">
+  <div class="day-label">DAY 70 / 182 ｜ 2026-12-09</div>
+  <h1>今日研讀內容</h1>
+  <div class="theme">第 12 週收官：敬語入門 —— 尊敬語 vs 謙讓語</div>
+</div>
+<main>
+<div class="tts-hint">🔊 撳任何日文（虛線底線）都會即時讀出，再撳一下停止</div>
+<p>📅 <strong>今日進度：第 70 日 / 182</strong>｜Phase 2：N4 文法核心前半｜<strong>第 12 週收官：敬語入門 —— 尊敬語 vs 謙讓語</strong></p>
+<p>今日係 <strong>第 70 日（星期三）</strong>。之前兩日學嘅 <code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/000_904b6b1eb550.mp3">させる</span></code>／<code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/001_97973ffa77f8.mp3">させられる</span></code> 係「權力關係」；今日學嘅敬語係「<strong>距離關係</strong>」——同一個動作，講自己就壓低，講對方就抬高。</p>
+<p>呢個係 N4 之後最實用嘅一部分：你喺日本打去酒店、便利店問路、公司 email，全部靠呢兩套。<strong>唔識敬語，文法再好都會聽落好似小朋友講嘢。</strong></p>
+<p><strong>⏱ 今日安排（約 75 分鐘）</strong>：單字 12 個（15 分）｜文法 2 點（35 分）｜漢字 7 個（15 分）｜商務短文聽讀（10 分）</p>
+<hr>
+<p><strong>📖 單字 12 個（商務・敬語場合）</strong></p>
+<div class="num-item"><span class="num">1</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="敬語" data-audio="audio/day70/002_84268e08a353.mp3">敬語<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">けいご</span>）</small></span>** — 敬語（總稱）</div></div>
+<p><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/003_06495f4ba359.mp3">敬語は、相手を大切にする言葉です。</span></strong>（敬語係重視對方嘅語言。）</p>
+<div class="num-item"><span class="num">2</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="尊敬語" data-audio="audio/day70/004_3a5e09f3fe9d.mp3">尊敬語<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">そんけいご</span>）</small></span>** — 尊敬語（抬高對方動作）</div></div>
+<p><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/005_8da41a7fdced.mp3">尊敬語は、相手の動作に使います。</span></strong>（尊敬語用喺對方嘅動作。）</p>
+<div class="num-item"><span class="num">3</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="謙譲語" data-audio="audio/day70/006_1d7b8d2ad95a.mp3">謙譲語<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">けんじょうご</span>）</small></span>** — 謙讓語（壓低自己動作）</div></div>
+<p><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/007_aedb6781abca.mp3">謙譲語は、自分の動作に使います。</span></strong>（謙讓語用喺自己嘅動作。）</p>
+<div class="num-item"><span class="num">4</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="目上" data-audio="audio/day70/008_dcdc30d30dea.mp3">目上<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">めうえ</span>）</small></span>** — 長輩、上級</div></div>
+<p><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/009_79a23e027322.mp3">目上の人には、敬語を使ったほうがいい。</span></strong>（對長輩最好用敬語。）</p>
+<div class="num-item"><span class="num">5</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="取引先" data-audio="audio/day70/010_76366180a681.mp3">取引先<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">とりひきさき</span>）</small></span>** — 客戶、生意夥伴</div></div>
+<p><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/011_00c6a3637bb3.mp3">取引先の会社を訪問します。</span></strong>（去拜訪客戶公司。）</p>
+<div class="num-item"><span class="num">6</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="課長" data-audio="audio/day70/012_e718274e6980.mp3">課長<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">かちょう</span>）</small></span>** — 課長</div></div>
+<p><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/013_6f94d609b492.mp3">課長はただいま外出しております。</span></strong>（課長而家出咗去。）</p>
+<p><em>💡 講自己公司嘅課長對外人，<span class="jp" onclick="speak(this)" title="🔊 撳我讀">唔加「さん」</span>，亦唔用尊敬語。</em></p>
+<div class="num-item"><span class="num">7</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="名刺" data-audio="audio/day70/014_f3d40d2dca04.mp3">名刺<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">めいし</span>）</small></span>** — 名片</div></div>
+<p><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/015_ce07d52f7216.mp3">お名刺をいただけますか。</span></strong>（可以俾張名片我嗎？）</p>
+<p><em>💡 對方嘅名片加「お」，自己嘅就咁講「名刺」。</em></p>
+<div class="num-item"><span class="num">8</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="都合" data-audio="audio/day70/016_17ea68ef6bfe.mp3">都合<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">つごう</span>）</small></span>** — 方便、情況（時間上得唔得）</div></div>
+<p><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/017_4e934d4ddb79.mp3">明日のご都合はいかがですか。</span></strong>（聽日你方便嗎？）</p>
+<div class="num-item"><span class="num">9</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="折り返し" data-audio="audio/day70/018_d039fcae3dbf.mp3"><span class="jp" onclick="speak(this)" title="🔊 撳我讀">折り返し</span><small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">おりかえし</span>）</small></span>** — 回覆（電話／訊息）</div></div>
+<p><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/019_0118777ff2e1.mp3">戻りましたら、折り返しお電話いたします。</span></strong>（返嚟之後我會回電話。）</p>
+<div class="num-item"><span class="num">10</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="伝言" data-audio="audio/day70/020_d3b05e204475.mp3">伝言<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">でんごん</span>）</small></span>** — 留言、口訊</div></div>
+<p><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/021_cc085f8bb83e.mp3">伝言をお願いできますか。</span></strong>（可以幫我留個口訊嗎？）</p>
+<div class="num-item"><span class="num">11</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="恐縮" data-audio="audio/day70/022_9900a1b537e1.mp3">恐縮<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">きょうしゅく</span>）</small></span><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/023_584d65e5c5ed.mp3">です</span>** — 不好意思、受寵若驚（商務萬能緩衝語）</div></div>
+<p><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/024_1f8b30be99b9.mp3">お忙しいところ、恐縮ですが</span>…</strong>（你咁忙仲打擾你，真係唔好意思…）</p>
+<div class="num-item"><span class="num">12</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="失礼" data-audio="audio/day70/025_c537c6714a35.mp3">失礼<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">しつれい</span>）</small></span>** — 失禮</div></div>
+<p><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/026_a42829cb7e1b.mp3">失礼ですが、お名前を伺ってもよろしいですか。</span></strong>（唔好意思，可以請教你個名嗎？）</p>
+<hr>
+<p><strong>✍️ 文法①　尊敬語：抬高對方</strong></p>
+<p><strong>三種造法，由易到難：</strong></p>
+<p><strong>① お＋<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/005_8da41a7fdced.mp3">ます</span>形＋<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/028_084b310bf06d.mp3">になる</span></strong>（和語動詞，五段／一段都適用）</p>
+<ul>
+<li>読む → <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/029_4591ea943326.mp3">お読みになる</span></strong></li>
+<li>待つ → <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/030_89f7ca80daec.mp3">お待ちになる</span></strong></li>
+<li>帰る → <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/031_cf833c286025.mp3">お帰りになる</span></strong></li>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/032_c8f6ec22be09.mp3">決める</span> → <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/033_d66e1276155b.mp3">お決めになる</span></strong></li>
+<li>使う → <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/034_f36e89461327.mp3">お使いになる</span></strong></li>
+</ul>
+<p><strong>② ご＋漢語名詞＋<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/028_084b310bf06d.mp3">になる</span></strong>（サ変動詞，即「漢字＋<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/047_fdb567ffcf4f.mp3">する」</span>嘅詞）</p>
+<ul>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/035_aba3acd7c8ae.mp3">利用する</span> → <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/036_c673207c4540.mp3">ご利用になる</span></strong></li>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/037_408480c28c31.mp3">検討する</span> → <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/038_da0a2f82de1d.mp3">ご検討になる</span></strong></li>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/039_2fd3f93ae92c.mp3">説明する</span> → <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/040_7bb320974186.mp3">ご説明になる</span></strong>（較少用，<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/041_a5c41cb9ad85.mp3">通常講「ご説明くださる」</span>）</li>
+</ul>
+<p><strong>③ 〜（ら）<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/042_96a6b7d187ab.mp3">れる</span></strong>（最短，但語氣較輕，新聞同上司講話常用）</p>
+<ul>
+<li>先生が<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/043_e1331292ed6f.mp3">話された</span></strong>。</li>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/044_3765b56d97c8.mp3">社長はもう</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/045_2aa6a5c67855.mp3">帰られた</span></strong>。</li>
+<li>部長が<strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/046_dea74f757cfb.mp3">来られた</span></strong>。</li>
+</ul>
+<p>⚠️ <strong>規則動詞記法：</strong> <code>ご</code> 配漢語、<code>お</code> 配和語。所以係 <code>ご連絡</code>、<code>お電話</code>——<strong>唔會</strong>有 <code>お連絡</code> 或 <code>ご電話</code>。</p>
+<p><strong>常用不規則尊敬語（一定要死記）：</strong></p>
+<ul>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/047_fdb567ffcf4f.mp3">する</span> → <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/048_7e680a6b3bc2.mp3">なさる</span></strong>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/005_8da41a7fdced.mp3">ます</span>形：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/049_d1ea533e680e.mp3">なさいます</span>）</li>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/050_ced2b84fef7a.mp3">来る・行く・いる</span> → <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/051_673dd8c9ba0e.mp3">いらっしゃる</span></strong>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/064_70f8d4fa8d83.mp3">いらっしゃいます</span>）／<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/052_29209fe68cac.mp3">おいでになる</span>／<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/053_83ff48cf558d.mp3">お見えになる</span></li>
+<li>見る → <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/054_6b4066c9ec86.mp3">ご覧になる</span></strong></li>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/055_ec1269f5ce6b.mp3">食べる・飲む</span> → <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="召し上がる" data-audio="audio/day70/056_3e2dbebb9583.mp3"><span class="jp" onclick="speak(this)" title="🔊 撳我讀">召し上がる</span><small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">めしあがる</span>）</small></span></li>
+<li>言う → <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/057_7a313aedc9d0.mp3">おっしゃる</span></strong>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/171_07b118460074.mp3">おっしゃいます</span>）</li>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/058_4629392ae2b6.mp3">知っている</span> → <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/059_ecdc72ca8eed.mp3">ご存じです</span></strong></li>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/060_a98f3e33a5a2.mp3">くれる</span> → <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/061_0a609e41874f.mp3">くださる</span></strong></li>
+<li>聞く → <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/062_873be14bbace.mp3">お聞きになる</span></strong></li>
+</ul>
+<p><strong>例句：</strong></p>
+<div class="num-item"><span class="num">1</span><div class="num-body"><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/063_f105cbcb03e7.mp3">先生はこの資料をもうご覧になりましたか。</span></strong>（老師睇咗呢份資料未？）</div></div>
+<div class="num-item"><span class="num">2</span><div class="num-body"><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/064_70f8d4fa8d83.mp3">社長は何時にいらっしゃいますか。</span></strong>（社長幾點到？）</div></div>
+<div class="num-item"><span class="num">3</span><div class="num-body"><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/065_dab93607adc7.mp3">どうぞ、召し上がってください。</span></strong>（請食。）</div></div>
+<div class="num-item"><span class="num">4</span><div class="num-body"><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/066_4d9edb267e5e.mp3">その件は、部長がご存じです。</span></strong>（嗰件事部長知。）</div></div>
+<div class="num-item"><span class="num">5</span><div class="num-body"><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/067_15da44c4e36f.mp3">田中様でいらっしゃいますか。</span></strong>（請問係田中先生嗎？— 電話核對身份）</div></div>
+<p><strong>⚠️ 二重敬語（香港人最常犯）：</strong></p>
+<ul>
+<li>✗ <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/068_caa602f0cc72.mp3">お読みにな</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/069_6ad5f702376e.mp3">られる</span></strong> → ✓ <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/029_4591ea943326.mp3">お読みになる</span></li>
+<li>✗ <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/070_33b975220c36.mp3">おっしゃられ</span></strong>る → ✓ <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/057_7a313aedc9d0.mp3">おっしゃる</span></li>
+<li>✗ <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/071_a85c3a3cf95f.mp3">ご覧にな</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/069_6ad5f702376e.mp3">られる</span></strong> → ✓ <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/054_6b4066c9ec86.mp3">ご覧になる</span></li>
+</ul>
+<p>一個動作，敬語只用一層。加兩層唔會更禮貌，只會更錯。</p>
+<hr>
+<p><strong>✍️ 文法②　謙讓語：壓低自己</strong></p>
+<p><strong>對應造法，同尊敬語成鏡像：</strong></p>
+<p><strong>① お＋<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/005_8da41a7fdced.mp3">ます</span>形＋<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/047_fdb567ffcf4f.mp3">する</span></strong>（和語）</p>
+<ul>
+<li>待つ → <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/072_f097e727d8fb.mp3">お待ちする</span></strong> → <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/073_52d81b5a2a18.mp3">お待ちします</span></li>
+<li>送る → <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/074_2a06ec2500b5.mp3">お送りする</span></strong> → <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/075_f70e5c05acac.mp3">お送りします</span></li>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/076_95667928e124.mp3">伝える</span> → <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/077_28400c80263d.mp3">お伝えする</span></strong> → <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/078_3c15a324e714.mp3">お伝えします</span></li>
+<li>持つ → <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/079_312bc14b2210.mp3">お持ちする</span></strong> → <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/080_7947631c2f9d.mp3">お持ちします</span></li>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/081_0048c6bca293.mp3">電話する</span> → <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/082_45619ebc3f32.mp3">お電話する</span></strong> → <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/083_4b425db67f26.mp3">お電話します</span></li>
+</ul>
+<p><strong>② ご＋漢語名詞＋<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/047_fdb567ffcf4f.mp3">する</span>／<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/084_918adefbe713.mp3">いたす</span></strong>（サ変）</p>
+<ul>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/085_0933cdb66242.mp3">連絡する</span> → <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/086_66d882a312db.mp3">ご連絡します</span>／<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/087_d4bb47ddba6b.mp3">ご連絡いたします</span></strong></li>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/088_dd68bc81b6ec.mp3">案内する</span> → <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/089_c8d71d8e7e1c.mp3">ご案内します</span>／<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/090_3d2ce4656145.mp3">ご案内いたします</span></strong></li>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/091_824662f21622.mp3">報告する</span> → <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/092_bec8cabf2bdd.mp3">ご報告いたします</span></strong></li>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/039_2fd3f93ae92c.mp3">説明する</span> → <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/093_001c8e8da926.mp3">ご説明いたします</span></strong></li>
+</ul>
+<p><code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/084_918adefbe713.mp3">いたす</span></code> 係 <code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/047_fdb567ffcf4f.mp3">する</span></code> 嘅謙讓形，所以 <code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/094_485343ff90a7.mp3">ご〜いたします</span></code> 比 <code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/095_1316c8f11193.mp3">ご〜します</span></code> 再低一級。Email 收尾用呢個最穩。</p>
+<p><strong>常用不規則謙讓語（同上面尊敬語一對一配）：</strong></p>
+<ul>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/047_fdb567ffcf4f.mp3">する</span> → <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/084_918adefbe713.mp3">いたす</span></strong></li>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/096_1b57ff8e049e.mp3">行く・来る</span> → <strong>伺う</strong>（去／嚟對方度）／<strong>参る</strong></li>
+<li>言う → <strong>申す</strong>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/165_d10ff269519d.mp3">もうす</span>）／<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/097_3835d43e0c1c.mp3">申し上げる</span></li>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/098_c0ce9783ed73.mp3">食べる・飲む・もらう</span> → <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/099_dbcf1b85bfb8.mp3">いただく</span></strong></li>
+<li>見る → <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="拝見する" data-audio="audio/day70/100_61ebbecd0cf7.mp3"><span class="jp" onclick="speak(this)" title="🔊 撳我讀">拝見する</span><small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/047_fdb567ffcf4f.mp3">はいけんする</span>）</small></span></li>
+<li>会う → <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/101_2814d9a854ce.mp3">お目にかかる</span></strong></li>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/102_dfb4c21032b5.mp3">聞く・尋ねる</span> → <strong>伺う</strong>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/151_d2bf6b7f7e40.mp3">うかがう</span>）</li>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/103_feb367cc5e9f.mp3">あげる</span> → <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="差し上げる" data-audio="audio/day70/104_7afc16bce116.mp3"><span class="jp" onclick="speak(this)" title="🔊 撳我讀">差し上げる</span><small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/103_feb367cc5e9f.mp3">さしあげる</span>）</small></span></li>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/058_4629392ae2b6.mp3">知っている</span> → <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/105_90bfd5238fb7.mp3">存じております</span></strong>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/170_f4ab4283e00c.mp3">ぞんじております</span>）</li>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/106_bb9d44f87035.mp3">いる</span> → <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/107_281fdc1510bc.mp3">おる</span></strong>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/170_f4ab4283e00c.mp3">おります</span>）</li>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/108_07c6bb25bdcf.mp3">借りる</span> → <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/109_7ae82cbcc27a.mp3">拝借する</span></strong></li>
+</ul>
+<p><strong>例句：</strong></p>
+<div class="num-item"><span class="num">1</span><div class="num-body"><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/110_6bbc80e7f358.mp3">資料は私がお送りします。</span></strong>（資料我嚟送。）</div></div>
+<div class="num-item"><span class="num">2</span><div class="num-body"><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/111_d179653ddecc.mp3">明日、御社に伺います。</span></strong>（聽日我去貴公司拜訪。）</div></div>
+<div class="num-item"><span class="num">3</span><div class="num-body"><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/112_2596417e61df.mp3">お名刺を拝見してもよろしいですか。</span></strong>（可以睇睇你張名片嗎？）</div></div>
+<div class="num-item"><span class="num">4</span><div class="num-body"><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/113_d044ffedbecb.mp3">その件は、私も存じております。</span></strong>（嗰件事我都知。）</div></div>
+<div class="num-item"><span class="num">5</span><div class="num-body"><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/114_bf0e4118bf3e.mp3">部長の田中は、ただいま席を外しております。</span></strong>（部長田中而家唔喺位。）</div></div>
+<p><strong>⚠️ 關鍵陷阱：自己屋企人／自己公司同事，對外人一律用謙讓語</strong></p>
+<ul>
+<li>對客人講自己老細：✗ <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/115_40ff893fc174.mp3">社長さんはいらっしゃいません</span> → ✓ <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/116_b8d2cbce7401.mp3">社長の田中は席を外しております。</span></strong></li>
+<li><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/051_673dd8c9ba0e.mp3">唔加「さん」、唔用「いらっしゃる」。</span>原因：對外人面前，你公司所有人都係「自己人」，要壓低。</li>
+</ul>
+<hr>
+<p><strong>🔁 同一個動作，三種講法（同場對比）</strong></p>
+<p>以「部長睇資料」為例：</p>
+<ul>
+<li><strong>尊敬語（部長做）</strong>：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/117_819b0791d664.mp3">部長は資料を</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/118_d856117e00a6.mp3">ご覧になりました</span></strong>。</li>
+<li><strong>謙讓語（我做，對部長講）</strong>：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/119_c20318d3ebcb.mp3">私が資料を</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/120_6497e0646ced.mp3">拝見しました</span></strong>。</li>
+<li><strong>謙讓語（我送，對客人講）</strong>：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/121_c0ecd00cb57d.mp3">資料は私が</span><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/122_5223d09cf0cf.mp3">お送りいたします</span></strong>。</li>
+</ul>
+<p>一句口訣：<strong>對方做 → <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/123_d1edf42d0c68.mp3">お〜になる</span>；自己做 → <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/124_4d7418479f29.mp3">お〜する。</span></strong> 方向搞錯，敬語即時變失禮。</p>
+<p><strong>📝 造句①</strong>：中譯日「老師已經看了這份資料。」（用尊敬語，答案喺文末）</p>
+<p><strong>📝 造句②</strong>：中譯日「這份資料由我來送過去。」（用謙讓語，答案喺文末）</p>
+<hr>
+<p><strong>🈴 漢字 7 個（敬語・禮貌）</strong></p>
+<div class="num-item"><span class="num">1</span><div class="num-body"><strong>敬</strong>　音：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/126_502b079bd1d2.mp3">ケイ</span>　訓：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/127_c8280b072564.mp3">うやま</span>.う — <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="敬語" data-audio="audio/day70/002_84268e08a353.mp3">敬語<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">けいご</span>）</small></span>**、<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="尊敬" data-audio="audio/day70/125_a05281a22cb6.mp3">尊敬<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">そんけい</span>）</small></span>、敬う</div></div>
+<div class="num-item"><span class="num">2</span><div class="num-body"><strong>尊</strong>　音：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/129_0e5fcbb25eb6.mp3">ソン</span>　訓：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/130_804f561df167.mp3">たっと</span>.<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/131_9e18d931d1b7.mp3">い・とうと</span>.い — <strong>尊敬</strong>、尊い（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">とうとい</span>）、<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="自尊心" data-audio="audio/day70/128_517e019fd8b5.mp3">自尊心<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">じそんしん</span>）</small></span></div></div>
+<div class="num-item"><span class="num">3</span><div class="num-body"><strong>謙</strong>　音：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/134_cbf54de43833.mp3">ケン</span> — <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="謙譲" data-audio="audio/day70/132_41646b67f2d8.mp3">謙譲<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">けんじょう</span>）</small></span>**、<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="謙虚" data-audio="audio/day70/133_bb9c625be131.mp3">謙虚<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">けんきょ</span>）</small></span></div></div>
+<div class="num-item"><span class="num">4</span><div class="num-body"><strong>譲</strong>　音：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/136_652573a1c612.mp3">ジョウ</span>　訓：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/137_40b1b8c4fd76.mp3">ゆず</span>.る — <strong>謙譲</strong>、譲る（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/137_40b1b8c4fd76.mp3">ゆずる</span>）、<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="譲渡" data-audio="audio/day70/135_2ba0882ec29d.mp3">譲渡<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">じょうと</span>）</small></span></div></div>
+<div class="num-item"><span class="num">5</span><div class="num-body"><strong>礼</strong>　音：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/140_be8054265c30.mp3">レイ</span> — <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="失礼" data-audio="audio/day70/025_c537c6714a35.mp3">失礼<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">しつれい</span>）</small></span>**、<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="礼儀" data-audio="audio/day70/138_8e247ca341ab.mp3">礼儀<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">れいぎ</span>）</small></span>、<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="お礼" data-audio="audio/day70/139_b7a0b6138cf1.mp3">お礼<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">おれい</span>）</small></span></div></div>
+<div class="num-item"><span class="num">6</span><div class="num-body"><strong>伺</strong>　音：シ　訓：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/141_e27e18e2688a.mp3">うかが</span>.う — <strong>伺う（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/151_d2bf6b7f7e40.mp3">うかがう</span>）</strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/142_8509cf7e5ee8.mp3">、伺います</span>（謙讓語「問／去」）</div></div>
+<div class="num-item"><span class="num">7</span><div class="num-body"><strong>拝</strong>　音：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/145_8a6e1382e829.mp3">ハイ</span>　訓：<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/146_bdd12f2076dc.mp3">おが</span>.む — <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="拝見" data-audio="audio/day70/143_fc47afe3e06c.mp3">拝見<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">はいけん</span>）</small></span>**、<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-speak="拝借" data-audio="audio/day70/144_cde9a88058f8.mp3">拝借<small>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀">はいしゃく</span>）</small></span></div></div>
+<p>📌 敬語＝<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/147_fc649c094390.mp3">けいご</span>｜尊敬＝<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/148_7656e665b48e.mp3">そんけい</span>｜謙譲＝<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/149_0f7f2be14f50.mp3">けんじょう</span>｜失礼＝<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/150_9fca57e1753d.mp3">しつれい</span>｜伺う＝<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/151_d2bf6b7f7e40.mp3">うかがう</span>｜拝見＝<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/152_5b661e568b42.mp3">はいけん。</span></p>
+<hr>
+<p><strong>👂 商務短文聽讀（10 分鐘）</strong></p>
+<p>做法：① 唔睇字聽一次 ② 睇字讀一次，用筆圈出所有<strong>尊敬語</strong>（畫波浪線）同<strong>謙讓語</strong>（畫直線）③ 再讀一次，每遇到一個就講出「邊個嘅動作」。</p>
+<p>&gt; <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/153_6e82c9f75c9c.mp3">営業部の田中と申します。いつもお世話になっております。</span></p>
+<p>&gt; <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/154_7756489505ea.mp3">先ほど、山田商事の佐藤様からお電話をいただきました。明日の打ち合わせの件で、部長のご都合を伺いたいとのことでした。</span></p>
+<p>&gt; <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/155_38c29ed617ca.mp3">私は「部長はただいま席を外しております。戻りましたら、こちらから折り返しお電話を差し上げます」とお伝えしました。</span></p>
+<p>&gt; <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/156_8919350a8038.mp3">それから、資料は明日の朝までにメールでお送りいたします。佐藤様には、前もってご覧になっていただけると助かります。</span></p>
+<p>&gt; <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/157_ba06e76f3f83.mp3">三時に、私がお電話いたします。恐れ入りますが、そのお時間でよろしいでしょうか。</span></p>
+<p><strong>問題</strong></p>
+<div class="num-item"><span class="num">1</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/158_4ddda3a861df.mp3">誰から電話がありましたか。</span></div></div>
+<div class="num-item"><span class="num">2</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/159_1033021b1192.mp3">部長は今どうしていますか。</span></div></div>
+<div class="num-item"><span class="num">3</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/160_f70e6b207b85.mp3">資料はいつ、どうやって送りますか。</span></div></div>
+<div class="num-item"><span class="num">4</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/161_ac969ee67cba.mp3">何時に、誰が電話をかけますか。</span></div></div>
+<div class="num-item"><span class="num">5</span><div class="num-body"><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/162_7449ebf4d1a2.mp3">「ご覧になって」は、誰の動作ですか。</span></div></div>
+<hr>
+<p><strong>📥 答案與解析</strong></p>
+<p><strong>造句①</strong> → <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/163_9f3a0c6d7c66.mp3">先生はこの資料をもうご覧になりました。</span></strong></p>
+<p><code>見る</code> 嘅尊敬語係 <code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/054_6b4066c9ec86.mp3">ご覧になる</span></code>（不規則，唔係 <code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/164_49b96c5cec97.mp3">お見になる</span></code>）。<code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/165_d10ff269519d.mp3">もう</span></code> 配過去式，表示「已經」。</p>
+<p><strong>造句②</strong> → <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/166_f70514d0f6cb.mp3">この資料は私がお送りします。</span></strong></p>
+<p><code>送る</code> 係和語，所以用 <code>お＋<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/005_8da41a7fdced.mp3">ます</span>形＋<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/047_fdb567ffcf4f.mp3">する</span></code>。想再客氣一級：<code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/122_5223d09cf0cf.mp3">お送りいたします</span></code>。如果講「送去客人手上」，可用 <code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/167_3c3491d62d30.mp3">お届けします</span></code>。</p>
+<p><strong>短文五題</strong></p>
+<div class="num-item"><span class="num">1</span><div class="num-body">→ <strong>山田商事の佐藤様。</strong>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/168_2204176ea3dd.mp3">「佐藤様からお電話をいただきました」</span>— <code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/099_dbcf1b85bfb8.mp3">いただく</span></code> 係謙讓語，因為收電話嘅係「我」。）</div></div>
+<div class="num-item"><span class="num">2</span><div class="num-body">→ <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/169_77e066eb7213.mp3">席を外しています</span>（不在）。</strong>（<code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/170_f4ab4283e00c.mp3">おります</span></code>＝<code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/171_07b118460074.mp3">います</span></code> 嘅謙讓語，講自己人都用。）</div></div>
+<div class="num-item"><span class="num">3</span><div class="num-body">→ <strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/172_cfb3e620e084.mp3">明日の朝までに、メールで。</span></strong>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/122_5223d09cf0cf.mp3">「お送りいたします」</span>＝謙讓語，送嘅係我。）</div></div>
+<div class="num-item"><span class="num">4</span><div class="num-body">→ <strong>三時に、私（田中）が。</strong>（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/173_348fa3e227fe.mp3">「私がお電話いたします」</span>— 自己動作，用謙讓。）</div></div>
+<div class="num-item"><span class="num">5</span><div class="num-body">→ <strong>佐藤様（客人）嘅動作。</strong>（<code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/054_6b4066c9ec86.mp3">ご覧になる</span></code> 係尊敬語；如果係自己睇，就要講 <code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/100_61ebbecd0cf7.mp3">拝見する</span></code>。）</div></div>
+<p><strong>加分觀察</strong>：同一篇文入面，<code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/174_6b947bfa80cd.mp3">お電話をいただく</span></code>（收）／<code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/175_a9a08a442c57.mp3">お伝えしました</span></code>（講）／<code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/122_5223d09cf0cf.mp3">お送りいたします</span></code>（送）／<code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/176_c29a2f4fa70c.mp3">お電話いたします</span></code>（打）全部係自己動作 → 全部謙讓語；<code>ご都合</code>（對方情況）／<code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/054_6b4066c9ec86.mp3">ご覧になる</span></code>（對方睇）→ 尊敬語。方向一錯，成封 email 就報廢。</p>
+<p><strong>分數參考</strong>：5 題全中＝敬語方向已通，明日可以直接做總複習題；3–4 題＝<code>お</code>／<code>ご</code> 配錯詞性，返去文法②<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/177_dbe77395263b.mp3">睇「和語お、漢語ご」</span>；2 題以下＝先只記 8 個不規則動詞（<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/178_856c393e39a8.mp3">なさる・いらっしゃる・ご覧になる・召し上がる・おっしゃる・伺う・申す・拝見する</span>），其餘暫時放低。</p>
+<hr>
+<p><strong>📋 今日小結</strong></p>
+<div class="num-item"><span class="num">1</span><div class="num-body"><strong>尊敬語＝抬高對方</strong>：<code>お＋<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/005_8da41a7fdced.mp3">ます</span>形＋<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/028_084b310bf06d.mp3">になる</span></code>、<code>ご＋漢語＋<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/028_084b310bf06d.mp3">になる</span></code>、<code>〜（ら）<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/042_96a6b7d187ab.mp3">れる</span></code>。</div></div>
+<div class="num-item"><span class="num">2</span><div class="num-body"><strong>謙讓語＝壓低自己</strong>：<code>お＋<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/005_8da41a7fdced.mp3">ます</span>形＋<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/047_fdb567ffcf4f.mp3">する</span></code>、<code>ご＋漢語＋<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/047_fdb567ffcf4f.mp3">する</span>／<span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/084_918adefbe713.mp3">いたす</span></code>。</div></div>
+<div class="num-item"><span class="num">3</span><div class="num-body"><strong><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/179_2b57333e5840.mp3">和語配「お」、漢語配「ご」</span></strong>：<code>お電話</code>、<code>ご連絡</code>——唔會調轉。</div></div>
+<div class="num-item"><span class="num">4</span><div class="num-body"><strong>對外人講自己公司的人，唔用尊敬語</strong>：<code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/180_ad538353f52b.mp3">社長の田中は席を外しております</span></code>。</div></div>
+<div class="num-item"><span class="num">5</span><div class="num-body"><strong>二重敬語係錯</strong>：<code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/181_09a418525621.mp3">お読みになられる</span></code>、<code><span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/182_475dd1baeab5.mp3">おっしゃられる</span></code> 全部要拆一層。</div></div>
+<p><strong>明日（Day 71，星期四）</strong>：第 13 週開始 —— <strong>N4 文法第 1 回總複習 + 模擬題</strong>。會一次過抽考 Phase 2 全部八個重點（可能形、條件形、授受、被動、使役、敬語），出 15 題，附完整解析同弱點分佈。</p>
+<p>一句收工：<strong>「敬語唔係背多幾個字，係每次講嘢之前問一句：呢個動作，邊個做？」</strong> <span class="jp" onclick="speak(this)" title="🔊 撳我讀" data-audio="audio/day70/183_96d018df4cc7.mp3">お疲れ様でした！</span>🙇</p>
+<a class="back" href="index.html">← 返回目錄</a>
+</main>
+<script>
+var _audio=null, _last=null;
+function speak(el){
+  try{
+    var mp3=el.dataset.audio;
+    if(mp3){
+      if(_audio && _last===el && !_audio.paused){_audio.pause();_audio.currentTime=0;el.classList.remove('speaking');return;}
+      if(_audio){_audio.pause();}
+      _audio=new Audio(mp3);_last=el;
+      el.classList.add('speaking');
+      _audio.onended=function(){el.classList.remove('speaking');};
+      _audio.play();
+      return;
+    }
+    var t=(el.dataset.speak||el.textContent||'').replace(/\s+/g,' ').trim();
+    if(!('speechSynthesis' in window))return;
+    var u=new SpeechSynthesisUtterance(t);u.lang='ja-JP';u.rate=0.85;
+    speechSynthesis.cancel();speechSynthesis.speak(u);
+    el.classList.add('speaking');
+    u.onend=function(){el.classList.remove('speaking');};
+  }catch(e){}
+}
+</script>
+</body>
+</html>
