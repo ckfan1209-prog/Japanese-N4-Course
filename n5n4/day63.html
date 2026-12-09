@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#c9403b">
+<title>Day 63 ｜ N5→N4 九十二日課程</title>
+<style>
+:root{
+  --bg:#faf7f2; --card:#ffffff; --text:#2b2620; --muted:#97907f;
+  --primary:#c9403b; --primary-soft:#fdeeee; --primary-deep:#a93229;
+  --radius:18px;
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{font-family:-apple-system,"PingFang TC","Noto Sans TC","Hiragino Sans",sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+header{background:linear-gradient(140deg,#c9403b 0%,#d9534a 55%,#e07a3f 100%);color:#fff;padding:2.2rem 1.2rem 1.6rem;border-radius:0 0 28px 28px}
+.header-row{display:flex;justify-content:space-between;align-items:center}
+header h1{font-size:1.45rem;font-weight:800;letter-spacing:.5px}
+header .sub{opacity:.88;font-size:.82rem;margin-top:.3rem}
+.ring{width:74px;height:74px;border-radius:50%;background:conic-gradient(#fff calc(var(--p)*1%),rgba(255,255,255,.25) 0);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.ring-in{width:58px;height:58px;border-radius:50%;background:#b23a34;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.ring-in b{font-size:1.05rem}.ring-in span{font-size:.55rem;opacity:.8}
+.stats{display:flex;gap:.6rem;margin-top:1.1rem}
+.stat{flex:1;background:rgba(255,255,255,.16);backdrop-filter:blur(6px);border-radius:14px;padding:.6rem .8rem}
+.stat b{font-size:1.15rem;display:block}.stat span{font-size:.68rem;opacity:.85}
+main{max-width:600px;margin:0 auto;padding:1rem .9rem 5rem}
+.sec-title{font-size:1rem;font-weight:800;margin:1.4rem 0 .7rem;display:flex;align-items:center;gap:.45rem}
+.sec-title .dot{width:9px;height:9px;border-radius:50%;background:var(--primary)}
+.card{background:var(--card);border-radius:var(--radius);padding:1rem 1.05rem;margin-bottom:.85rem;box-shadow:0 1px 3px rgba(43,38,32,.06),0 4px 14px rgba(43,38,32,.05)}
+.jp{cursor:pointer;border-bottom:1.5px dotted #d98a85;transition:background .15s;border-radius:4px;padding:0 1px}
+.jp:active,.jp.speaking{background:var(--primary-soft)}
+.jp.speaking{border-bottom:2px solid var(--primary)}
+.rate-ctl{position:sticky;top:0;z-index:50;display:flex;gap:.4rem;align-items:center;justify-content:center;
+  background:rgba(255,255,255,.94);padding:.45rem;border-radius:0 0 14px 14px;
+  box-shadow:0 2px 12px rgba(0,0,0,.06);font-size:.82rem;color:var(--muted);margin:0 -.5rem .6rem}
+.rate-ctl .rate-btn{border:1px solid #e8ddd2;background:#fff;color:var(--muted);border-radius:999px;
+  padding:.28rem .8rem;font-size:.82rem;cursor:pointer}
+.rate-ctl .rate-btn.active{background:var(--primary);border-color:var(--primary);color:#fff;font-weight:700}
+.reading{color:var(--muted);font-size:.85em}
+.vocab-num{display:inline-flex;width:1.7rem;height:1.7rem;border-radius:50%;background:var(--primary-soft);color:var(--primary-deep);font-weight:800;font-size:.85rem;align-items:center;justify-content:center;margin-right:.5rem}
+.vocab-zh{color:var(--primary-deep);font-weight:700}
+.vocab-ex{margin:.35rem 0 0 2.2rem;font-size:.92rem;color:#5b544a}
+.pattern{background:#2b2620;color:#f5e9d8;border-radius:12px;padding:.7rem .9rem;font-size:.95rem;margin:.5rem 0;font-family:inherit}
+.g-title{font-weight:800;font-size:1.02rem;color:var(--primary-deep)}
+.g-explain{margin:.4rem 0}
+.g-ex{margin:.3rem 0 .3rem 1rem}
+.practice{background:var(--primary-soft);border-radius:12px;padding:.7rem .9rem;margin-top:.6rem;font-size:.92rem}
+.practice b{color:var(--primary-deep)}
+.practice .ans{color:var(--muted);font-size:.85rem;margin-top:.25rem}
+.kanji-row{display:flex;gap:.8rem;align-items:baseline;padding:.45rem 0;border-bottom:1px dashed #e8e0d2}
+.kanji-row:last-child{border-bottom:none}
+.kanji-ch{font-size:1.5rem;font-weight:800;min-width:2.2rem;text-align:center}
+.kanji-rd{font-size:.82rem;color:var(--muted)}
+.kanji-wd{font-size:.9rem}
+.task{background:var(--card);border-radius:var(--radius);padding:1rem 1.05rem;margin-bottom:.85rem;box-shadow:0 1px 3px rgba(43,38,32,.06)}
+.task b{color:var(--primary-deep)}
+.nav{display:flex;justify-content:space-between;gap:.7rem;margin-top:1.4rem}
+.nav a{flex:1;text-align:center;background:var(--card);border-radius:14px;padding:.8rem;text-decoration:none;color:var(--primary-deep);font-weight:700;box-shadow:0 1px 3px rgba(43,38,32,.08)}
+.nav a.disabled{opacity:.35;pointer-events:none}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+@media(min-width:480px){.grid{grid-template-columns:1fr 1fr 1fr}}
+.dcard{background:var(--card);border-radius:var(--radius);padding:.95rem 1rem;text-decoration:none;color:inherit;box-shadow:0 1px 3px rgba(43,38,32,.06),0 4px 14px rgba(43,38,32,.05);transition:transform .12s;display:block}
+.dcard:active{transform:scale(.96)}
+.dcard-top{display:flex;justify-content:space-between;align-items:baseline}
+.dcard-day{font-weight:800;font-size:1.05rem;color:var(--primary)}
+.dcard-wd{font-size:.75rem;color:var(--muted)}
+.dcard-date{font-size:.72rem;color:var(--muted);margin-top:.15rem}
+.dcard-theme{font-size:.76rem;color:#5b544a;margin-top:.35rem;line-height:1.35}
+.chip{display:inline-block;font-size:.64rem;padding:.18rem .55rem;border-radius:99px;margin-top:.5rem;font-weight:600;background:var(--primary-soft);color:var(--primary-deep)}
+footer{text-align:center;padding:1.5rem;color:var(--muted);font-size:.72rem}
+.back{display:inline-block;color:#fff;opacity:.9;text-decoration:none;font-size:.85rem;margin-bottom:.6rem}
+.day-meta{opacity:.88;font-size:.82rem;margin-top:.3rem}
+h2.lesson-h{font-size:1.25rem;font-weight:800;margin-bottom:.2rem}
+</style>
+</head>
+<body>
+<header>
+  <a class="back" href="index.html">← 目錄</a>
+  <div class="header-row">
+    <div>
+      <h1>📘 Day 63 / 92</h1>
+      <div class="day-meta">2026-12-09（三）｜N4期・Week 10</div>
+    </div>
+  </div>
+  <div class="sub" style="margin-top:.5rem;font-size:.95rem;font-weight:700">使役被動</div>
+</header>
+<main>
+  <div class="rate-ctl">🔊 語速
+    <button class="rate-btn" data-rate="0.7" onclick="setRate(0.7)">0.7x 慢</button>
+    <button class="rate-btn" data-rate="1" onclick="setRate(1)">1.0x 標準</button>
+    <button class="rate-btn" data-rate="1.25" onclick="setRate(1.25)">1.25x 快</button>
+  </div>
+  <div class="card">🔊 撳任何 <span class="jp" onclick="speak(this)" data-speak="日文">日文</span>（虛線底線）即播真人錄音，再撳一下停止</div>
+  <div class="card">N4 Week 10 第四課——使役被動。「俾人逼做唔想做嘅嘢」點講？今日學埋使役被動形嘅變化同句型，仲有職場同人際動作嘅單字：強制する、待たせる、並ぶ…聽日繼續 〜てもらいます・〜ていただきます。</div>
+  <div class="sec-title"><span class="dot"></span>📖 單字（12個）</div><div class="card"><span class="vocab-num">1</span><span class="jp" data-speak="強制する" data-audio="audio/day63/w01.mp3" onclick="speak(this)" title="🔊 撳我讀出">強制する</span><span class="reading">（きょうせいする）</span> <span class="vocab-zh">— 強迫</span><div class="vocab-ex">例：<span class="jp" data-speak="先生は学生に宿題を強制しました。" data-audio="audio/day63/s01.mp3" onclick="speak(this)" title="🔊 撳我讀出">先生は学生に宿題を強制しました。</span><br>（老師強迫學生做功課。）</div></div>
+<div class="card"><span class="vocab-num">2</span><span class="jp" data-speak="無理やり" data-audio="audio/day63/w02.mp3" onclick="speak(this)" title="🔊 撳我讀出">無理やり</span><span class="reading">（むりやり）</span> <span class="vocab-zh">— 勉強；硬來</span><div class="vocab-ex">例：<span class="jp" data-speak="母は私に無理やりピアノを習わせました。" data-audio="audio/day63/s02.mp3" onclick="speak(this)" title="🔊 撳我讀出">母は私に無理やりピアノを習わせました。</span><br>（媽媽硬要我學鋼琴。）</div></div>
+<div class="card"><span class="vocab-num">3</span><span class="jp" data-speak="早起きする" data-audio="audio/day63/w03.mp3" onclick="speak(this)" title="🔊 撳我讀出">早起きする</span><span class="reading">（はやおきする）</span> <span class="vocab-zh">— 早起</span><div class="vocab-ex">例：<span class="jp" data-speak="私は母に毎朝早く起きさせられました。" data-audio="audio/day63/s03.mp3" onclick="speak(this)" title="🔊 撳我讀出">私は母に毎朝早く起きさせられました。</span><br>（我每日朝早俾媽媽逼起身。）</div></div>
+<div class="card"><span class="vocab-num">4</span><span class="jp" data-speak="仕方がない" data-audio="audio/day63/w04.mp3" onclick="speak(this)" title="🔊 撳我讀出">仕方がない</span><span class="reading">（しかたがない）</span> <span class="vocab-zh">— 冇辦法</span><div class="vocab-ex">例：<span class="jp" data-speak="仕方がないので、残業させられました。" data-audio="audio/day63/s04.mp3" onclick="speak(this)" title="🔊 撳我讀出">仕方がないので、残業させられました。</span><br>（冇辦法，我俾人逼加班。）</div></div>
+<div class="card"><span class="vocab-num">5</span><span class="jp" data-speak="呼び出す" data-audio="audio/day63/w05.mp3" onclick="speak(this)" title="🔊 撳我讀出">呼び出す</span><span class="reading">（よびだす）</span> <span class="vocab-zh">— 叫出嚟；召喚</span><div class="vocab-ex">例：<span class="jp" data-speak="部長は会議の後で私を呼び出しました。" data-audio="audio/day63/s05.mp3" onclick="speak(this)" title="🔊 撳我讀出">部長は会議の後で私を呼び出しました。</span><br>（部長喺會議之後叫我出去。）</div></div>
+<div class="card"><span class="vocab-num">6</span><span class="jp" data-speak="並ぶ" data-audio="audio/day63/w06.mp3" onclick="speak(this)" title="🔊 撳我讀出">並ぶ</span><span class="reading">（ならぶ）</span> <span class="vocab-zh">— 排隊</span><div class="vocab-ex">例：<span class="jp" data-speak="子どもたちは店の前で並びました。" data-audio="audio/day63/s06.mp3" onclick="speak(this)" title="🔊 撳我讀出">子どもたちは店の前で並びました。</span><br>（細路喺店門口排隊。）</div></div>
+<div class="card"><span class="vocab-num">7</span><span class="jp" data-speak="待たせる" data-audio="audio/day63/w07.mp3" onclick="speak(this)" title="🔊 撳我讀出">待たせる</span><span class="reading">（またせる）</span> <span class="vocab-zh">— 令人等</span><div class="vocab-ex">例：<span class="jp" data-speak="先生は私を30分待たせました。" data-audio="audio/day63/s07.mp3" onclick="speak(this)" title="🔊 撳我讀出">先生は私を30分待たせました。</span><br>（老師令我等咗30分鐘。）</div></div>
+<div class="card"><span class="vocab-num">8</span><span class="jp" data-speak="悲しむ" data-audio="audio/day63/w08.mp3" onclick="speak(this)" title="🔊 撳我讀出">悲しむ</span><span class="reading">（かなしむ）</span> <span class="vocab-zh">— 悲傷</span><div class="vocab-ex">例：<span class="jp" data-speak="母は私の失敗を悲しみました。" data-audio="audio/day63/s08.mp3" onclick="speak(this)" title="🔊 撳我讀出">母は私の失敗を悲しみました。</span><br>（媽媽為我嘅失敗而傷心。）</div></div>
+<div class="card"><span class="vocab-num">9</span><span class="jp" data-speak="喜ぶ" data-audio="audio/day63/w09.mp3" onclick="speak(this)" title="🔊 撳我讀出">喜ぶ</span><span class="reading">（よろこぶ）</span> <span class="vocab-zh">— 高興</span><div class="vocab-ex">例：<span class="jp" data-speak="子どもたちはプレゼントを喜びました。" data-audio="audio/day63/s09.mp3" onclick="speak(this)" title="🔊 撳我讀出">子どもたちはプレゼントを喜びました。</span><br>（細路收到禮物好開心。）</div></div>
+<div class="card"><span class="vocab-num">10</span><span class="jp" data-speak="辞める" data-audio="audio/day63/w10.mp3" onclick="speak(this)" title="🔊 撳我讀出">辞める</span><span class="reading">（やめる）</span> <span class="vocab-zh">— 辭職；停止</span><div class="vocab-ex">例：<span class="jp" data-speak="私は仕事を辞めさせられました。" data-audio="audio/day63/s10.mp3" onclick="speak(this)" title="🔊 撳我讀出">私は仕事を辞めさせられました。</span><br>（我俾人逼辭職。）</div></div>
+<div class="card"><span class="vocab-num">11</span><span class="jp" data-speak="断る" data-audio="audio/day63/w11.mp3" onclick="speak(this)" title="🔊 撳我讀出">断る</span><span class="reading">（ことわる）</span> <span class="vocab-zh">— 拒絕</span><div class="vocab-ex">例：<span class="jp" data-speak="私は部長の誘いを断りました。" data-audio="audio/day63/s11.mp3" onclick="speak(this)" title="🔊 撳我讀出">私は部長の誘いを断りました。</span><br>（我拒絕咗部長嘅邀請。）</div></div>
+<div class="card"><span class="vocab-num">12</span><span class="jp" data-speak="嫌がる" data-audio="audio/day63/w12.mp3" onclick="speak(this)" title="🔊 撳我讀出">嫌がる</span><span class="reading">（いやがる）</span> <span class="vocab-zh">— 討厭；唔願意</span><div class="vocab-ex">例：<span class="jp" data-speak="子どもは野菜を嫌がります。" data-audio="audio/day63/s12.mp3" onclick="speak(this)" title="🔊 撳我讀出">子どもは野菜を嫌がります。</span><br>（細路唔鍾意食蔬菜。）</div></div><div class="sec-title"><span class="dot"></span>✍️ 文法（2點）</div><div class="card"><div class="g-title">使役被動形・變化規則</div><div class="pattern">接續：一組動詞：辞書形う段→あ段＋せられる（書く→書かせられる、話す→話させられる、買う→買わせられる）；二組動詞：辞書形去る＋させられる（食べる→食べさせられる、見る→見させられる）；三組動詞：する→させられる、来る→来させられる</div><div class="g-explain">使役被動形表示「俾人逼做唔想做嘅事」——主語唔想做，但被迫要做，多數帶住唔開心、困擾嘅語氣。變化係使役形再加被動：使役形（書かせる）＋られる。一組動詞口語常將 せられる 縮做 される（書かせられる→書かされる）。</div><div class="g-ex">例：<span class="jp" data-speak="私は部長に残業させられました。" data-audio="audio/day63/g1e1.mp3" onclick="speak(this)" title="🔊 撳我讀出">私は部長に残業させられました。</span><br>（我俾部長逼加班。）</div><div class="g-ex">例：<span class="jp" data-speak="私は母にピアノを習わせられました。" data-audio="audio/day63/g1e2.mp3" onclick="speak(this)" title="🔊 撳我讀出">私は母にピアノを習わせられました。</span><br>（我俾媽媽逼學鋼琴。）</div><div class="practice"><b>✏️ 造句練習：</b>用使役被動形造句：我俾媽媽逼早起（私／母／早起きする）。<div class="ans">參考答案：（例）私は母に早起きさせられました。</div></div></div>
+<div class="card"><div class="g-title">使役被動文・句型與語感</div><div class="pattern">接續：（被害者）は ＋ （使役者）に ＋ （動作の対象）を ＋ 動詞使役受身形（私は父に部屋を掃除させられました、私は先生に作文を書かせられました）</div><div class="g-explain">使役被動文嘅主語係被害者（被迫做嘢嗰個），使役者用助詞 に 標示，動作對象用 を。同使役文唔同，使役被動強調「唔想做但被迫做」，語氣多數負面；如果係自願、開心做嘅事，唔用使役被動，改用 〜させてもらいます（聽日學）。</div><div class="g-ex">例：<span class="jp" data-speak="私は父に部屋を掃除させられました。" data-audio="audio/day63/g2e1.mp3" onclick="speak(this)" title="🔊 撳我讀出">私は父に部屋を掃除させられました。</span><br>（我俾爸爸逼打掃房間。）</div><div class="g-ex">例：<span class="jp" data-speak="私は先生に作文を書かせられました。" data-audio="audio/day63/g2e2.mp3" onclick="speak(this)" title="🔊 撳我讀出">私は先生に作文を書かせられました。</span><br>（我俾老師逼寫作文。）</div><div class="practice"><b>✏️ 造句練習：</b>用使役被動形造句：我俾老師逼寫作文（私／先生／作文／書く）。<div class="ans">參考答案：（例）私は先生に作文を書かせられました。</div></div></div><div class="sec-title"><span class="dot"></span>🈴 漢字</div><div class="card"><div class="kanji-row"><span class="kanji-ch"><span class="jp" data-speak="許" onclick="speak(this)" title="🔊 撳我讀出">許</span></span><span class="kanji-rd">音：キョ／訓：ゆる（す）</span><span class="kanji-wd">許す（ゆるす）、許可（きょか）</span></div>
+<div class="kanji-row"><span class="kanji-ch"><span class="jp" data-speak="泣" onclick="speak(this)" title="🔊 撳我讀出">泣</span></span><span class="kanji-rd">音：キュウ／訓：な（く）</span><span class="kanji-wd">泣く（なく）、号泣（ごうきゅう）</span></div>
+<div class="kanji-row"><span class="kanji-ch"><span class="jp" data-speak="残" onclick="speak(this)" title="🔊 撳我讀出">残</span></span><span class="kanji-rd">音：ザン／訓：のこ（る）</span><span class="kanji-wd">残る（のこる）、残業（ざんぎょう）</span></div>
+<div class="kanji-row"><span class="kanji-ch"><span class="jp" data-speak="無" onclick="speak(this)" title="🔊 撳我讀出">無</span></span><span class="kanji-rd">音：ム／訓：な（い）</span><span class="kanji-wd">無理（むり）、無料（むりょう）</span></div></div><div class="sec-title"><span class="dot"></span>👂 聽讀任務</div><div class="task"><b>讀：</b>12 個單字各大聲讀 3 次，再用使役被動形寫 2 句（自己係被害者）、大聲讀出嚟；文法練習答案各讀 3 次。</div><div class="task"><b>聽：</b>YouTube 搜尋「日本語 使役受身 させられる」，聽講解同例句，留意一組・二組・三組動詞嘅使役被動形變化同「被迫做唔想做嘅事」嘅語感。</div>
+  <div class="card">💪 「俾人逼做嘢」都識講——使役被動形變化同 に 標示已經上手，聽日學 〜てもらいます，繼續加油！</div>
+  <div class="nav"><a href="day62.html">← Day 62</a><a href="index.html">目錄</a><a class="disabled">聽日見 →</a></div>
+</main>
+<footer>每晚 21:00 自動更新 ｜ Pison自編課程</footer>
+<script>
+var currentAudio=null, currentEl=null;
+var playRate=1;
+try{ var saved=parseFloat(localStorage.getItem('n5n4_rate')); if(saved>0) playRate=saved; }catch(e){}
+function setRate(r){
+  playRate=r;
+  try{ localStorage.setItem('n5n4_rate',String(r)); }catch(e){}
+  var btns=document.querySelectorAll('.rate-btn');
+  for(var i=0;i<btns.length;i++){ btns[i].classList.toggle('active', parseFloat(btns[i].dataset.rate)===r); }
+  stopAll();
+}
+function stopAll(){
+  try{ if('speechSynthesis' in window) speechSynthesis.cancel(); }catch(e){}
+  if(currentAudio){ try{ currentAudio.pause(); }catch(e){} currentAudio=null; }
+  if(currentEl){ currentEl.classList.remove('speaking'); currentEl=null; }
+}
+/* 日文語音選擇：後備朗讀一定要用日文聲，唔可以靜靜跌去英文聲 */
+var jaVoice=null;
+function loadJaVoice(){
+  try{
+    var vs=speechSynthesis.getVoices()||[];
+    var i, lg;
+    for(i=0;i<vs.length;i++){ lg=String(vs[i].lang||'').toLowerCase(); if(lg.indexOf('ja')===0){ jaVoice=vs[i]; return; } }
+    for(i=0;i<vs.length;i++){ if(/kyoko|otoya|japan/i.test(String(vs[i].name||''))){ jaVoice=vs[i]; return; } }
+  }catch(e){}
+}
+try{ if('speechSynthesis' in window){ loadJaVoice(); speechSynthesis.onvoiceschanged=loadJaVoice; } }catch(e){}
+function speakFallback(el){
+  try{
+    if(!('speechSynthesis' in window)){alert('你個瀏覽器唔支援語音朗讀');return;}
+    var t=(el.dataset.speak||el.textContent||'').replace(/\s+/g,' ').trim();
+    if(!t) return;
+    try{ speechSynthesis.cancel(); }catch(e){}
+    var startSpeak=function(){
+      var u=new SpeechSynthesisUtterance(t);
+      u.lang='ja-JP'; u.rate=0.85;
+      if(jaVoice){ u.voice=jaVoice; }
+      currentEl=el; el.classList.add('speaking');
+      var done=function(){ el.classList.remove('speaking'); if(currentEl===el) currentEl=null; };
+      u.onend=done; u.onerror=done;
+      speechSynthesis.speak(u);
+    };
+    var restoreHandler=function(){ try{ speechSynthesis.onvoiceschanged=loadJaVoice; }catch(e){} };
+    loadJaVoice();
+    if(jaVoice){ startSpeak(); return; }
+    /* iOS 嘅 voices 係異步載入，等一等；等極都冇日文聲就唔讀（唔好用英文聲亂讀） */
+    var settled=false;
+    var noVoice=function(){
+      if(settled) return; settled=true; restoreHandler();
+      alert('錄音載入唔到，部機又搵唔到日文語音——請檢查網絡之後再撳一次');
+    };
+    var timer=setTimeout(function(){
+      if(settled) return;
+      loadJaVoice();
+      settled=true; restoreHandler();
+      if(jaVoice){ startSpeak(); } else { noVoice(); }
+    },1500);
+    try{
+      speechSynthesis.onvoiceschanged=function(){
+        if(settled) return;
+        loadJaVoice();
+        settled=true; clearTimeout(timer); restoreHandler();
+        if(jaVoice){ startSpeak(); } else { noVoice(); }
+      };
+    }catch(e){ clearTimeout(timer); noVoice(); }
+  }catch(e){}
+}
+function speak(el){
+  try{
+    if(currentEl===el){ stopAll(); return; }
+    stopAll();
+    var au=el.dataset.audio;
+    if(au){
+      var fellBack=false;
+      var doFallback=function(){ if(fellBack) return; fellBack=true; stopAll(); speakFallback(el); };
+      var a=new Audio(au);
+      try{ a.playbackRate=playRate; }catch(e){}
+      currentAudio=a; currentEl=el; el.classList.add('speaking');
+      a.onended=function(){ stopAll(); };
+      a.onerror=doFallback;
+      var p=a.play();
+      if(p&&p.catch){ p.catch(doFallback); }
+      return;
+    }
+    speakFallback(el);
+  }catch(e){}
+}
+try{ setRate(playRate); }catch(e){}
+</script>
+</body>
+</html>
