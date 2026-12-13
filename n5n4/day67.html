@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#c9403b">
+<title>Day 67 ｜ N5→N4 九十二日課程</title>
+<style>
+:root{
+  --bg:#faf7f2; --card:#ffffff; --text:#2b2620; --muted:#97907f;
+  --primary:#c9403b; --primary-soft:#fdeeee; --primary-deep:#a93229;
+  --radius:18px;
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{font-family:-apple-system,"PingFang TC","Noto Sans TC","Hiragino Sans",sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+header{background:linear-gradient(140deg,#c9403b 0%,#d9534a 55%,#e07a3f 100%);color:#fff;padding:2.2rem 1.2rem 1.6rem;border-radius:0 0 28px 28px}
+.header-row{display:flex;justify-content:space-between;align-items:center}
+header h1{font-size:1.45rem;font-weight:800;letter-spacing:.5px}
+header .sub{opacity:.88;font-size:.82rem;margin-top:.3rem}
+.ring{width:74px;height:74px;border-radius:50%;background:conic-gradient(#fff calc(var(--p)*1%),rgba(255,255,255,.25) 0);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.ring-in{width:58px;height:58px;border-radius:50%;background:#b23a34;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.ring-in b{font-size:1.05rem}.ring-in span{font-size:.55rem;opacity:.8}
+.stats{display:flex;gap:.6rem;margin-top:1.1rem}
+.stat{flex:1;background:rgba(255,255,255,.16);backdrop-filter:blur(6px);border-radius:14px;padding:.6rem .8rem}
+.stat b{font-size:1.15rem;display:block}.stat span{font-size:.68rem;opacity:.85}
+main{max-width:600px;margin:0 auto;padding:1rem .9rem 5rem}
+.sec-title{font-size:1rem;font-weight:800;margin:1.4rem 0 .7rem;display:flex;align-items:center;gap:.45rem}
+.sec-title .dot{width:9px;height:9px;border-radius:50%;background:var(--primary)}
+.card{background:var(--card);border-radius:var(--radius);padding:1rem 1.05rem;margin-bottom:.85rem;box-shadow:0 1px 3px rgba(43,38,32,.06),0 4px 14px rgba(43,38,32,.05)}
+.jp{cursor:pointer;border-bottom:1.5px dotted #d98a85;transition:background .15s;border-radius:4px;padding:0 1px}
+.jp:active,.jp.speaking{background:var(--primary-soft)}
+.jp.speaking{border-bottom:2px solid var(--primary)}
+.rate-ctl{position:sticky;top:0;z-index:50;display:flex;gap:.4rem;align-items:center;justify-content:center;
+  background:rgba(255,255,255,.94);padding:.45rem;border-radius:0 0 14px 14px;
+  box-shadow:0 2px 12px rgba(0,0,0,.06);font-size:.82rem;color:var(--muted);margin:0 -.5rem .6rem}
+.rate-ctl .rate-btn{border:1px solid #e8ddd2;background:#fff;color:var(--muted);border-radius:999px;
+  padding:.28rem .8rem;font-size:.82rem;cursor:pointer}
+.rate-ctl .rate-btn.active{background:var(--primary);border-color:var(--primary);color:#fff;font-weight:700}
+.reading{color:var(--muted);font-size:.85em}
+.vocab-num{display:inline-flex;width:1.7rem;height:1.7rem;border-radius:50%;background:var(--primary-soft);color:var(--primary-deep);font-weight:800;font-size:.85rem;align-items:center;justify-content:center;margin-right:.5rem}
+.vocab-zh{color:var(--primary-deep);font-weight:700}
+.vocab-ex{margin:.35rem 0 0 2.2rem;font-size:.92rem;color:#5b544a}
+.pattern{background:#2b2620;color:#f5e9d8;border-radius:12px;padding:.7rem .9rem;font-size:.95rem;margin:.5rem 0;font-family:inherit}
+.g-title{font-weight:800;font-size:1.02rem;color:var(--primary-deep)}
+.g-explain{margin:.4rem 0}
+.g-ex{margin:.3rem 0 .3rem 1rem}
+.practice{background:var(--primary-soft);border-radius:12px;padding:.7rem .9rem;margin-top:.6rem;font-size:.92rem}
+.practice b{color:var(--primary-deep)}
+.practice .ans{color:var(--muted);font-size:.85rem;margin-top:.25rem}
+.kanji-row{display:flex;gap:.8rem;align-items:baseline;padding:.45rem 0;border-bottom:1px dashed #e8e0d2}
+.kanji-row:last-child{border-bottom:none}
+.kanji-ch{font-size:1.5rem;font-weight:800;min-width:2.2rem;text-align:center}
+.kanji-rd{font-size:.82rem;color:var(--muted)}
+.kanji-wd{font-size:.9rem}
+.task{background:var(--card);border-radius:var(--radius);padding:1rem 1.05rem;margin-bottom:.85rem;box-shadow:0 1px 3px rgba(43,38,32,.06)}
+.task b{color:var(--primary-deep)}
+.nav{display:flex;justify-content:space-between;gap:.7rem;margin-top:1.4rem}
+.nav a{flex:1;text-align:center;background:var(--card);border-radius:14px;padding:.8rem;text-decoration:none;color:var(--primary-deep);font-weight:700;box-shadow:0 1px 3px rgba(43,38,32,.08)}
+.nav a.disabled{opacity:.35;pointer-events:none}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+@media(min-width:480px){.grid{grid-template-columns:1fr 1fr 1fr}}
+.dcard{background:var(--card);border-radius:var(--radius);padding:.95rem 1rem;text-decoration:none;color:inherit;box-shadow:0 1px 3px rgba(43,38,32,.06),0 4px 14px rgba(43,38,32,.05);transition:transform .12s;display:block}
+.dcard:active{transform:scale(.96)}
+.dcard-top{display:flex;justify-content:space-between;align-items:baseline}
+.dcard-day{font-weight:800;font-size:1.05rem;color:var(--primary)}
+.dcard-wd{font-size:.75rem;color:var(--muted)}
+.dcard-date{font-size:.72rem;color:var(--muted);margin-top:.15rem}
+.dcard-theme{font-size:.76rem;color:#5b544a;margin-top:.35rem;line-height:1.35}
+.chip{display:inline-block;font-size:.64rem;padding:.18rem .55rem;border-radius:99px;margin-top:.5rem;font-weight:600;background:var(--primary-soft);color:var(--primary-deep)}
+footer{text-align:center;padding:1.5rem;color:var(--muted);font-size:.72rem}
+.back{display:inline-block;color:#fff;opacity:.9;text-decoration:none;font-size:.85rem;margin-bottom:.6rem}
+.day-meta{opacity:.88;font-size:.82rem;margin-top:.3rem}
+h2.lesson-h{font-size:1.25rem;font-weight:800;margin-bottom:.2rem}
+</style>
+</head>
+<body>
+<header>
+  <a class="back" href="index.html">← 目錄</a>
+  <div class="header-row">
+    <div>
+      <h1>📘 Day 67 / 92</h1>
+      <div class="day-meta">2026-12-13（日）｜N4期・Week 11</div>
+    </div>
+  </div>
+  <div class="sub" style="margin-top:.5rem;font-size:.95rem;font-weight:700">尊敬語（お〜になる・れる／られる）</div>
+</header>
+<main>
+  <div class="rate-ctl">🔊 語速
+    <button class="rate-btn" data-rate="0.7" onclick="setRate(0.7)">0.7x 慢</button>
+    <button class="rate-btn" data-rate="1" onclick="setRate(1)">1.0x 標準</button>
+    <button class="rate-btn" data-rate="1.25" onclick="setRate(1.25)">1.25x 快</button>
+  </div>
+  <div class="card">🔊 撳任何 <span class="jp" onclick="speak(this)" data-speak="日文">日文</span>（虛線底線）即播真人錄音，再撳一下停止</div>
+  <div class="card">N4 Week 11 第一課——尊敬語。今日學對老師、上司、客人講嘢嗰陣點樣抬高對方：お〜になる 同 〜れる／〜られる；單字係敬語同商業場面：申す、仰る、拝見する…聽日學謙譲語，成對學先記得實！</div>
+  <div class="sec-title"><span class="dot"></span>📖 單字（12個）</div><div class="card"><span class="vocab-num">1</span><span class="jp" data-speak="申す" data-audio="audio/day67/w01.mp3" onclick="speak(this)" title="🔊 撳我讀出">申す</span><span class="reading">（もうす）</span> <span class="vocab-zh">— （謙譲語）說；稟告</span><div class="vocab-ex">例：<span class="jp" data-speak="私は先生に名前を申しました。" data-audio="audio/day67/s01.mp3" onclick="speak(this)" title="🔊 撳我讀出">私は先生に名前を申しました。</span><br>（我向老師報上名字。）</div></div>
+<div class="card"><span class="vocab-num">2</span><span class="jp" data-speak="仰る" data-audio="audio/day67/w02.mp3" onclick="speak(this)" title="🔊 撳我讀出">仰る</span><span class="reading">（おっしゃる）</span> <span class="vocab-zh">— （尊敬語）說</span><div class="vocab-ex">例：<span class="jp" data-speak="先生は明日来ると仰いました。" data-audio="audio/day67/s02.mp3" onclick="speak(this)" title="🔊 撳我讀出">先生は明日来ると仰いました。</span><br>（老師說他明天會來。）</div></div>
+<div class="card"><span class="vocab-num">3</span><span class="jp" data-speak="拝見する" data-audio="audio/day67/w03.mp3" onclick="speak(this)" title="🔊 撳我讀出">拝見する</span><span class="reading">（はいけんする）</span> <span class="vocab-zh">— （謙譲語）看；拜讀</span><div class="vocab-ex">例：<span class="jp" data-speak="私は先生の本を拝見しました。" data-audio="audio/day67/s03.mp3" onclick="speak(this)" title="🔊 撳我讀出">私は先生の本を拝見しました。</span><br>（我拜讀了老師的書。）</div></div>
+<div class="card"><span class="vocab-num">4</span><span class="jp" data-speak="ご覧になる" data-audio="audio/day67/w04.mp3" onclick="speak(this)" title="🔊 撳我讀出">ご覧になる</span><span class="reading">（ごらんになる）</span> <span class="vocab-zh">— （尊敬語）看</span><div class="vocab-ex">例：<span class="jp" data-speak="部長は資料をご覧になりました。" data-audio="audio/day67/s04.mp3" onclick="speak(this)" title="🔊 撳我讀出">部長は資料をご覧になりました。</span><br>（部長看了資料。）</div></div>
+<div class="card"><span class="vocab-num">5</span><span class="jp" data-speak="伺う" data-audio="audio/day67/w05.mp3" onclick="speak(this)" title="🔊 撳我讀出">伺う</span><span class="reading">（うかがう）</span> <span class="vocab-zh">— （謙譲語）去；問；拜訪</span><div class="vocab-ex">例：<span class="jp" data-speak="私は明日会社に伺います。" data-audio="audio/day67/s05.mp3" onclick="speak(this)" title="🔊 撳我讀出">私は明日会社に伺います。</span><br>（我明天會去公司拜訪。）</div></div>
+<div class="card"><span class="vocab-num">6</span><span class="jp" data-speak="存じる" data-audio="audio/day67/w06.mp3" onclick="speak(this)" title="🔊 撳我讀出">存じる</span><span class="reading">（ぞんじる）</span> <span class="vocab-zh">— （謙譲語）知道；認為</span><div class="vocab-ex">例：<span class="jp" data-speak="私はその話を存じません。" data-audio="audio/day67/s06.mp3" onclick="speak(this)" title="🔊 撳我讀出">私はその話を存じません。</span><br>（我不知道那件事。）</div></div>
+<div class="card"><span class="vocab-num">7</span><span class="jp" data-speak="頂戴する" data-audio="audio/day67/w07.mp3" onclick="speak(this)" title="🔊 撳我讀出">頂戴する</span><span class="reading">（ちょうだいする）</span> <span class="vocab-zh">— （謙譲語）領受；收下</span><div class="vocab-ex">例：<span class="jp" data-speak="私は先生から本を頂戴しました。" data-audio="audio/day67/s07.mp3" onclick="speak(this)" title="🔊 撳我讀出">私は先生から本を頂戴しました。</span><br>（我從老師那裡領受了書。）</div></div>
+<div class="card"><span class="vocab-num">8</span><span class="jp" data-speak="参る" data-audio="audio/day67/w08.mp3" onclick="speak(this)" title="🔊 撳我讀出">参る</span><span class="reading">（まいる）</span> <span class="vocab-zh">— （謙譲語）去；來</span><div class="vocab-ex">例：<span class="jp" data-speak="私は明日東京へ参ります。" data-audio="audio/day67/s08.mp3" onclick="speak(this)" title="🔊 撳我讀出">私は明日東京へ参ります。</span><br>（我明天會去東京。）</div></div>
+<div class="card"><span class="vocab-num">9</span><span class="jp" data-speak="お目にかかる" data-audio="audio/day67/w09.mp3" onclick="speak(this)" title="🔊 撳我讀出">お目にかかる</span><span class="reading">（おめにかかる）</span> <span class="vocab-zh">— （謙譲語）見面；拜見</span><div class="vocab-ex">例：<span class="jp" data-speak="私は部長にお目にかかりました。" data-audio="audio/day67/s09.mp3" onclick="speak(this)" title="🔊 撳我讀出">私は部長にお目にかかりました。</span><br>（我拜見了部長。）</div></div>
+<div class="card"><span class="vocab-num">10</span><span class="jp" data-speak="いらっしゃる" data-audio="audio/day67/w10.mp3" onclick="speak(this)" title="🔊 撳我讀出">いらっしゃる</span><span class="reading">（いらっしゃる）</span> <span class="vocab-zh">— （尊敬語）在；去；來</span><div class="vocab-ex">例：<span class="jp" data-speak="先生は学校にいらっしゃいます。" data-audio="audio/day67/s10.mp3" onclick="speak(this)" title="🔊 撳我讀出">先生は学校にいらっしゃいます。</span><br>（老師在學校。）</div></div>
+<div class="card"><span class="vocab-num">11</span><span class="jp" data-speak="承知する" data-audio="audio/day67/w11.mp3" onclick="speak(this)" title="🔊 撳我讀出">承知する</span><span class="reading">（しょうちする）</span> <span class="vocab-zh">— （謙譲語）知道；明白</span><div class="vocab-ex">例：<span class="jp" data-speak="私はその件を承知しました。" data-audio="audio/day67/s11.mp3" onclick="speak(this)" title="🔊 撳我讀出">私はその件を承知しました。</span><br>（我明白那件事了。）</div></div>
+<div class="card"><span class="vocab-num">12</span><span class="jp" data-speak="召し上がる" data-audio="audio/day67/w12.mp3" onclick="speak(this)" title="🔊 撳我讀出">召し上がる</span><span class="reading">（めしあがる）</span> <span class="vocab-zh">— （尊敬語）吃；喝</span><div class="vocab-ex">例：<span class="jp" data-speak="先生はお茶を召し上がりました。" data-audio="audio/day67/s12.mp3" onclick="speak(this)" title="🔊 撳我讀出">先生はお茶を召し上がりました。</span><br>（老師喝了茶。）</div></div><div class="sec-title"><span class="dot"></span>✍️ 文法（2點）</div><div class="card"><div class="g-title">お〜になる（尊敬語①）</div><div class="pattern">接續：お＋動詞ます形詞幹＋になる（社長はもうお帰りになりました、先生はこの本をお読みになりました）</div><div class="g-explain">對地位較高嘅人（老師、上司、客人）嘅動作，用 お〜になる 表示尊敬：お＋動詞ます形詞幹＋になる（一組：お書きになる、二組：お食べになる）。主語一定係對方，千祈唔可以用喺自己身上。特別形要死記：する→なさる、来る→お越しになる、見る→ご覧になる。</div><div class="g-ex">例：<span class="jp" data-speak="社長はもうお帰りになりました。" data-audio="audio/day67/g1e1.mp3" onclick="speak(this)" title="🔊 撳我讀出">社長はもうお帰りになりました。</span><br>（社長已經回去了。）</div><div class="g-ex">例：<span class="jp" data-speak="先生はこの本をお読みになりました。" data-audio="audio/day67/g1e2.mp3" onclick="speak(this)" title="🔊 撳我讀出">先生はこの本をお読みになりました。</span><br>（老師讀了這本書。）</div><div class="practice"><b>✏️ 造句練習：</b>用 お〜になる 造句：部長明天會來公司（部長／明日／会社／来る）。<div class="ans">參考答案：（例）部長は明日会社にお越しになります。——来る 嘅尊敬形係特別形 お越しになる，唔係 お来になる。</div></div></div>
+<div class="card"><div class="g-title">〜れる／〜られる（尊敬語②）</div><div class="pattern">接續：動詞＋れる／られる（先生は明日学校に来られます、部長は会議で新しい計画を話されました）</div><div class="g-explain">〜れる／〜られる 變化同被動形一模一樣（一組：う段→あ段＋れる、二組：去る＋られる、三組：する→される、来る→来られる），但意思係尊敬對方嘅動作。由主語判斷：主語係老師、上司等地位高嘅人就係尊敬，唔係被動。</div><div class="g-ex">例：<span class="jp" data-speak="先生は明日学校に来られます。" data-audio="audio/day67/g2e1.mp3" onclick="speak(this)" title="🔊 撳我讀出">先生は明日学校に来られます。</span><br>（老師明天會來學校。）</div><div class="g-ex">例：<span class="jp" data-speak="部長は会議で新しい計画を話されました。" data-audio="audio/day67/g2e2.mp3" onclick="speak(this)" title="🔊 撳我讀出">部長は会議で新しい計画を話されました。</span><br>（部長在會議上講了新計劃。）</div><div class="practice"><b>✏️ 造句練習：</b>用 〜られる 造句：老師在課堂上說了這個故事（先生／授業／この話／話す）。<div class="ans">參考答案：（例）先生は授業でこの話を話されました。</div></div></div><div class="sec-title"><span class="dot"></span>🈴 漢字</div><div class="card"><div class="kanji-row"><span class="kanji-ch"><span class="jp" data-speak="申" onclick="speak(this)" title="🔊 撳我讀出">申</span></span><span class="kanji-rd">音：シン／訓：もう（す）</span><span class="kanji-wd">申す（もうす）、申請（しんせい）</span></div>
+<div class="kanji-row"><span class="kanji-ch"><span class="jp" data-speak="召" onclick="speak(this)" title="🔊 撳我讀出">召</span></span><span class="kanji-rd">音：ショウ／訓：め（す）</span><span class="kanji-wd">召す（めす）、召喚（しょうかん）</span></div>
+<div class="kanji-row"><span class="kanji-ch"><span class="jp" data-speak="上" onclick="speak(this)" title="🔊 撳我讀出">上</span></span><span class="kanji-rd">音：ジョウ／訓：あ（がる）／うえ</span><span class="kanji-wd">上がる（あがる）、上司（じょうし）</span></div>
+<div class="kanji-row"><span class="kanji-ch"><span class="jp" data-speak="拝" onclick="speak(this)" title="🔊 撳我讀出">拝</span></span><span class="kanji-rd">音：ハイ／訓：おが（む）</span><span class="kanji-wd">拝見（はいけん）、拝む（おがむ）</span></div></div><div class="sec-title"><span class="dot"></span>👂 聽讀任務</div><div class="task"><b>讀：</b>12 個單字各大聲讀 3 次，再用 お〜になる 同 〜られる 各寫 1 句、大聲讀出嚟；文法練習答案各讀 3 次。</div><div class="task"><b>聽：</b>YouTube 搜尋「日本語 尊敬語 お〜になる れる られる」，聽講解同例句，留意 お〜になる 同 〜られる 嘅分別，同埋點解唔可以用喺自己身上。</div>
+  <div class="card">💪 尊敬語第一日完成——お〜になる同〜られる識分就已經贏咗一半，聽日謙譲語一齊學埋，敬語就唔再驚啦！</div>
+  <div class="nav"><a href="day66.html">← Day 66</a><a href="index.html">目錄</a><a class="disabled">聽日見 →</a></div>
+</main>
+<footer>每晚 21:00 自動更新 ｜ Pison自編課程</footer>
+<script>
+var currentAudio=null, currentEl=null;
+var playRate=1;
+try{ var saved=parseFloat(localStorage.getItem('n5n4_rate')); if(saved>0) playRate=saved; }catch(e){}
+function setRate(r){
+  playRate=r;
+  try{ localStorage.setItem('n5n4_rate',String(r)); }catch(e){}
+  var btns=document.querySelectorAll('.rate-btn');
+  for(var i=0;i<btns.length;i++){ btns[i].classList.toggle('active', parseFloat(btns[i].dataset.rate)===r); }
+  stopAll();
+}
+function stopAll(){
+  try{ if('speechSynthesis' in window) speechSynthesis.cancel(); }catch(e){}
+  if(currentAudio){ try{ currentAudio.pause(); }catch(e){} currentAudio=null; }
+  if(currentEl){ currentEl.classList.remove('speaking'); currentEl=null; }
+}
+/* 日文語音選擇：後備朗讀一定要用日文聲，唔可以靜靜跌去英文聲 */
+var jaVoice=null;
+function loadJaVoice(){
+  try{
+    var vs=speechSynthesis.getVoices()||[];
+    var i, lg;
+    for(i=0;i<vs.length;i++){ lg=String(vs[i].lang||'').toLowerCase(); if(lg.indexOf('ja')===0){ jaVoice=vs[i]; return; } }
+    for(i=0;i<vs.length;i++){ if(/kyoko|otoya|japan/i.test(String(vs[i].name||''))){ jaVoice=vs[i]; return; } }
+  }catch(e){}
+}
+try{ if('speechSynthesis' in window){ loadJaVoice(); speechSynthesis.onvoiceschanged=loadJaVoice; } }catch(e){}
+function speakFallback(el){
+  try{
+    if(!('speechSynthesis' in window)){alert('你個瀏覽器唔支援語音朗讀');return;}
+    var t=(el.dataset.speak||el.textContent||'').replace(/\s+/g,' ').trim();
+    if(!t) return;
+    try{ speechSynthesis.cancel(); }catch(e){}
+    var startSpeak=function(){
+      var u=new SpeechSynthesisUtterance(t);
+      u.lang='ja-JP'; u.rate=0.85;
+      if(jaVoice){ u.voice=jaVoice; }
+      currentEl=el; el.classList.add('speaking');
+      var done=function(){ el.classList.remove('speaking'); if(currentEl===el) currentEl=null; };
+      u.onend=done; u.onerror=done;
+      speechSynthesis.speak(u);
+    };
+    var restoreHandler=function(){ try{ speechSynthesis.onvoiceschanged=loadJaVoice; }catch(e){} };
+    loadJaVoice();
+    if(jaVoice){ startSpeak(); return; }
+    /* iOS 嘅 voices 係異步載入，等一等；等極都冇日文聲就唔讀（唔好用英文聲亂讀） */
+    var settled=false;
+    var noVoice=function(){
+      if(settled) return; settled=true; restoreHandler();
+      alert('錄音載入唔到，部機又搵唔到日文語音——請檢查網絡之後再撳一次');
+    };
+    var timer=setTimeout(function(){
+      if(settled) return;
+      loadJaVoice();
+      settled=true; restoreHandler();
+      if(jaVoice){ startSpeak(); } else { noVoice(); }
+    },1500);
+    try{
+      speechSynthesis.onvoiceschanged=function(){
+        if(settled) return;
+        loadJaVoice();
+        settled=true; clearTimeout(timer); restoreHandler();
+        if(jaVoice){ startSpeak(); } else { noVoice(); }
+      };
+    }catch(e){ clearTimeout(timer); noVoice(); }
+  }catch(e){}
+}
+function speak(el){
+  try{
+    if(currentEl===el){ stopAll(); return; }
+    stopAll();
+    var au=el.dataset.audio;
+    if(au){
+      var fellBack=false;
+      var doFallback=function(){ if(fellBack) return; fellBack=true; stopAll(); speakFallback(el); };
+      var a=new Audio(au);
+      try{ a.playbackRate=playRate; }catch(e){}
+      currentAudio=a; currentEl=el; el.classList.add('speaking');
+      a.onended=function(){ stopAll(); };
+      a.onerror=doFallback;
+      var p=a.play();
+      if(p&&p.catch){ p.catch(doFallback); }
+      return;
+    }
+    speakFallback(el);
+  }catch(e){}
+}
+try{ setRate(playRate); }catch(e){}
+</script>
+</body>
+</html>
