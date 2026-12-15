@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#c9403b">
+<title>Day 69 ｜ N5→N4 九十二日課程</title>
+<style>
+:root{
+  --bg:#faf7f2; --card:#ffffff; --text:#2b2620; --muted:#97907f;
+  --primary:#c9403b; --primary-soft:#fdeeee; --primary-deep:#a93229;
+  --radius:18px;
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{font-family:-apple-system,"PingFang TC","Noto Sans TC","Hiragino Sans",sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+header{background:linear-gradient(140deg,#c9403b 0%,#d9534a 55%,#e07a3f 100%);color:#fff;padding:2.2rem 1.2rem 1.6rem;border-radius:0 0 28px 28px}
+.header-row{display:flex;justify-content:space-between;align-items:center}
+header h1{font-size:1.45rem;font-weight:800;letter-spacing:.5px}
+header .sub{opacity:.88;font-size:.82rem;margin-top:.3rem}
+.ring{width:74px;height:74px;border-radius:50%;background:conic-gradient(#fff calc(var(--p)*1%),rgba(255,255,255,.25) 0);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.ring-in{width:58px;height:58px;border-radius:50%;background:#b23a34;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.ring-in b{font-size:1.05rem}.ring-in span{font-size:.55rem;opacity:.8}
+.stats{display:flex;gap:.6rem;margin-top:1.1rem}
+.stat{flex:1;background:rgba(255,255,255,.16);backdrop-filter:blur(6px);border-radius:14px;padding:.6rem .8rem}
+.stat b{font-size:1.15rem;display:block}.stat span{font-size:.68rem;opacity:.85}
+main{max-width:600px;margin:0 auto;padding:1rem .9rem 5rem}
+.sec-title{font-size:1rem;font-weight:800;margin:1.4rem 0 .7rem;display:flex;align-items:center;gap:.45rem}
+.sec-title .dot{width:9px;height:9px;border-radius:50%;background:var(--primary)}
+.card{background:var(--card);border-radius:var(--radius);padding:1rem 1.05rem;margin-bottom:.85rem;box-shadow:0 1px 3px rgba(43,38,32,.06),0 4px 14px rgba(43,38,32,.05)}
+.jp{cursor:pointer;border-bottom:1.5px dotted #d98a85;transition:background .15s;border-radius:4px;padding:0 1px}
+.jp:active,.jp.speaking{background:var(--primary-soft)}
+.jp.speaking{border-bottom:2px solid var(--primary)}
+.rate-ctl{position:sticky;top:0;z-index:50;display:flex;gap:.4rem;align-items:center;justify-content:center;
+  background:rgba(255,255,255,.94);padding:.45rem;border-radius:0 0 14px 14px;
+  box-shadow:0 2px 12px rgba(0,0,0,.06);font-size:.82rem;color:var(--muted);margin:0 -.5rem .6rem}
+.rate-ctl .rate-btn{border:1px solid #e8ddd2;background:#fff;color:var(--muted);border-radius:999px;
+  padding:.28rem .8rem;font-size:.82rem;cursor:pointer}
+.rate-ctl .rate-btn.active{background:var(--primary);border-color:var(--primary);color:#fff;font-weight:700}
+.reading{color:var(--muted);font-size:.85em}
+.vocab-num{display:inline-flex;width:1.7rem;height:1.7rem;border-radius:50%;background:var(--primary-soft);color:var(--primary-deep);font-weight:800;font-size:.85rem;align-items:center;justify-content:center;margin-right:.5rem}
+.vocab-zh{color:var(--primary-deep);font-weight:700}
+.vocab-ex{margin:.35rem 0 0 2.2rem;font-size:.92rem;color:#5b544a}
+.pattern{background:#2b2620;color:#f5e9d8;border-radius:12px;padding:.7rem .9rem;font-size:.95rem;margin:.5rem 0;font-family:inherit}
+.g-title{font-weight:800;font-size:1.02rem;color:var(--primary-deep)}
+.g-explain{margin:.4rem 0}
+.g-ex{margin:.3rem 0 .3rem 1rem}
+.practice{background:var(--primary-soft);border-radius:12px;padding:.7rem .9rem;margin-top:.6rem;font-size:.92rem}
+.practice b{color:var(--primary-deep)}
+.practice .ans{color:var(--muted);font-size:.85rem;margin-top:.25rem}
+.kanji-row{display:flex;gap:.8rem;align-items:baseline;padding:.45rem 0;border-bottom:1px dashed #e8e0d2}
+.kanji-row:last-child{border-bottom:none}
+.kanji-ch{font-size:1.5rem;font-weight:800;min-width:2.2rem;text-align:center}
+.kanji-rd{font-size:.82rem;color:var(--muted)}
+.kanji-wd{font-size:.9rem}
+.task{background:var(--card);border-radius:var(--radius);padding:1rem 1.05rem;margin-bottom:.85rem;box-shadow:0 1px 3px rgba(43,38,32,.06)}
+.task b{color:var(--primary-deep)}
+.nav{display:flex;justify-content:space-between;gap:.7rem;margin-top:1.4rem}
+.nav a{flex:1;text-align:center;background:var(--card);border-radius:14px;padding:.8rem;text-decoration:none;color:var(--primary-deep);font-weight:700;box-shadow:0 1px 3px rgba(43,38,32,.08)}
+.nav a.disabled{opacity:.35;pointer-events:none}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+@media(min-width:480px){.grid{grid-template-columns:1fr 1fr 1fr}}
+.dcard{background:var(--card);border-radius:var(--radius);padding:.95rem 1rem;text-decoration:none;color:inherit;box-shadow:0 1px 3px rgba(43,38,32,.06),0 4px 14px rgba(43,38,32,.05);transition:transform .12s;display:block}
+.dcard:active{transform:scale(.96)}
+.dcard-top{display:flex;justify-content:space-between;align-items:baseline}
+.dcard-day{font-weight:800;font-size:1.05rem;color:var(--primary)}
+.dcard-wd{font-size:.75rem;color:var(--muted)}
+.dcard-date{font-size:.72rem;color:var(--muted);margin-top:.15rem}
+.dcard-theme{font-size:.76rem;color:#5b544a;margin-top:.35rem;line-height:1.35}
+.chip{display:inline-block;font-size:.64rem;padding:.18rem .55rem;border-radius:99px;margin-top:.5rem;font-weight:600;background:var(--primary-soft);color:var(--primary-deep)}
+footer{text-align:center;padding:1.5rem;color:var(--muted);font-size:.72rem}
+.back{display:inline-block;color:#fff;opacity:.9;text-decoration:none;font-size:.85rem;margin-bottom:.6rem}
+.day-meta{opacity:.88;font-size:.82rem;margin-top:.3rem}
+h2.lesson-h{font-size:1.25rem;font-weight:800;margin-bottom:.2rem}
+</style>
+</head>
+<body>
+<header>
+  <a class="back" href="index.html">← 目錄</a>
+  <div class="header-row">
+    <div>
+      <h1>📘 Day 69 / 92</h1>
+      <div class="day-meta">2026-12-15（二）｜N4期・Week 11</div>
+    </div>
+  </div>
+  <div class="sub" style="margin-top:.5rem;font-size:.95rem;font-weight:700">丁寧語彙（ございます・お〜・ご〜）</div>
+</header>
+<main>
+  <div class="rate-ctl">🔊 語速
+    <button class="rate-btn" data-rate="0.7" onclick="setRate(0.7)">0.7x 慢</button>
+    <button class="rate-btn" data-rate="1" onclick="setRate(1)">1.0x 標準</button>
+    <button class="rate-btn" data-rate="1.25" onclick="setRate(1.25)">1.25x 快</button>
+  </div>
+  <div class="card">🔊 撳任何 <span class="jp" onclick="speak(this)" data-speak="日文">日文</span>（虛線底線）即播真人錄音，再撳一下停止</div>
+  <div class="card">N4 Week 11 第三課——丁寧語彙。今日學最有禮貌嘅講法：ございます 同 お・ご＋名詞；單字係敬語・商業場面：お名前、ご住所、恐れ入ります…尊敬語抬高對方、謙譲語壓低自己、丁寧語令成句更有禮，三樣齊晒先係完整敬語！</div>
+  <div class="sec-title"><span class="dot"></span>📖 單字（12個）</div><div class="card"><span class="vocab-num">1</span><span class="jp" data-speak="ございます" data-audio="audio/day69/w01.mp3" onclick="speak(this)" title="🔊 撳我讀出">ございます</span><span class="reading">（ございます）</span> <span class="vocab-zh">— （丁寧語）有；是</span><div class="vocab-ex">例：<span class="jp" data-speak="こちらに資料がございます。" data-audio="audio/day69/s01.mp3" onclick="speak(this)" title="🔊 撳我讀出">こちらに資料がございます。</span><br>（這裡有資料。）</div></div>
+<div class="card"><span class="vocab-num">2</span><span class="jp" data-speak="こちら" data-audio="audio/day69/w02.mp3" onclick="speak(this)" title="🔊 撳我讀出">こちら</span><span class="reading">（こちら）</span> <span class="vocab-zh">— 這邊；這位</span><div class="vocab-ex">例：<span class="jp" data-speak="こちらは受付でございます。" data-audio="audio/day69/s02.mp3" onclick="speak(this)" title="🔊 撳我讀出">こちらは受付でございます。</span><br>（這裡是接待處。）</div></div>
+<div class="card"><span class="vocab-num">3</span><span class="jp" data-speak="そちら" data-audio="audio/day69/w03.mp3" onclick="speak(this)" title="🔊 撳我讀出">そちら</span><span class="reading">（そちら）</span> <span class="vocab-zh">— 那邊；那位（你方）</span><div class="vocab-ex">例：<span class="jp" data-speak="そちらのご住所を教えてください。" data-audio="audio/day69/s03.mp3" onclick="speak(this)" title="🔊 撳我讀出">そちらのご住所を教えてください。</span><br>（請告訴我您那邊的地址。）</div></div>
+<div class="card"><span class="vocab-num">4</span><span class="jp" data-speak="あちら" data-audio="audio/day69/w04.mp3" onclick="speak(this)" title="🔊 撳我讀出">あちら</span><span class="reading">（あちら）</span> <span class="vocab-zh">— 那邊；那位</span><div class="vocab-ex">例：<span class="jp" data-speak="あちらが会議室でございます。" data-audio="audio/day69/s04.mp3" onclick="speak(this)" title="🔊 撳我讀出">あちらが会議室でございます。</span><br>（那邊是會議室。）</div></div>
+<div class="card"><span class="vocab-num">5</span><span class="jp" data-speak="どちら" data-audio="audio/day69/w05.mp3" onclick="speak(this)" title="🔊 撳我讀出">どちら</span><span class="reading">（どちら）</span> <span class="vocab-zh">— 哪邊；哪位</span><div class="vocab-ex">例：<span class="jp" data-speak="どちらが部長の席ですか。" data-audio="audio/day69/s05.mp3" onclick="speak(this)" title="🔊 撳我讀出">どちらが部長の席ですか。</span><br>（哪個是部長的座位？）</div></div>
+<div class="card"><span class="vocab-num">6</span><span class="jp" data-speak="お名前" data-audio="audio/day69/w06.mp3" onclick="speak(this)" title="🔊 撳我讀出">お名前</span><span class="reading">（おなまえ）</span> <span class="vocab-zh">— 姓名</span><div class="vocab-ex">例：<span class="jp" data-speak="お名前をお聞かせください。" data-audio="audio/day69/s06.mp3" onclick="speak(this)" title="🔊 撳我讀出">お名前をお聞かせください。</span><br>（請告訴我您的姓名。）</div></div>
+<div class="card"><span class="vocab-num">7</span><span class="jp" data-speak="お時間" data-audio="audio/day69/w07.mp3" onclick="speak(this)" title="🔊 撳我讀出">お時間</span><span class="reading">（おじかん）</span> <span class="vocab-zh">— 時間</span><div class="vocab-ex">例：<span class="jp" data-speak="お時間のあるときに来てください。" data-audio="audio/day69/s07.mp3" onclick="speak(this)" title="🔊 撳我讀出">お時間のあるときに来てください。</span><br>（有時間的時候請來。）</div></div>
+<div class="card"><span class="vocab-num">8</span><span class="jp" data-speak="お電話" data-audio="audio/day69/w08.mp3" onclick="speak(this)" title="🔊 撳我讀出">お電話</span><span class="reading">（おでんわ）</span> <span class="vocab-zh">— 電話</span><div class="vocab-ex">例：<span class="jp" data-speak="お電話をありがとうございます。" data-audio="audio/day69/s08.mp3" onclick="speak(this)" title="🔊 撳我讀出">お電話をありがとうございます。</span><br>（謝謝您的來電。）</div></div>
+<div class="card"><span class="vocab-num">9</span><span class="jp" data-speak="お食事" data-audio="audio/day69/w09.mp3" onclick="speak(this)" title="🔊 撳我讀出">お食事</span><span class="reading">（おしょくじ）</span> <span class="vocab-zh">— 用餐</span><div class="vocab-ex">例：<span class="jp" data-speak="お食事をどうぞ。" data-audio="audio/day69/s09.mp3" onclick="speak(this)" title="🔊 撳我讀出">お食事をどうぞ。</span><br>（請用餐。）</div></div>
+<div class="card"><span class="vocab-num">10</span><span class="jp" data-speak="お荷物" data-audio="audio/day69/w10.mp3" onclick="speak(this)" title="🔊 撳我讀出">お荷物</span><span class="reading">（おにもつ）</span> <span class="vocab-zh">— 行李</span><div class="vocab-ex">例：<span class="jp" data-speak="お荷物をお持ちしましょうか。" data-audio="audio/day69/s10.mp3" onclick="speak(this)" title="🔊 撳我讀出">お荷物をお持ちしましょうか。</span><br>（我幫您拿行李好嗎？）</div></div>
+<div class="card"><span class="vocab-num">11</span><span class="jp" data-speak="ご住所" data-audio="audio/day69/w11.mp3" onclick="speak(this)" title="🔊 撳我讀出">ご住所</span><span class="reading">（ごじゅうしょ）</span> <span class="vocab-zh">— 地址</span><div class="vocab-ex">例：<span class="jp" data-speak="ご住所を教えてください。" data-audio="audio/day69/s11.mp3" onclick="speak(this)" title="🔊 撳我讀出">ご住所を教えてください。</span><br>（請告訴我您的地址。）</div></div>
+<div class="card"><span class="vocab-num">12</span><span class="jp" data-speak="恐れ入ります" data-audio="audio/day69/w12.mp3" onclick="speak(this)" title="🔊 撳我讀出">恐れ入ります</span><span class="reading">（おそれいります）</span> <span class="vocab-zh">— 抱歉；勞煩了</span><div class="vocab-ex">例：<span class="jp" data-speak="恐れ入りますが、少々お待ちください。" data-audio="audio/day69/s12.mp3" onclick="speak(this)" title="🔊 撳我讀出">恐れ入りますが、少々お待ちください。</span><br>（不好意思，請稍等一下。）</div></div><div class="sec-title"><span class="dot"></span>✍️ 文法（2點）</div><div class="card"><div class="g-title">ございます（丁寧語①）</div><div class="pattern">接續：あります→ございます／名詞＋でございます（こちらが受付でございます、資料は机の上にございます）</div><div class="g-explain">ございます 係 あります 嘅丁寧語，意思完全一樣，但語氣更有禮；です 都可以講 でございます（名詞＋でございます）。接客、公司、正式場合用得多。注意：ございます 只係將語氣變得更丁寧，唔係尊敬語／謙譲語，唔分抬高定壓低，主語係邊個都用得。</div><div class="g-ex">例：<span class="jp" data-speak="こちらが受付でございます。" data-audio="audio/day69/g1e1.mp3" onclick="speak(this)" title="🔊 撳我讀出">こちらが受付でございます。</span><br>（這裡是接待處。）</div><div class="g-ex">例：<span class="jp" data-speak="資料は机の上にございます。" data-audio="audio/day69/g1e2.mp3" onclick="speak(this)" title="🔊 撳我讀出">資料は机の上にございます。</span><br>（資料在桌子上。）</div><div class="practice"><b>✏️ 造句練習：</b>用 ございます 造句：這裡是接待處（こちら／受付）。<div class="ans">參考答案：（例）こちらが受付でございます。——です 嘅丁寧形係 でございます，唔係 です 咁簡單。</div></div></div>
+<div class="card"><div class="g-title">お・ご＋名詞（丁寧語②）</div><div class="pattern">接續：お＋和語名詞／ご＋漢語名詞（お名前をお聞かせください、ご住所を教えてください）</div><div class="g-explain">將對方嘅嘢（名、時間、電話、地址…）加 お／ご，成句即刻變得更有禮：和語名詞加 お（お名前、お時間、お電話、お食事、お荷物），漢語名詞加 ご（ご住所、ご用件、ご家族）。唔係所有名詞都加得，係習慣用法，要逐個記；自己嘅嘢唔可以加 お／ご。</div><div class="g-ex">例：<span class="jp" data-speak="お名前をお聞かせください。" data-audio="audio/day69/g2e1.mp3" onclick="speak(this)" title="🔊 撳我讀出">お名前をお聞かせください。</span><br>（請告訴我您的姓名。）</div><div class="g-ex">例：<span class="jp" data-speak="ご住所を教えてください。" data-audio="audio/day69/g2e2.mp3" onclick="speak(this)" title="🔊 撳我讀出">ご住所を教えてください。</span><br>（請告訴我您的地址。）</div><div class="practice"><b>✏️ 造句練習：</b>用 お・ご＋名詞 造句：請告訴我您的地址（ご住所／教えてください）。<div class="ans">參考答案：（例）ご住所を教えてください。——住所 係漢語名詞，所以用 ご住所，唔係 お住所。</div></div></div><div class="sec-title"><span class="dot"></span>🈴 漢字</div><div class="card"><div class="kanji-row"><span class="kanji-ch"><span class="jp" data-speak="申" onclick="speak(this)" title="🔊 撳我讀出">申</span></span><span class="kanji-rd">音：シン／訓：もう（す）</span><span class="kanji-wd">申込（もうしこみ）、申込書（もうしこみしょ）</span></div>
+<div class="kanji-row"><span class="kanji-ch"><span class="jp" data-speak="拝" onclick="speak(this)" title="🔊 撳我讀出">拝</span></span><span class="kanji-rd">音：ハイ／訓：おが（む）</span><span class="kanji-wd">拝借（はいしゃく）、拝啓（はいけい）</span></div>
+<div class="kanji-row"><span class="kanji-ch"><span class="jp" data-speak="上" onclick="speak(this)" title="🔊 撳我讀出">上</span></span><span class="kanji-rd">音：ジョウ／訓：あ（がる）／うえ</span><span class="kanji-wd">上京（じょうきょう）、上旬（じょうじゅん）</span></div>
+<div class="kanji-row"><span class="kanji-ch"><span class="jp" data-speak="敬" onclick="speak(this)" title="🔊 撳我讀出">敬</span></span><span class="kanji-rd">音：ケイ／訓：うやま（う）</span><span class="kanji-wd">敬意（けいい）、敬称（けいしょう）</span></div></div><div class="sec-title"><span class="dot"></span>👂 聽讀任務</div><div class="task"><b>讀：</b>12 個單字各大聲讀 3 次，再用 ございます 同 お・ご＋名詞 各寫 1 句、大聲讀出嚟；文法練習答案各讀 3 次。</div><div class="task"><b>聽：</b>YouTube 搜尋「日本語 丁寧語 ございます お ご」，聽講解同例句，留意 ございます 同 です 嘅分別，同埋邊啲名詞加 お、邊啲加 ご。</div>
+  <div class="card">💪 丁寧語彙搞掂——ございます同お・ご＋名詞識用，敬語三劍客齊晒，聽日〜ことにする繼續！</div>
+  <div class="nav"><a href="day68.html">← Day 68</a><a href="index.html">目錄</a><a class="disabled">聽日見 →</a></div>
+</main>
+<footer>每晚 21:00 自動更新 ｜ Pison自編課程</footer>
+<script>
+var currentAudio=null, currentEl=null;
+var playRate=1;
+try{ var saved=parseFloat(localStorage.getItem('n5n4_rate')); if(saved>0) playRate=saved; }catch(e){}
+function setRate(r){
+  playRate=r;
+  try{ localStorage.setItem('n5n4_rate',String(r)); }catch(e){}
+  var btns=document.querySelectorAll('.rate-btn');
+  for(var i=0;i<btns.length;i++){ btns[i].classList.toggle('active', parseFloat(btns[i].dataset.rate)===r); }
+  stopAll();
+}
+function stopAll(){
+  try{ if('speechSynthesis' in window) speechSynthesis.cancel(); }catch(e){}
+  if(currentAudio){ try{ currentAudio.pause(); }catch(e){} currentAudio=null; }
+  if(currentEl){ currentEl.classList.remove('speaking'); currentEl=null; }
+}
+/* 日文語音選擇：後備朗讀一定要用日文聲，唔可以靜靜跌去英文聲 */
+var jaVoice=null;
+function loadJaVoice(){
+  try{
+    var vs=speechSynthesis.getVoices()||[];
+    var i, lg;
+    for(i=0;i<vs.length;i++){ lg=String(vs[i].lang||'').toLowerCase(); if(lg.indexOf('ja')===0){ jaVoice=vs[i]; return; } }
+    for(i=0;i<vs.length;i++){ if(/kyoko|otoya|japan/i.test(String(vs[i].name||''))){ jaVoice=vs[i]; return; } }
+  }catch(e){}
+}
+try{ if('speechSynthesis' in window){ loadJaVoice(); speechSynthesis.onvoiceschanged=loadJaVoice; } }catch(e){}
+function speakFallback(el){
+  try{
+    if(!('speechSynthesis' in window)){alert('你個瀏覽器唔支援語音朗讀');return;}
+    var t=(el.dataset.speak||el.textContent||'').replace(/\s+/g,' ').trim();
+    if(!t) return;
+    try{ speechSynthesis.cancel(); }catch(e){}
+    var startSpeak=function(){
+      var u=new SpeechSynthesisUtterance(t);
+      u.lang='ja-JP'; u.rate=0.85;
+      if(jaVoice){ u.voice=jaVoice; }
+      currentEl=el; el.classList.add('speaking');
+      var done=function(){ el.classList.remove('speaking'); if(currentEl===el) currentEl=null; };
+      u.onend=done; u.onerror=done;
+      speechSynthesis.speak(u);
+    };
+    var restoreHandler=function(){ try{ speechSynthesis.onvoiceschanged=loadJaVoice; }catch(e){} };
+    loadJaVoice();
+    if(jaVoice){ startSpeak(); return; }
+    /* iOS 嘅 voices 係異步載入，等一等；等極都冇日文聲就唔讀（唔好用英文聲亂讀） */
+    var settled=false;
+    var noVoice=function(){
+      if(settled) return; settled=true; restoreHandler();
+      alert('錄音載入唔到，部機又搵唔到日文語音——請檢查網絡之後再撳一次');
+    };
+    var timer=setTimeout(function(){
+      if(settled) return;
+      loadJaVoice();
+      settled=true; restoreHandler();
+      if(jaVoice){ startSpeak(); } else { noVoice(); }
+    },1500);
+    try{
+      speechSynthesis.onvoiceschanged=function(){
+        if(settled) return;
+        loadJaVoice();
+        settled=true; clearTimeout(timer); restoreHandler();
+        if(jaVoice){ startSpeak(); } else { noVoice(); }
+      };
+    }catch(e){ clearTimeout(timer); noVoice(); }
+  }catch(e){}
+}
+function speak(el){
+  try{
+    if(currentEl===el){ stopAll(); return; }
+    stopAll();
+    var au=el.dataset.audio;
+    if(au){
+      var fellBack=false;
+      var doFallback=function(){ if(fellBack) return; fellBack=true; stopAll(); speakFallback(el); };
+      var a=new Audio(au);
+      try{ a.playbackRate=playRate; }catch(e){}
+      currentAudio=a; currentEl=el; el.classList.add('speaking');
+      a.onended=function(){ stopAll(); };
+      a.onerror=doFallback;
+      var p=a.play();
+      if(p&&p.catch){ p.catch(doFallback); }
+      return;
+    }
+    speakFallback(el);
+  }catch(e){}
+}
+try{ setRate(playRate); }catch(e){}
+</script>
+</body>
+</html>
