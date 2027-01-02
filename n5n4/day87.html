@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#c9403b">
+<title>Day 87 ｜ N5→N4 九十二日課程</title>
+<style>
+:root{
+  --bg:#faf7f2; --card:#ffffff; --text:#2b2620; --muted:#97907f;
+  --primary:#c9403b; --primary-soft:#fdeeee; --primary-deep:#a93229;
+  --radius:18px;
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{font-family:-apple-system,"PingFang TC","Noto Sans TC","Hiragino Sans",sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+header{background:linear-gradient(140deg,#c9403b 0%,#d9534a 55%,#e07a3f 100%);color:#fff;padding:2.2rem 1.2rem 1.6rem;border-radius:0 0 28px 28px}
+.header-row{display:flex;justify-content:space-between;align-items:center}
+header h1{font-size:1.45rem;font-weight:800;letter-spacing:.5px}
+header .sub{opacity:.88;font-size:.82rem;margin-top:.3rem}
+.ring{width:74px;height:74px;border-radius:50%;background:conic-gradient(#fff calc(var(--p)*1%),rgba(255,255,255,.25) 0);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.ring-in{width:58px;height:58px;border-radius:50%;background:#b23a34;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.ring-in b{font-size:1.05rem}.ring-in span{font-size:.55rem;opacity:.8}
+.stats{display:flex;gap:.6rem;margin-top:1.1rem}
+.stat{flex:1;background:rgba(255,255,255,.16);backdrop-filter:blur(6px);border-radius:14px;padding:.6rem .8rem}
+.stat b{font-size:1.15rem;display:block}.stat span{font-size:.68rem;opacity:.85}
+main{max-width:600px;margin:0 auto;padding:1rem .9rem 5rem}
+.sec-title{font-size:1rem;font-weight:800;margin:1.4rem 0 .7rem;display:flex;align-items:center;gap:.45rem}
+.sec-title .dot{width:9px;height:9px;border-radius:50%;background:var(--primary)}
+.card{background:var(--card);border-radius:var(--radius);padding:1rem 1.05rem;margin-bottom:.85rem;box-shadow:0 1px 3px rgba(43,38,32,.06),0 4px 14px rgba(43,38,32,.05)}
+.jp{cursor:pointer;border-bottom:1.5px dotted #d98a85;transition:background .15s;border-radius:4px;padding:0 1px}
+.jp:active,.jp.speaking{background:var(--primary-soft)}
+.jp.speaking{border-bottom:2px solid var(--primary)}
+.rate-ctl{position:sticky;top:0;z-index:50;display:flex;gap:.4rem;align-items:center;justify-content:center;
+  background:rgba(255,255,255,.94);padding:.45rem;border-radius:0 0 14px 14px;
+  box-shadow:0 2px 12px rgba(0,0,0,.06);font-size:.82rem;color:var(--muted);margin:0 -.5rem .6rem}
+.rate-ctl .rate-btn{border:1px solid #e8ddd2;background:#fff;color:var(--muted);border-radius:999px;
+  padding:.28rem .8rem;font-size:.82rem;cursor:pointer}
+.rate-ctl .rate-btn.active{background:var(--primary);border-color:var(--primary);color:#fff;font-weight:700}
+.reading{color:var(--muted);font-size:.85em}
+.vocab-num{display:inline-flex;width:1.7rem;height:1.7rem;border-radius:50%;background:var(--primary-soft);color:var(--primary-deep);font-weight:800;font-size:.85rem;align-items:center;justify-content:center;margin-right:.5rem}
+.vocab-zh{color:var(--primary-deep);font-weight:700}
+.vocab-ex{margin:.35rem 0 0 2.2rem;font-size:.92rem;color:#5b544a}
+.pattern{background:#2b2620;color:#f5e9d8;border-radius:12px;padding:.7rem .9rem;font-size:.95rem;margin:.5rem 0;font-family:inherit}
+.g-title{font-weight:800;font-size:1.02rem;color:var(--primary-deep)}
+.g-explain{margin:.4rem 0}
+.g-ex{margin:.3rem 0 .3rem 1rem}
+.practice{background:var(--primary-soft);border-radius:12px;padding:.7rem .9rem;margin-top:.6rem;font-size:.92rem}
+.practice b{color:var(--primary-deep)}
+.practice .ans{color:var(--muted);font-size:.85rem;margin-top:.25rem}
+.kanji-row{display:flex;gap:.8rem;align-items:baseline;padding:.45rem 0;border-bottom:1px dashed #e8e0d2}
+.kanji-row:last-child{border-bottom:none}
+.kanji-ch{font-size:1.5rem;font-weight:800;min-width:2.2rem;text-align:center}
+.kanji-rd{font-size:.82rem;color:var(--muted)}
+.kanji-wd{font-size:.9rem}
+.task{background:var(--card);border-radius:var(--radius);padding:1rem 1.05rem;margin-bottom:.85rem;box-shadow:0 1px 3px rgba(43,38,32,.06)}
+.task b{color:var(--primary-deep)}
+.nav{display:flex;justify-content:space-between;gap:.7rem;margin-top:1.4rem}
+.nav a{flex:1;text-align:center;background:var(--card);border-radius:14px;padding:.8rem;text-decoration:none;color:var(--primary-deep);font-weight:700;box-shadow:0 1px 3px rgba(43,38,32,.08)}
+.nav a.disabled{opacity:.35;pointer-events:none}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+@media(min-width:480px){.grid{grid-template-columns:1fr 1fr 1fr}}
+.dcard{background:var(--card);border-radius:var(--radius);padding:.95rem 1rem;text-decoration:none;color:inherit;box-shadow:0 1px 3px rgba(43,38,32,.06),0 4px 14px rgba(43,38,32,.05);transition:transform .12s;display:block}
+.dcard:active{transform:scale(.96)}
+.dcard-top{display:flex;justify-content:space-between;align-items:baseline}
+.dcard-day{font-weight:800;font-size:1.05rem;color:var(--primary)}
+.dcard-wd{font-size:.75rem;color:var(--muted)}
+.dcard-date{font-size:.72rem;color:var(--muted);margin-top:.15rem}
+.dcard-theme{font-size:.76rem;color:#5b544a;margin-top:.35rem;line-height:1.35}
+.chip{display:inline-block;font-size:.64rem;padding:.18rem .55rem;border-radius:99px;margin-top:.5rem;font-weight:600;background:var(--primary-soft);color:var(--primary-deep)}
+footer{text-align:center;padding:1.5rem;color:var(--muted);font-size:.72rem}
+.back{display:inline-block;color:#fff;opacity:.9;text-decoration:none;font-size:.85rem;margin-bottom:.6rem}
+.day-meta{opacity:.88;font-size:.82rem;margin-top:.3rem}
+h2.lesson-h{font-size:1.25rem;font-weight:800;margin-bottom:.2rem}
+</style>
+</head>
+<body>
+<header>
+  <a class="back" href="index.html">← 目錄</a>
+  <div class="header-row">
+    <div>
+      <h1>📘 Day 87 / 92</h1>
+      <div class="day-meta">2027-01-02（六）｜N4期・Week 13</div>
+    </div>
+  </div>
+  <div class="sub" style="margin-top:.5rem;font-size:.95rem;font-weight:700">Week 13 週測驗（て形複合・建議・後悔・確認・解釋）</div>
+</header>
+<main>
+  <div class="rate-ctl">🔊 語速
+    <button class="rate-btn" data-rate="0.7" onclick="setRate(0.7)">0.7x 慢</button>
+    <button class="rate-btn" data-rate="1" onclick="setRate(1)">1.0x 標準</button>
+    <button class="rate-btn" data-rate="1.25" onclick="setRate(1.25)">1.25x 快</button>
+  </div>
+  <div class="card">🔊 撳任何 <span class="jp" onclick="speak(this)" data-speak="日文">日文</span>（虛線底線）即時朗讀，再撳一下停止</div>
+  <div class="card">N4 Week 13 第七課——今日週測驗，總複習呢個星期六課：〜てみる・〜ておく・〜てある（試一試・預先準備・留低狀態）、〜てくる・〜ていく／〜てほしい（變化方向・希望別人做）、〜たほうがいい・〜ないほうがいい／〜なくてもいいです（建議・唔使做）、〜ばよかった・〜てよかった（後悔・慶幸）、〜かどうか・疑問詞＋か（係唔係／幾時邊度唔知）、〜わけです・〜わけではありません（即係咁解／並非……）。唔使急，逐組分清楚，答完先睇參考答案！</div>
+  <div class="sec-title"><span class="dot"></span>📖 單字（12個）</div>
+<div class="card"><span class="vocab-num">1</span><span class="jp" data-speak="予約" data-audio="audio/day87/w01.mp3" onclick="speak(this)" title="🔊 撳我讀出">予約</span><span class="reading">（よやく）</span> <span class="vocab-zh">— 預約；訂位</span><div class="vocab-ex">例：<span class="jp" data-speak="ホテルを予約しておきました。" data-audio="audio/day87/s01.mp3" onclick="speak(this)" title="🔊 撳我讀出">ホテルを予約しておきました。</span><br>（已經預先訂好酒店。）</div></div>
+<div class="card"><span class="vocab-num">2</span><span class="jp" data-speak="準備" data-audio="audio/day87/w02.mp3" onclick="speak(this)" title="🔊 撳我讀出">準備</span><span class="reading">（じゅんび）</span> <span class="vocab-zh">— 準備</span><div class="vocab-ex">例：<span class="jp" data-speak="旅行の準備をしておきます。" data-audio="audio/day87/s02.mp3" onclick="speak(this)" title="🔊 撳我讀出">旅行の準備をしておきます。</span><br>（預先做好旅行嘅準備。）</div></div>
+<div class="card"><span class="vocab-num">3</span><span class="jp" data-speak="増える" data-audio="audio/day87/w03.mp3" onclick="speak(this)" title="🔊 撳我讀出">増える</span><span class="reading">（ふえる）</span> <span class="vocab-zh">— 增加</span><div class="vocab-ex">例：<span class="jp" data-speak="日本語を勉強する人が増えてきました。" data-audio="audio/day87/s03.mp3" onclick="speak(this)" title="🔊 撳我讀出">日本語を勉強する人が増えてきました。</span><br>（學日文嘅人越嚟越多。）</div></div>
+<div class="card"><span class="vocab-num">4</span><span class="jp" data-speak="手伝う" data-audio="audio/day87/w04.mp3" onclick="speak(this)" title="🔊 撳我讀出">手伝う</span><span class="reading">（てつだう）</span> <span class="vocab-zh">— 幫忙</span><div class="vocab-ex">例：<span class="jp" data-speak="引っ越しを手伝ってほしいです。" data-audio="audio/day87/s04.mp3" onclick="speak(this)" title="🔊 撳我讀出">引っ越しを手伝ってほしいです。</span><br>（希望你幫我搬屋。）</div></div>
+<div class="card"><span class="vocab-num">5</span><span class="jp" data-speak="無理" data-audio="audio/day87/w05.mp3" onclick="speak(this)" title="🔊 撳我讀出">無理</span><span class="reading">（むり）</span> <span class="vocab-zh">— 勉強；過分</span><div class="vocab-ex">例：<span class="jp" data-speak="無理をしないほうがいいです。" data-audio="audio/day87/s05.mp3" onclick="speak(this)" title="🔊 撳我讀出">無理をしないほうがいいです。</span><br>（最好唔好勉強自己。）</div></div>
+<div class="card"><span class="vocab-num">6</span><span class="jp" data-speak="急ぐ" data-audio="audio/day87/w06.mp3" onclick="speak(this)" title="🔊 撳我讀出">急ぐ</span><span class="reading">（いそぐ）</span> <span class="vocab-zh">— 趕；急</span><div class="vocab-ex">例：<span class="jp" data-speak="急がなくてもいいです。" data-audio="audio/day87/s06.mp3" onclick="speak(this)" title="🔊 撳我讀出">急がなくてもいいです。</span><br>（唔使急。）</div></div>
+<div class="card"><span class="vocab-num">7</span><span class="jp" data-speak="後悔" data-audio="audio/day87/w07.mp3" onclick="speak(this)" title="🔊 撳我讀出">後悔</span><span class="reading">（こうかい）</span> <span class="vocab-zh">— 後悔</span><div class="vocab-ex">例：<span class="jp" data-speak="もっと早く予約すればよかったです。" data-audio="audio/day87/s07.mp3" onclick="speak(this)" title="🔊 撳我讀出">もっと早く予約すればよかったです。</span><br>（早啲預約就好喇。）</div></div>
+<div class="card"><span class="vocab-num">8</span><span class="jp" data-speak="無事" data-audio="audio/day87/w08.mp3" onclick="speak(this)" title="🔊 撳我讀出">無事</span><span class="reading">（ぶじ）</span> <span class="vocab-zh">— 平安無事</span><div class="vocab-ex">例：<span class="jp" data-speak="無事に着いてよかったです。" data-audio="audio/day87/s08.mp3" onclick="speak(this)" title="🔊 撳我讀出">無事に着いてよかったです。</span><br>（平安到達真係好。）</div></div>
+<div class="card"><span class="vocab-num">9</span><span class="jp" data-speak="確かめる" data-audio="audio/day87/w09.mp3" onclick="speak(this)" title="🔊 撳我讀出">確かめる</span><span class="reading">（たしかめる）</span> <span class="vocab-zh">— 確認；查清楚</span><div class="vocab-ex">例：<span class="jp" data-speak="予約が必要かどうか、確かめてください。" data-audio="audio/day87/s09.mp3" onclick="speak(this)" title="🔊 撳我讀出">予約が必要かどうか、確かめてください。</span><br>（請確認係唔係需要預約。）</div></div>
+<div class="card"><span class="vocab-num">10</span><span class="jp" data-speak="迷う" data-audio="audio/day87/w10.mp3" onclick="speak(this)" title="🔊 撳我讀出">迷う</span><span class="reading">（まよう）</span> <span class="vocab-zh">— 猶豫；唔知點揀</span><div class="vocab-ex">例：<span class="jp" data-speak="参加するかどうか、迷っています。" data-audio="audio/day87/s10.mp3" onclick="speak(this)" title="🔊 撳我讀出">参加するかどうか、迷っています。</span><br>（我猶豫緊參唔參加。）</div></div>
+<div class="card"><span class="vocab-num">11</span><span class="jp" data-speak="理由" data-audio="audio/day87/w11.mp3" onclick="speak(this)" title="🔊 撳我讀出">理由</span><span class="reading">（りゆう）</span> <span class="vocab-zh">— 理由；原因</span><div class="vocab-ex">例：<span class="jp" data-speak="理由を説明してください。" data-audio="audio/day87/s11.mp3" onclick="speak(this)" title="🔊 撳我讀出">理由を説明してください。</span><br>（請解釋理由。）</div></div>
+<div class="card"><span class="vocab-num">12</span><span class="jp" data-speak="納得する" data-audio="audio/day87/w12.mp3" onclick="speak(this)" title="🔊 撳我讀出">納得する</span><span class="reading">（なっとくする）</span> <span class="vocab-zh">— 理解接受；信服</span><div class="vocab-ex">例：<span class="jp" data-speak="なるほど、納得しました。" data-audio="audio/day87/s12.mp3" onclick="speak(this)" title="🔊 撳我讀出">なるほど、納得しました。</span><br>（原來如此，我明白接受咗。）</div></div>
+<div class="sec-title"><span class="dot"></span>✍️ 文法（2點）</div>
+<div class="card"><div class="g-title">測驗一：て形複合分工（〜てみる／〜ておく／〜てある／〜てくる／〜ていく／〜てほしい）</div><div class="pattern">接續：動詞て形＋みる／おく／ある／くる／いく／ほしい；希望邊個做，嗰個人前面用に</div><div class="g-explain">六個文型分工：〜てみる＝試一試做（着てみる＝試着）；〜ておく＝預先做定（予約しておく＝預先訂好）；〜てある＝有人做咗、狀態留低（窓が開けてある＝窗俾人打開咗）；〜てくる＝變化發展到而家（寒くなってきた＝開始凍起嚟）；〜ていく＝變化繼續去將來（勉強していく＝繼續學落去）；〜てほしい＝希望別人做（友達に手伝ってほしい＝希望朋友幫手）。自測：①この靴を履いて＿＿＿もいいですか（試着）②机の上にメモが置いて＿＿＿（放住）③先生に教えて＿＿＿です（希望老師教）。答案：①みて ②あります ③ほしい。</div><div class="g-ex">例：<span class="jp" data-speak="この服を着てみてもいいですか。" data-audio="audio/day87/g1e1.mp3" onclick="speak(this)" title="🔊 撳我讀出">この服を着てみてもいいですか。</span><br>（可以試着呢件衫嗎？）</div><div class="g-ex">例：<span class="jp" data-speak="机の上にメモが置いてあります。" data-audio="audio/day87/g1e2.mp3" onclick="speak(this)" title="🔊 撳我讀出">机の上にメモが置いてあります。</span><br>（枱面放住一張備忘紙。）</div><div class="practice"><b>✏️ 造句練習：</b>用〜ておく造句：去旅行之前，預先查好天氣（天気／調べる）。<div class="ans">參考答案：（例）旅行の前に、天気を調べておきます。——「調べる」て形「調べて」＋おきます，講預先做定。</div></div></div>
+<div class="card"><div class="g-title">測驗二：建議・後悔・確認・解釋（〜たほうがいい／〜ばよかった／〜かどうか／〜わけです）</div><div class="pattern">接續：動詞た形＋ほうがいい；動詞ば形＋よかった；普通形＋かどうか；普通形＋わけです（な形容詞・名詞＋なわけです）</div><div class="g-explain">四組易混位：建議將來用〜たほうがいい（早く寝たほうがいい＝最好早啲瞓，た形唔係過去意思），唔使做用〜なくてもいいです（急がなくてもいい＝唔使急）；後悔過去冇做用〜ばよかった（早く予約すればよかった＝早啲訂就好），慶幸已經發生用〜てよかった（無事に着いてよかった＝平安到達真係好）；係唔係用〜かどうか（行くかどうか分かりません＝唔知去唔去），幾時邊度用疑問詞＋か（何時に出発するか＝幾點出發）；解釋結論用〜わけです（上手なわけです＝怪唔得咁叻），澄清誤會用〜わけではありません（嫌いなわけではありません＝並唔係討厭）。自測：①傘を持って行け＿＿＿（早知帶遮）②明日、雨が降る＿＿＿分かりません（落唔落雨唔知）。答案：①ばよかったです ②かどうか。</div><div class="g-ex">例：<span class="jp" data-speak="早く寝たほうがいいです。" data-audio="audio/day87/g2e1.mp3" onclick="speak(this)" title="🔊 撳我讀出">早く寝たほうがいいです。</span><br>（最好早啲瞓。）</div><div class="g-ex">例：<span class="jp" data-speak="嫌いなわけではありません。ただ、今日は都合が悪いだけです。" data-audio="audio/day87/g2e2.mp3" onclick="speak(this)" title="🔊 撳我讀出">嫌いなわけではありません。ただ、今日は都合が悪いだけです。</span><br>（並唔係討厭，只係今日時間唔方便。）</div><div class="practice"><b>✏️ 造句練習：</b>用〜かどうか造句：唔知聽日落唔落雨（明日、雨が降る）。<div class="ans">參考答案：（例）明日、雨が降るかどうか分かりません。——「降る」係普通形，直接加かどうか。</div></div></div>
+<div class="sec-title"><span class="dot"></span>🈴 漢字</div><div class="card">
+<div class="kanji-row"><span class="kanji-ch"><span class="jp" data-speak="増" onclick="speak(this)" title="🔊 撳我讀出">増</span></span><span class="kanji-rd">音：ゾウ／訓：ふ（える）</span><span class="kanji-wd">増える（ふえる）、増加（ぞうか）</span></div>
+<div class="kanji-row"><span class="kanji-ch"><span class="jp" data-speak="悔" onclick="speak(this)" title="🔊 撳我讀出">悔</span></span><span class="kanji-rd">音：カイ／訓：くや（しい）</span><span class="kanji-wd">後悔（こうかい）、悔しい（くやしい）</span></div>
+<div class="kanji-row"><span class="kanji-ch"><span class="jp" data-speak="確" onclick="speak(this)" title="🔊 撳我讀出">確</span></span><span class="kanji-rd">音：カク／訓：たし（かめる）</span><span class="kanji-wd">確かめる（たしかめる）、確認（かくにん）</span></div>
+<div class="kanji-row"><span class="kanji-ch"><span class="jp" data-speak="訳" onclick="speak(this)" title="🔊 撳我讀出">訳</span></span><span class="kanji-rd">音：ヤク／訓：わけ</span><span class="kanji-wd">訳（わけ）、翻訳（ほんやく）</span></div>
+</div><div class="sec-title"><span class="dot"></span>👂 聽讀任務</div><div class="task"><b>讀：</b>12 個單字各大聲讀 3 次，再將兩點文法入面嘅自測題同例句逐句大聲讀出嚟；答錯嗰組讀 5 次，文法練習答案各讀 3 次。</div><div class="task"><b>聽：</b>YouTube 搜尋「日本語 てみる ておく てある 違い」，揀一條 Week 13 文法總整理片，聽到佢講你答錯嗰組文型為止；或者重播 Week 13 任何一堂嘅單字例句跟讀。</div>
+  <div class="card">💪 着てみる係試着、予約しておく係預先訂好、寝たほうがいい係最好早瞓、予約すればよかった係早知早訂、行くかどうか係去唔去、上手なわけです係怪唔得——Week 13 六課分得清，週測驗完成！聽日開始 Week 14，繼續向 N4 目標推進，加油！</div>
+  <div class="nav"><a href="day86.html">← Day 86</a><a href="index.html">目錄</a><a class="disabled">聽日見 →</a></div>
+</main>
+<footer>每晚 21:00 自動更新 ｜ Pison自編課程</footer>
+<script>
+var currentAudio=null, currentEl=null;
+var playRate=1;
+try{ var saved=parseFloat(localStorage.getItem('n5n4_rate')); if(saved>0) playRate=saved; }catch(e){}
+function setRate(r){
+  playRate=r;
+  try{ localStorage.setItem('n5n4_rate',String(r)); }catch(e){}
+  var btns=document.querySelectorAll('.rate-btn');
+  for(var i=0;i<btns.length;i++){ btns[i].classList.toggle('active', parseFloat(btns[i].dataset.rate)===r); }
+  stopAll();
+}
+function stopAll(){
+  try{ if('speechSynthesis' in window) speechSynthesis.cancel(); }catch(e){}
+  if(currentAudio){ try{ currentAudio.pause(); }catch(e){} currentAudio=null; }
+  if(currentEl){ currentEl.classList.remove('speaking'); currentEl=null; }
+}
+/* 日文語音選擇：後備朗讀一定要用日文聲，唔可以靜靜跌去英文聲 */
+var jaVoice=null;
+function loadJaVoice(){
+  try{
+    var vs=speechSynthesis.getVoices()||[];
+    var i, lg;
+    for(i=0;i<vs.length;i++){ lg=String(vs[i].lang||'').toLowerCase(); if(lg.indexOf('ja')===0){ jaVoice=vs[i]; return; } }
+    for(i=0;i<vs.length;i++){ if(/kyoko|otoya|japan/i.test(String(vs[i].name||''))){ jaVoice=vs[i]; return; } }
+  }catch(e){}
+}
+try{ if('speechSynthesis' in window){ loadJaVoice(); speechSynthesis.onvoiceschanged=loadJaVoice; } }catch(e){}
+function speakFallback(el){
+  try{
+    if(!('speechSynthesis' in window)){alert('你個瀏覽器唔支援語音朗讀');return;}
+    var t=(el.dataset.speak||el.textContent||'').replace(/\s+/g,' ').trim();
+    if(!t) return;
+    try{ speechSynthesis.cancel(); }catch(e){}
+    var startSpeak=function(){
+      var u=new SpeechSynthesisUtterance(t);
+      u.lang='ja-JP'; u.rate=0.85;
+      if(jaVoice){ u.voice=jaVoice; }
+      currentEl=el; el.classList.add('speaking');
+      var done=function(){ el.classList.remove('speaking'); if(currentEl===el) currentEl=null; };
+      u.onend=done; u.onerror=done;
+      speechSynthesis.speak(u);
+    };
+    var restoreHandler=function(){ try{ speechSynthesis.onvoiceschanged=loadJaVoice; }catch(e){} };
+    loadJaVoice();
+    if(jaVoice){ startSpeak(); return; }
+    /* iOS 嘅 voices 係異步載入，等一等；等極都冇日文聲就唔讀（唔好用英文聲亂讀） */
+    var settled=false;
+    var noVoice=function(){
+      if(settled) return; settled=true; restoreHandler();
+      alert('錄音載入唔到，部機又搵唔到日文語音——請檢查網絡之後再撳一次');
+    };
+    var timer=setTimeout(function(){
+      if(settled) return;
+      loadJaVoice();
+      settled=true; restoreHandler();
+      if(jaVoice){ startSpeak(); } else { noVoice(); }
+    },1500);
+    try{
+      speechSynthesis.onvoiceschanged=function(){
+        if(settled) return;
+        loadJaVoice();
+        settled=true; clearTimeout(timer); restoreHandler();
+        if(jaVoice){ startSpeak(); } else { noVoice(); }
+      };
+    }catch(e){ clearTimeout(timer); noVoice(); }
+  }catch(e){}
+}
+function speak(el){
+  try{
+    if(currentEl===el){ stopAll(); return; }
+    stopAll();
+    var au=el.dataset.audio;
+    if(au){
+      var fellBack=false;
+      var doFallback=function(){ if(fellBack) return; fellBack=true; stopAll(); speakFallback(el); };
+      var a=new Audio(au);
+      try{ a.playbackRate=playRate; }catch(e){}
+      currentAudio=a; currentEl=el; el.classList.add('speaking');
+      a.onended=function(){ stopAll(); };
+      a.onerror=doFallback;
+      var p=a.play();
+      if(p&&p.catch){ p.catch(doFallback); }
+      return;
+    }
+    speakFallback(el);
+  }catch(e){}
+}
+try{ setRate(playRate); }catch(e){}
+</script>
+</body>
+</html>
